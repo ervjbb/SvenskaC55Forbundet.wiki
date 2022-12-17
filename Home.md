@@ -1,6 +1,6 @@
 # Välkommen till Svenska C55 Forbundet dokument portal
 
-## Här kan man hämta de dokument som styr C55 kappsegling i Sverige.
+## Här finns de dokument som styr C55 kappsegling i Sverige.
 
 [StadgarC55förbundet.pdf](https://github.com/ervjbb/SvenskaC55Forbundet/files/10251794/StadgarC55forbundet.pdf)
 
@@ -16,7 +16,7 @@ Privatägd båt 250:-
 Klubb-båt 250:- 
 Stödjande senior 100:-
 Junior 50:-
-Anmäl dig i formuläret nedan och betala sedan in till C55-förbundets plusgiro: 1007510-9
+Anmäl dig genom att betala till C55-förbundets plusgiro: 1007510-9
 
 Vi betalning uppge:
 Namn
