@@ -1,9 +1,5 @@
-# Välkommen till Svenska C55 Forbundet dokument portal
+# Välkommen till Svenska C55 Forbundet officiella portal
 
-## Här finns de dokument som styr C55 kappsegling i Sverige.
+Denna sida samlar formell information från C55 Förbundet och dessutom en del tips till seglare.
 
-[StadgarC55förbundet.pdf](https://github.com/ervjbb/SvenskaC55Forbundet/files/10251794/StadgarC55forbundet.pdf)
-
-[C55klassregel20150126.pdf](https://github.com/ervjbb/SvenskaC55Forbundet/files/10251795/C55klassregel20150126.pdf)
-
-[C55 SM Tävlings PM 2019 v6.pdf](https://github.com/ervjbb/SvenskaC55Forbundet/files/10251796/C55.SM.Tavlings.PM.2019.v6.pdf)
+Nyheter och seglingskalendrar finns inte här utan kan istället med fördel njutas på Facebook: https://www.facebook.com/C55Sweden/
