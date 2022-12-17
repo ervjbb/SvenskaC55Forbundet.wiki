@@ -1,4 +1,4 @@
-# Välkommen till Svenska C55 Forbundet officiella portal
+# Välkommen till Svenska C55 Förbundets officiella portal
 
 Denna sida samlar formell information från C55 Förbundet och dessutom en del tips till seglare.
 
