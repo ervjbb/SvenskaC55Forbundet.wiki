@@ -16,7 +16,7 @@ uppskattat, dock är Aftersail än mer uppskattat.
 ## Fredag
 Tune up race
 Informationsmöte kl. 14:00
-Start kl. 15:00
+Start kl. 16:00
 2 seglingar
 Aftersail
 Daily first prisutdelning
@@ -32,7 +32,6 @@ Start kl. 09:00
 3 seglingar
 Ingen startprocedur bör påbörjas efter kl. 15:00 på söndag 
 Prisutdelning så snart som möjligt.
-Allmänna Riktlinjer/önskemål.
 ## Rekommendation till arrangör
 Ansökan om sanktion ska sökas av den arrangerande klubben.
 Inbjudan skall publiceras på Sailarena. 
