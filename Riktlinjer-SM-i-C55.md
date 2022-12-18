@@ -51,7 +51,7 @@ Seglingsledningen bör anpassa banans längd så att en segling tar ca 30 minute
 Vi tycker att ”svart flagg” inte ska tillämpas om det inte är absolut nödvändigt.
 Flagga I eller U är ett bättre alternativ. 
 ## Straff
-C55 Förbundet förordar att en svängsstraff, enligt definitionen i KSR, används 
+C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
 vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
 på eget initiativ men om domaren dömer straffet bör tvåsvängsstraff tillämpas. 
 ## Vindstyrka
