@@ -14,24 +14,25 @@ Regattamiddag till en rimlig kostnad företrädesvis i närheten av race-base, �
 uppskattat, dock är Aftersail än mer uppskattat. 
 
 ## Fredag
-Tune up race
+### Tune up race
 Informationsmöte kl. 14:00
 Start kl. 16:00
 2 seglingar
-Aftersail
+### Aftersail
 Daily first prisutdelning
-Årsmöte
+### Årsmöte
+C55 Förbundets Årsmöte
 ## Lördag
 Start kl. 10:00
 4-5 seglingar
 Aftersail
 Daily first prisutdelning
-Regattamiddag
+### Regattamiddag
 ## Söndag
 Start kl. 09:00
 3 seglingar
 Ingen startprocedur bör påbörjas efter kl. 15:00 på söndag 
-Prisutdelning så snart som möjligt.
+### Prisutdelning så snart som möjligt.
 ## Rekommendation till arrangör
 Ansökan om sanktion ska sökas av den arrangerande klubben.
 Inbjudan skall publiceras på Sailarena. 
