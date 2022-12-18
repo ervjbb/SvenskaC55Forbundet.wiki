@@ -37,7 +37,7 @@ Allmänna Riktlinjer/önskemål.
 Ansökan om sanktion ska sökas av den arrangerande klubben.
 Inbjudan skall publiceras på Sailarena. 
 SM seglingarna bör omfatta 9-10 kappseglingar samt att antalet race som 
-borträknas är två vid 8 eller fler genomförda seglingar.
+borträknas är två vid 10 eller fler genomförda seglingar.
 ## Krav för att få delta
 Enligt SSF:s regler måste minst en tävlande i varje båt vara medlem i en klubb 
 ansluten till SSF och ansvarig person ska ha kappseglingslicens. 
