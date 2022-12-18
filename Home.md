@@ -3,3 +3,4 @@
 Denna sida samlar formell information från C55 Förbundet och dessutom en del tips till seglare.
 
 Nyheter och seglingskalendrar finns inte här utan kan istället med fördel njutas på Facebook: https://www.facebook.com/C55Sweden/
+
