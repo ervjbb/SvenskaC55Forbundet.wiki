@@ -30,15 +30,15 @@ den är definierad i RSR och ”kursiv” stil om den är definierad i KSR.
 ### A.8.2 SSF kan anmoda C55 Förbundet att ändra de här klassreglerna.
 ## A.9 Tolkningar av klassregler
 ### A.9.1 ALLMÄNT
-(a) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om
+#### (a) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om
 tolkningen.
-(b) En tolkning kan endast begäras av en medlem i NKF eller av en protestkommitté.
-(c) En tolkning kan överklagas till SSF endast av en medlem i NKF
-VID EN REGATTA
-a) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta
+#### (b) En tolkning kan endast begäras av en medlem i NKF eller av en protestkommitté.
+#### (c) En tolkning kan överklagas till SSF endast av en medlem i NKF
+### A.9.2 VID EN REGATTA
+#### a) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta
 göras av en protestkommitté.
-b) Denna tolkning gäller bara under den regattan.
-c) SSF och NKF ska informeras om tolkningen så snart som praktiskt möjligt efter regattan.
+#### b) Denna tolkning gäller bara under den regattan.
+#### c) SSF och NKF ska informeras om tolkningen så snart som praktiskt möjligt efter regattan.
 ## A.10 Nationell klassavgift och byggplåt
 ### A.10.1 Tillverkaren ska betala den nationella klassavgiften till NKF.
 ## A.11 Segelnummer
