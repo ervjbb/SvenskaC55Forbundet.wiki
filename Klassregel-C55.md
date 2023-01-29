@@ -179,20 +179,20 @@ A.14.4 och B.1.1.
 följande dagar, utom när ett skrovbihang har förkommit eller skadats så mycket att det inte kan
 repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens godkännande.
 ### C.6.3 KÖL
-(a) Användning
+#### (a) Användning
 (i) Kölen ska fixeras i sitt nedersta läge med en låssprint och får ej hissas under kappsegling.
 ### C.6.4 RODER
-(a) Användning
+#### (a) Användning
 (i) Rodret ska vara i sitt nedersta läge.
 ## C.7 Rigg
 ### C.7.1 UNDERHÅLL
-(a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
+#### (a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
 ### C.7.2 BEGRÄNSNINGAR
-(a) Bara en omgång av rundhult och stående rigg ska användas på en regatta som omfattar mindre
+#### (a) Bara en omgång av rundhult och stående rigg ska användas på en regatta som omfattar mindre
 än 5 på varandra följande dagar, utom när ett föremål har förkommit eller skadats så mycket att 
 det inte kan repareras. Ersättning av ett sådant får bara göras med regattanämndens godkännande.
 ### C.7.3 MAST
-(a) Användning
+#### (a) Användning
 (i) Masten ska placeras i mastfoten så att mastroten inte kan flytta sig i långskeppsled eller vrida sig
 sidledes under pågående kappsegling
 ### C.7.4 Bom
