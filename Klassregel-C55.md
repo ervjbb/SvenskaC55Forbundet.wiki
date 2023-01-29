@@ -90,6 +90,7 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 överensstämmelse med Klassreglerna, på grund av en egenskap som påstås vara reglerad i Klassreglerna 
 och protestkommittén finner att Klassreglerna saknar en tillämpbar reglering av den ifrågavarande 
 egenskapen, bör protestkommittén tillämpa följande metod:
+
 a) Minst 5 referensbåtar ska tas ut bland de i regattan deltagande båtarna genom lottning.
 
 b) Den ifrågasatta egenskapen kontrolleras genom mätning, både på den båt som ska kontrolleras och 
