@@ -90,17 +90,17 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 överensstämmelse med Klassreglerna, på grund av en egenskap som påstås vara reglerad i Klassreglerna 
 och protestkommittén finner att Klassreglerna saknar en tillämpbar reglering av den ifrågavarande 
 egenskapen, bör protestkommittén tillämpa följande metod:
-a) Minst 5 referensbåtar ska tas ut bland de i regattan deltagande båtarna genom lottning.
-b) Den ifrågasatta egenskapen kontrolleras genom mätning, både på den båt som ska kontrolleras och 
+### a) Minst 5 referensbåtar ska tas ut bland de i regattan deltagande båtarna genom lottning.
+### b) Den ifrågasatta egenskapen kontrolleras genom mätning, både på den båt som ska kontrolleras och 
 referensbåtarna med identisk mätmetod.
-c) Om den uppmätta egenskapen på den båt som protesten avser inte ligger inom det intervall som bildas 
+### c) Om den uppmätta egenskapen på den båt som protesten avser inte ligger inom det intervall som bildas 
 av delen på referensbåtarna, ska protestkommittén genast rikta en fråga till NKF:s styrelse, som utan 
 fördröjning ska besluta om avvikelsen ska anses strida mot Klassreglerna eller ej. Beslutet får fattas 
 med enkel majoritet och vid lika röstetal har ordföranden utslagsröst. Om Styrelsen inte kan 
 sammanträda inom en timme från det att dess ordförande fått frågan från protestkommittén, ska 
 protestkommittén besluta i frågan på mätorganisationens rekommendationer. Ett sådant beslut är bara 
 giltigt under den aktuella regattan.
-d) Fallet i sin helhet ska rapporteras till SSF snarast möjligt och NKF ska söka justera Klassreglerna 
+### d) Fallet i sin helhet ska rapporteras till SSF snarast möjligt och NKF ska söka justera Klassreglerna 
 snarast för att reglera den ifrågasatta egenskapen.
 
 # DEL II – Föreskrifter och begränsningar
@@ -111,36 +111,36 @@ I den här avdelningen finns regler som endast kontrolleras i samband med kappse
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
 ## C.1 Besättning
 ### C.1.1 BEGRÄNSNING
-(a) Besättningen ska bestå av minst 2 personer. 
-(b) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar
+#### (a) Besättningen ska bestå av minst 2 personer. 
+#### (b) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar
 med samma besättning. Dock får besättningens sammansättning ändras under förutsättning att
 detta anmälts till seglingsnämnden senast före första seglingens start. Dessutom kan
 seglingsnämnden efter begäran medge ändring under seglingens gång om speciella skäl
 föreligger, tex. sjukdom. Ändringar av besättningens sammansättning utan begäran eller
 godkännande leder ovillkorligen till diskvalifikation i alla seglingarna.
-(c) Ingen begränsning av besättningens totalvikt.
+#### (c) Ingen begränsning av besättningens totalvikt.
 ## C.2 Reklam
 ### C.2.1 BEGRÄNSNINGAR
 Båten får bara föra sådan reklam som tillåts i KSR, Appendix G, Kategori C
 ## C.3 Lös utrustning
 ### C.3.1 SOM FÅR ANVÄNDAS 
-(a) Obligatoriskt
-(i) Ett öskar eller hink
-(ii) Ett flytplagg med en flytkraft om minst 50 N för varje besättningsmedlem. Uppblåsbara
+#### (a) Obligatoriskt
+##### (i) Ett öskar eller hink
+##### (ii) Ett flytplagg med en flytkraft om minst 50 N för varje besättningsmedlem. Uppblåsbara
 flyttvästar godkända enligt CE-norm är tillåtna.
-(b) Frivilligt
-(i) Elektronisk eller mekanisk tidtagarutrustning
-(ii) En magnetisk eller elektronisk kompass
-(iii) Fart- distans- och djuplogg
-(iv) Elektronisk navigationsutrustning med positionsbestämning
-(v) Förtöjningslina
-(ii) Ankare och lina.
+#### (b) Frivilligt
+##### (i) Elektronisk eller mekanisk tidtagarutrustning
+##### (ii) En magnetisk eller elektronisk kompass
+##### (iii) Fart- distans- och djuplogg
+##### (iv) Elektronisk navigationsutrustning med positionsbestämning
+##### (v) Förtöjningslina
+##### (vi) Ankare och lina.
 ### C.3.2 SOM INTE FÅR ANVÄNDAS 
-(a) Obligatoriskt
-(i) Bogserlina, minst 10 m lång och minst 10 mm diameter.
-(ii) En paddel, minst 1600 mm lång och minst 0,060 m2 bladyta
-(b) Frivilligt
-(i) Utombordsmotor
+#### (a) Obligatoriskt
+##### (i) Bogserlina, minst 10 m lång och minst 8 mm diameter.
+##### (ii) En paddel, minst 1600 mm lång och minst 0,060 m2 bladyta
+#### (b) Frivilligt
+##### (i) Utombordsmotor
 ## C.4 Båt
 ### C.4.1 INGÅENDE DELAR
 I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
