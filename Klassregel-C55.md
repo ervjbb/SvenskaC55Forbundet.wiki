@@ -344,15 +344,15 @@ E.4.5 BESLAG
 ### E.4.6 VIKT minimum maximum
 170 kg 190 kg
 ## E.5 Roder, rorkult och rorkultsförlängning
-### E.4.1 CERTIFIERING
+### E.5.1 CERTIFIERING
 (a) Roder ska överensstämma med Klassreglerna.
 (b) Roderbladet får vara fast eller fällbart.
 (c) Reparation och spackling av roderskada är tillåtet utan om-certifiering
-### E.4.2 TILLVERKARE
+### E.5.2 TILLVERKARE
 (a) Tillverkare ska godkännas av NKF. 
-### E.4.3 MATERIAL
+### E.5.3 MATERIAL
 (a) Roderbladet ska vara tillverkat av glasfiberarmerad polyester
-### E.4.4 DIMENSIONER
+### E.5.4 DIMENSIONER
 Roder ska tillverkas i en form som är godkänd av NKF.
 minimum maximum
 Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm
@@ -362,9 +362,9 @@ Bredden på roderbladets profil 300 mm från nedersta punkten 20 mm
 Bredden på roderbladets profil 500 mm från nedersta punkten 23 mm
 Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm
 Roderbladet får slipas och spacklas intill 50 mm från för och akterkant. 
-### E.4.5 (a) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
+### E.5.5 (a) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
 (b) Rorkultsförlängning. Material och dimension är fritt. 
-### E.4.6 VIKT minimum
+### E.5.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
 AVDELNING F – RIGG
@@ -377,7 +377,7 @@ AVDELNING F – RIGG
 F.1.2 Frivilligt
 (a) Spinnakerbom
 ## F.2 Allmänt
-F.2.1 MÄTNING
+### F.2.1 MÄTNING
 (a) Mätning ska utföras i enlighet med RSR.
 (b) Mastens 0-punkt mastens rotpunkt
 ## F.3 Dimensioner
@@ -458,52 +458,52 @@ Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm
 ### F.5.7 VIKT minimum
 Bomvikt 3 kg
 ## F.6 Spinnakerbom
-### F.5.1 CERTIFIERING
+### F.6.1 CERTIFIERING
 (a) Spinnakerbom och beslag ska överensstämma med Klassreglerna.
 (b) Reparation och spackling av spinnakerbomskada är tillåtet utan om-certifiering
-### F.5.2 TILLVERKARE
-(a) Tillverkare är valfri.
-### F.5.3 MATERIAL
-(a) Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
-### F.5.4 UPPBYGGNAD
-(a) Spinnakerbom får vara konad i ändarna
-### F.5.5 BESLAG
-(a) Beslag är valfria.
-### F.5.6 DIMENSIONER minimum maximum
-Tvärsektion på spinnakerbommens rundhult 25 mm
-Spinnakerbomslängd 2200 mm
-### F.5.7 VIKT minimum
-Spinnakerbomsvikt 1 kg
-## F6 Stående rigg
-### F.6.1 CERTIFIERING
-(a) Stående rigg ska överensstämma med Klassreglerna. 
-(b) Ingen certifiering behövs.
 ### F.6.2 TILLVERKARE
 (a) Tillverkare är valfri.
 ### F.6.3 MATERIAL
-(a) Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten)
+(a) Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
 ### F.6.4 UPPBYGGNAD
+(a) Spinnakerbom får vara konad i ändarna
+### F.6.5 BESLAG
+(a) Beslag är valfria.
+### F.6.6 DIMENSIONER minimum maximum
+Tvärsektion på spinnakerbommens rundhult 25 mm
+Spinnakerbomslängd 2200 mm
+### F.6.7 VIKT minimum
+Spinnakerbomsvikt 1 kg
+## F7 Stående rigg
+### F.7.1 CERTIFIERING
+(a) Stående rigg ska överensstämma med Klassreglerna. 
+(b) Ingen certifiering behövs.
+### F.7.2 TILLVERKARE
+(a) Tillverkare är valfri.
+### F.7.3 MATERIAL
+(a) Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten)
+### F.7.4 UPPBYGGNAD
 (a) Obligatoriskt
 (i) Ett förstag av wire
 (ii) Två toppvant av wire
 (iii) Två undervant av wire
-### F.6.5 BESLAG
+### F.7.5 BESLAG
 (a) Frivilligt
 (i) Vantskruvar 
 (ii) Rigglänkar
-### F.6.6 DIMENSIONER
+### F.7.6 DIMENSIONER
 Minimum
 Förstagets diameter 3 mm
 Vantdiameter 3 mm
-## F.7 Löpande Rigg
-### F.7.1 CERTIFIERING
+## F.8 Löpande Rigg
+### F.8.1 CERTIFIERING
 (a) Löpande rigg ska överensstämma med klassreglerna.
 (b) Ingen certifiering behövs.
-### F.7.2 TILLVERKARE
+### F.8.2 TILLVERKARE
 (a) Tillverkare är valfri
-### F.7.3 MATERIAL
+### F.8.3 MATERIAL
 (a) Material är valfritt.
-F.7.4 UPPBYGGNAD
+### F.8.4 UPPBYGGNAD
 (a) Obligatoriskt
 (i) Storfall
 (ii) Storskot
