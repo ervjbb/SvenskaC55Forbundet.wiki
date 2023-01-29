@@ -82,7 +82,7 @@ För att en båt ska godkännas att tävla ska den överensstämma med reglerna 
 ## B.2 Certifieringsmärke
 ### B.2.1 Föremål som kräver certifieringsmärke ska ha ett sådant .
 ## B.3 Byggplåt
-B.3.1 Certifieringsmyndighetens båtindentitet (HIN-kod) ska vara ingjuten i akterspegeln på SB sida.
+### B.3.1 Certifieringsmyndighetens båtindentitet (HIN-kod) ska vara ingjuten i akterspegeln på SB sida.
 ## B.4 Klassmärke
 ### B.4.1 Ett giltigt klassmärke ska vara applicerat på insida akterspegeln. BB sida.
 ## B.5 Jämförande kontrollmätning
@@ -109,7 +109,7 @@ undantag för Avdelning C, förutom C 4,2 Vikt, är del av inmätning och ska ut
 AVDELNING C – VILLKOR VID TÄVLING
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
-### C.1 Besättning
+## C.1 Besättning
 ### C.1.1 BEGRÄNSNING
 (a) Besättningen ska bestå av minst 2 personer. 
 (b) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar
@@ -119,10 +119,10 @@ seglingsnämnden efter begäran medge ändring under seglingens gång om speciel
 föreligger, tex. sjukdom. Ändringar av besättningens sammansättning utan begäran eller
 godkännande leder ovillkorligen till diskvalifikation i alla seglingarna.
 (c) Ingen begränsning av besättningens totalvikt.
-### C.2 Reklam
+## C.2 Reklam
 ### C.2.1 BEGRÄNSNINGAR
 Båten får bara föra sådan reklam som tillåts i KSR, Appendix G, Kategori C
-### C.3 Lös utrustning
+## C.3 Lös utrustning
 ### C.3.1 SOM FÅR ANVÄNDAS 
 (a) Obligatoriskt
 (i) Ett öskar eller hink
@@ -141,7 +141,7 @@ flyttvästar godkända enligt CE-norm är tillåtna.
 (ii) En paddel, minst 1600 mm lång och minst 0,060 m2 bladyta
 (b) Frivilligt
 (i) Utombordsmotor
-### C.4 Båt
+## C.4 Båt
 ### C.4.1 INGÅENDE DELAR
 I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg.
@@ -152,10 +152,10 @@ Båtens vikt i torrt tillstånd skall vara minimum 530 kg
 främre delen av sidostuvfacken. Korrektionsvikter ska vara fastsatta eller stuvade på så sätt att de inte kan 
 lossna eller komma ur läge i någon riktning, även om båten broachar eller kapsejsar. Se även reglerna 
 A.14.4 och B.1.1.
-### C.5 Skrov
+## C.5 Skrov
 ### C.5.1 UNDERHÅLL
 (a) Normalt underhåll såsom målning och polering är tillåtet.
-### C.6 Skrovbihang
+## C.6 Skrovbihang
 ### C.6.1 UNDERHÅLL
 (a) Normalt underhåll såsom målning och polering är tillåtet.
 ### C.6.2 BEGRÄNSNINGAR
@@ -168,7 +168,7 @@ repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens go
 ### C.6.4 RODER
 (a) Användning
 (i) Rodret ska vara i sitt nedersta läge.
-### C.7 Rigg
+## C.7 Rigg
 ### C.7.1 UNDERHÅLL
 (a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
 ### C.7.2 BEGRÄNSNINGAR
@@ -199,10 +199,10 @@ betrakta som förstag. Förstagsprofil är ej tillåtet.
 (ii) Försegelskot skall löpa direkt mellan försegel och block på travare på skotskena. 
 Utväxling av fockskotet är fri. Anordning för justering av fockskotet i tvärskeppsled (barber haul 
 eller in haul) är inte tillåtet.
-### C.8 Segel
-### C.8.2 UNDERHÅLL
+## C.8 Segel
+### C.8.1 UNDERHÅLL
 (a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
-### C.8.1 BEGRÄNSNINGAR
+### C.8.2 BEGRÄNSNINGAR
 (a) Inte fler än 1 storsegel, 1 fock och 1 spinnaker ska finnas ombord.
 (b) Inte fler än 1 storsegel, 1 fock, och 1 spinnaker ska användas på en regatta, som omfattar mindre
 än 5 på varandra följande dagar, utom när ett segel har förkommit eller skadats så mycket att det
@@ -255,9 +255,9 @@ en masterplugg för respektive detalj.
 ### D.4.1 Skrovet ska överensstämma med Klassreglerna.
 ### D.4.2 Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
 ## D.5 Identifikation av skrov
-D 5.1 Skrovet ska ha Hull identifikation kod (HIN-kod) på akterspegeln
+### D.5.1 Skrovet ska ha Hull identifikation kod (HIN-kod) på akterspegeln
 ## D.6 Tillverkare
-D.6.1 Skrovet ska tillverkas av en av NKF godkänd tillverkare.
+### D.6.1 Skrovet ska tillverkas av en av NKF godkänd tillverkare.
 ### D.6.2 Alla formar ska vara godkända av NKF.
 ## D.7 Skrovskal
 ### D.7.1 MATERIAL
@@ -327,7 +327,7 @@ Skrovbihangens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 ### E.4.1 CERTIFIERING
 (a) Kölen ska överensstämma med Klassreglerna.
 (b) Reparation och spackling av kölskada är tillåtet utan om-certifiering
-E.4.2 TILLVERKARE
+### E.4.2 TILLVERKARE
 (a) Tillverkare ska godkännas av NKF
 ### E.4.3 MATERIAL
 (a) Köl ska vara av glasfiberarmerad polyester och bly.
@@ -335,7 +335,7 @@ E.4.2 TILLVERKARE
 (a) Köl ska byggas i en form som byggts på den av NKF godkända
 masterpluggen.
 (b) Uppbyggnaden av kölen ska följa av NKF godkända instruktioner.
-E.4.5 BESLAG
+### E.4.5 BESLAG
 (a) Obligatoriskt
 (i) Upphängningsbeslag.
 (ii) Öglebult för att fästa kölhiss
@@ -374,7 +374,7 @@ AVDELNING F – RIGG
 (b) Bom
 (c) Stående rigg
 (d) Löpande rigg
-F.1.2 Frivilligt
+### F.1.2 Frivilligt
 (a) Spinnakerbom
 ## F.2 Allmänt
 ### F.2.1 MÄTNING
