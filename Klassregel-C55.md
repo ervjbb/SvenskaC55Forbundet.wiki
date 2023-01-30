@@ -555,31 +555,35 @@ Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm.
 Bomvikt 3 kg
 ## F.6 Spinnakerbom
 ### F.6.1 CERTIFIERING
-#### (a) Spinnakerbom och beslag ska överensstämma med Klassreglerna.
-#### (b) Reparation och spackling av spinnakerbomskada är tillåtet utan om-certifiering.
+(i) Spinnakerbom och beslag ska överensstämma med Klassreglerna.
+
+(ii) Reparation och spackling av spinnakerbomskada är tillåtet utan om-certifiering.
+
 ### F.6.2 TILLVERKARE
-#### (a) Tillverkare är valfri.
+Tillverkare är valfri.
 ### F.6.3 MATERIAL
-#### (a) Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
+Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
 ### F.6.4 UPPBYGGNAD
-#### (a) Spinnakerbom får vara konad i ändarna.
+Spinnakerbom får vara konad i ändarna.
 ### F.6.5 BESLAG
-#### (a) Beslag är valfria.
-### F.6.6 DIMENSIONER minimum maximum
+Beslag är valfria.
+### F.6.6 DIMENSIONER
+#### (a) Dimensioner minimum maximum
+
 Tvärsektion på spinnakerbommens rundhult 25 mm.
 
 Spinnakerbomslängd 2200 mm.
 
 ### F.6.7 VIKT minimum
-Spinnakerbomsvikt 1 kg
+Spinnakerbomsvikt 1 kg.
 ## F7 Stående rigg
 ### F.7.1 CERTIFIERING
-#### (a) Stående rigg ska överensstämma med Klassreglerna. 
-#### (b) Ingen certifiering behövs.
+(i) Stående rigg ska överensstämma med Klassreglerna. 
+(ii) Ingen certifiering behövs.
 ### F.7.2 TILLVERKARE
-#### (a) Tillverkare är valfri.
+Tillverkare är valfri.
 ### F.7.3 MATERIAL
-#### (a) Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten).
+Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten).
 ### F.7.4 UPPBYGGNAD
 #### (a) Obligatoriskt
 (i) Ett förstag av wire.
@@ -595,9 +599,11 @@ Spinnakerbomsvikt 1 kg
 (ii) Rigglänkar.
 
 ### F.7.6 DIMENSIONER
-Minimum
-Förstagets diameter 3 mm
-Vantdiameter 3 mm
+#### (a) Dimensioner minimum
+Förstagets diameter 3 mm.
+
+Vantdiameter 3 mm.
+
 ## F.8 Löpande Rigg
 ### F.8.1 CERTIFIERING
 (i) Löpande rigg ska överensstämma med klassreglerna.
