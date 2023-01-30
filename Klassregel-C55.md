@@ -302,6 +302,7 @@ Avbärarlist är frivillig.
 ### D.11.1 BESLAG
 #### (a) Obligatoriskt
 Följande beslag ska vara placerade i enlighet med ritning C5.5-1.03:
+
 (i) Förstagsbeslag.
 
 (ii) Vantfästen.
@@ -318,6 +319,7 @@ Följande beslag ska vara placerade i enlighet med ritning C5.5-1.03:
 
 #### (b) Frivilligt
 Montering av beslag får inte äventyra lufttankarnas funktion.
+
 (i) Block, svirvelarm och skotlås för storsegelskot placerade på storskotspiedestal.
 
 (ii) Block, brytblock, och skotlås för försegelskot.
@@ -582,12 +584,14 @@ Förstagets diameter 3 mm
 Vantdiameter 3 mm
 ## F.8 Löpande Rigg
 ### F.8.1 CERTIFIERING
-#### (a) Löpande rigg ska överensstämma med klassreglerna.
-#### (b) Ingen certifiering behövs.
+(i) Löpande rigg ska överensstämma med klassreglerna.
+
+(ii) Ingen certifiering behövs.
+
 ### F.8.2 TILLVERKARE
-#### (a) Tillverkare är valfri
+Tillverkare är valfri
 ### F.8.3 MATERIAL
-#### (a) Material är valfritt.
+Material är valfritt.
 ### F.8.4 UPPBYGGNAD
 #### (a) Obligatoriskt
 (i) Storfall.
@@ -621,35 +625,41 @@ Vantdiameter 3 mm
 AVDELNING G – SEGEL
 ## G.1 Ingående delar
 ### G.1.1 Obligatoriskt
-#### (a) Storsegel
-#### (b) Försegel
+(i) Storsegel.
+
+(ii) Försegel.
+
 ### G.1.2 Frivilligt
-#### (a) Spinnaker
+Spinnaker
 ## G.2 Mätning
-### G.2.1 Mätning ska utföras i enlighet med RSR.
-### G.2.2 Lattor får sitta kvar i seglet vid mätning.
+(i) Mätning ska utföras i enlighet med RSR.
+
+(ii) Lattor får sitta kvar i seglet vid mätning.
+
 ## G.3 Certifiering
-### G.3.1 Segel ska överensstämma med klassreglerna. 
-### G.3.2 SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera segel hos den
-tillverkaren. En särskild licens ska utfärdas för det ändamålet.
-### G.3.3 Storsegel och försegel ska certifieras med signerat och daterat certifieringsmärke vid halshornet 
-och spinnaker vid fallhornet
+(i) Segel ska överensstämma med klassreglerna.
+ 
+(ii) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera segel hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
+
+(iii) Storsegel och försegel ska certifieras med signerat och daterat certifieringsmärke vid halshornet och spinnaker vid fallhornet.
+
 ## G.4 Segelmakare
-### G.4.1 Segelmakare är valfri.
+Segelmakare är valfri.
 ## G.5 Storsegel
 ### G.5.1 IDENTIFIKATION
-#### (a) Klassmärket ska överensstämma med dimensioner och föreskrifter i mätdiagram C 55 -
-KLASSMÄRKE
+Klassmärket ska överensstämma med dimensioner och föreskrifter i mätdiagram C 55 - KLASSMÄRKE.
 ### G.5.2 UPPBYGGNAD
-#### (a) Uppbyggnaden ska vara: mjukt segel, enkelduksegel
-#### (b) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
-#### (c) Seglet ska ha 5 lattfickor i akterliket, varav de 3 översta är genomgående
-#### (d) Akterliket får inte befinna sig utanför en rak linje från aktre fallhornspunkten till skärningspunkten av akterliket och övre kanten av den övre lattfickan och en rak linje mellan skothornspunkten och skärningspunkten av akterliket och undre kanten av den nedersta
-lattfickan.
+(i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
 
-#### (e) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, fallhornsskädda med fästanordning,Cunninghamögla/-talja, lattfickeförstärkning, elastiskt band för lattfickor, ändbeslag för lattfickor, mast- och bomtravare, snörplina med justeranordning, 2 fönster, 1 fönster för att se fockens akterlik, kontrastband, segel identifikation, segelmakarmärke, mätdekal, tell tails. 
+(ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
+
+(iii) Seglet ska ha 5 lattfickor i akterliket, varav de 3 översta är genomgående.
+
+(iv) Akterliket får inte befinna sig utanför en rak linje från aktre fallhornspunkten till skärningspunkten av akterliket och övre kanten av den övre lattfickan och en rak linje mellan skothornspunkten och skärningspunkten av akterliket och undre kanten av den nedersta lattfickan.
+
+(v) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, fallhornsskädda med fästanordning,Cunninghamögla/-talja, lattfickeförstärkning, elastiskt band för lattfickor, ändbeslag för lattfickor, mast- och bomtravare, snörplina med justeranordning, 2 fönster, 1 fönster för att se fockens akterlik, kontrastband, segel identifikation, segelmakarmärke, mätdekal, tell tails. 
 ### G.5.3 DIMENSIONER
-minimum maximum
+#### (a) Dimensioner minimum maximum
 Akterlikslängd 6400 mm 6600 mm
 Kvartsbredd 2120 mm 2220 mm
 Halvbredd 1670 mm 1770 mm
@@ -671,13 +681,16 @@ Skothornspunkten till skärningspunkten akterlik och
 centrumlinjen för nedersta lattfickan 1200 mm
 ## G.6 Försegel
 ### G.6.1 UPPBYGGNAD
-#### (a) Uppbyggnaden ska vara: mjukt segel, enkelduksegel
-#### (b) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
-#### c) Seglet ska ha 3 lattfickor i akterliket.
-#### (d) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, hakar, elastiskt band för lattfickor, lattfickeförstärkning, ändbeslag för lattfickor, snörplina med justeranordning, 2 fönster, 3 fönster för telltales, segelmakarmärke, kontrastband, tell tails mätdekal.
+(i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
+
+(ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
+
+(iii) Seglet ska ha 3 lattfickor i akterliket.
+
+(iv) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, hakar, elastiskt band för lattfickor, lattfickeförstärkning, ändbeslag för lattfickor, snörplina med justeranordning, 2 fönster, 3 fönster för telltales, segelmakarmärke, kontrastband, tell tails mätdekal.
 
 ### G.6.2 DIMENSIONER
-minimum maximum
+#### (a) Dimensioner minimum maximum
 Förlikslängd 5450 mm 5550 mm
 Akterlikslängd 5050 mm 5150 mm
 Underlikslängd 2200 mm 2300 mm
@@ -698,11 +711,14 @@ Skothornspunkten till skärningspunkten akterlik och
 centrumlinjen för nedersta lattfickan 1250 mm
 ## G.7 Spinnaker
 ### G.7.1 UPPBYGGNAD
-#### (a) Uppbyggnaden ska vara: mjukt segel, enkelduksegel
-#### (b) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester eller polyamid.
-#### (c) Följande är tillåtet: sömnad, lim, tejp, fallhornsskädda, skothorns skäddor, hornringar, segelmakarmärke, kontrastband, telltails, mätdekal, identifikations märke.
+(i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
+
+(ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester eller polyamid.
+
+(iii) Följande är tillåtet: sömnad, lim, tejp, fallhornsskädda, skothorns skäddor, hornringar, segelmakarmärke, kontrastband, telltails, mätdekal, identifikations märke.
+
 ### G.7.2 DIMENSIONER
-minimum maximum
+#### (a) Dimensioner minimum maximum
 Stående lik längd 5800 mm 6000 mm
 Underlikslängd 3600 mm 3800 mm
 Underliksmedian 6700 mm 6900 mm
