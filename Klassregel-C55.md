@@ -1,5 +1,5 @@
 # Del 1 - Administration
-AVDELNING A – ALLMÄNNA REGLER
+__AVDELNING A – ALLMÄNNA REGLER__
 ## A.1 Typ av klassregler
 Dessa regler är förbjudande klassregler.
 ## A.2 Språk
@@ -85,7 +85,7 @@ underhåll.
 
 (iv) Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
 
-AVDELNING B – GODKÄNNANDE AV BÅT
+__AVDELNING B – GODKÄNNANDE AV BÅT__
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
 ## B.1 Mätbrev
 Båten ska ha ett giltigt mätbrev inklusive värden för eventuella korrektionsvikter.
@@ -109,7 +109,7 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 # DEL II – Föreskrifter och begränsningar
 Besättningen och båten ska överensstämma med reglerna i Del II vid tävling. Mätning som föreskrivs i Del II, med 
 undantag för Avdelning C, förutom C 4,2 Vikt, är del av inmätning och ska utföras av förbundsmätman.
-AVDELNING C – VILLKOR VID TÄVLING
+__AVDELNING C – VILLKOR VID TÄVLING__
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
 ## C.1 Besättning
@@ -219,7 +219,7 @@ Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering
 (ii) Segelnummer får avvika från det som finns ingjutet i akterspegeln på SB sida om inte samma kombination av nationalitetsbeteckning och segelnummer förekommer hos någon annan båt i den kappseglingen eller regattan.
 
 #### (b) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.8.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
 (ii) Seglets högsta synliga punkt, projicerad 90° mot mastens rundhult, ska inte befinna sig högre än mastens övre punkt. Skärningspunkten mellan akterliket och överkant av bommens rundhult, båda förlängda om det behövs, ska inte befinna sig akter om bommens yttre punkt.
 
@@ -227,15 +227,15 @@ Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering
 
 ### C.8.4 FOCK
 #### (a) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.8.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
 ### C.8.5 SPINNAKER
 #### (a) Identifikation
 Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR. 
 #### (b) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.8.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
-AVDELNING D – SKROV
+__AVDELNING D – SKROV__
 ## D.1 Ingående delar
 ### D.1.1 Obligatoriskt
 (i) Skrovskal.
@@ -345,7 +345,7 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 (xii) Anordning som hindrar vatten att backa in i sittbrunnen genom självlänsarna i akterspegeln  får anbringas på akterspegeln.
 
 
-AVDELNING E – SKROVBIHANG
+__AVDELNING E – SKROVBIHANG__
 ## E.1 Ingående delar
 ### E.1.1 (a) Obligatoriskt
 (i) Köl.
@@ -425,7 +425,7 @@ Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
 ### E.5.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
-AVDELNING F – RIGG
+__AVDELNING F – RIGG__
 ## F.1 Ingående delar
 ### F.1.1 Obligatoriskt
 (i) Mast.
@@ -632,7 +632,7 @@ Material är valfritt.
 (v) Utväxling av obligatorisk löpande rigg är fri, förutsatt att arrangemanget ger en kraftförstärkning för den som hissar. Nerväxling, som istället ger en hastighetsförstärkning, är ej tillåtet.
 
 
-AVDELNING G – SEGEL
+__AVDELNING G – SEGEL__
 ## G.1 Ingående delar
 ### G.1.1 Obligatoriskt
 (i) Storsegel.
