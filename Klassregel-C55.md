@@ -38,48 +38,52 @@ De här klassreglerna får ändras av seglingsföreskrifter om klassförbundet t
 
 ## A.9 Tolkningar av klassregler
 ### A.9.1 ALLMÄNT
-#### (a) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om tolkningen.
-#### (b) En tolkning kan endast begäras av en medlem i NKF eller av en protestkommitté.
-#### (c) En tolkning kan överklagas till SSF endast av en medlem i NKF
+(i) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om tolkningen.
+
+(ii) En tolkning kan endast begäras av en medlem i NKF eller av en protestkommitté.
+
+(iii) En tolkning kan överklagas till SSF endast av en medlem i NKF,
+
 ### A.9.2 VID EN REGATTA
-#### a) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta göras av en protestkommitté.
-#### b) Denna tolkning gäller bara under den regattan.
-#### c) SSF och NKF ska informeras om tolkningen så snart som praktiskt möjligt efter regattan.
+(i) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta göras av en protestkommitté.
+
+(ii) Denna tolkning gäller bara under den regattan.
+
+(iii) SSF och NKF ska informeras om tolkningen så snart som praktiskt möjligt efter regattan.
+
 ## A.10 Nationell klassavgift och byggplåt
-### A.10.1 Tillverkaren ska betala den nationella klassavgiften till NKF.
+Tillverkaren ska betala den nationella klassavgiften till NKF.
+
 ## A.11 Segelnummer
-### A.11.1 Segelnummer ska utfärdas av certifieringsmyndigheten i samråd med licensierad skrovbyggare.
-Segelnumret utgörs av båtens serienummer (x) SE-CREHH xxx.
+Segelnummer ska utfärdas av certifieringsmyndigheten i samråd med licensierad skrovbyggare. Segelnumret utgörs av båtens serienummer (x) SE-CREHH xxx.
 ## A.12 Första mätbrevet
-### A.12.1 För en båt som inte tidigare varit certifierad ska alla föremål som kräver mätning enligt
-mätformuläret mätas av en mätman och föras in i mätformuläret. Ett viktcertifikat ska utfärdas av en 
-mätman eller av tillverkaren när båt säljs förstagången.
-### A.12.2 Mätformuläret ska sändas tillsammans med eventuell certifieringsavgift till
-certifieringsmyndigheten, inom sex månader efter avslutad mätning.
-### A.12.3 Vid mottagande av ett korrekt ifyllt mätformulär och avgift inom den stipulerade tidsramen kan
-certifieringsmyndigheten utfärda ett mätbrev. Mätformulär i original behålls av
-certifieringsmyndigheten.
+(i) För en båt som inte tidigare varit certifierad ska alla föremål som kräver mätning enligt mätformuläret mätas av en mätman och föras in i mätformuläret. Ett viktcertifikat ska utfärdas av en  mätman eller av tillverkaren när båt säljs förstagången.
+
+(ii) Mätformuläret ska sändas tillsammans med eventuell certifieringsavgift till certifieringsmyndigheten, inom sex månader efter avslutad mätning.
+
+(iii) Vid mottagande av ett korrekt ifyllt mätformulär och avgift inom den stipulerade tidsramen kan certifieringsmyndigheten utfärda ett mätbrev. Mätformulär i original behålls av certifieringsmyndigheten.
+
 ## A.13 Mätbrevets giltighet 
 ### A.13.1 Ett mätbrev blir ogiltigt när:
-#### (a) giltighetsdatum passerats.
-#### (b) båten byter ägare.
-#### (c) ändring eller reparation görs som kräver mätning enligt mätformulär, utöver vad som är tillåtet
+(i) giltighetsdatum passerats.
+
+(ii) båten byter ägare.
+
+(iii) ändring eller reparation görs som kräver mätning enligt mätformulär, utöver vad som är tillåtet
 underhåll.
-#### (d) korrektionsvikter flyttas eller förändras.
-#### (e) om uppgift om korrektionsvikter saknas i mätbrevet.
+
+(iv) korrektionsvikter flyttas eller förändras.
+
+(v) om uppgift om korrektionsvikter saknas i mätbrevet.
+
 ## A.14 Omcertifiering
-### A.14.1 När mätbrevets giltighetsdatum passerats ska ägaren ansöka hos certifieringsmyndigheten om ett
-nytt mätbrev tillsammans med eventuell avgift. Ett nytt mätbrev kan därefter utfärdas till ägaren.
-### A.14.2 Vid ägarbyte ska den nye ägaren inom 12 månader ansöka hos certifieringsmyndigheten om ett
-nytt mätbrev och erlägga eventuell avgift. Ett nytt mätbrev kan därefter utfärdas till den nye ägaren.
-### A.14.3 Om ett föremål som kräver mätning enligt mätformuläret har ändrats ska det aktuella föremålet
-mätas om av en mätman och resultatet föras in i ett nytt mätformulär. Det nya formuläret ska sändas till 
-certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt 
-samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren..
-### A.14.4 Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt 
-mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad 
-mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter 
-utfärdas till ägaren.
+(i) När mätbrevets giltighetsdatum passerats ska ägaren ansöka hos certifieringsmyndigheten om ett nytt mätbrev tillsammans med eventuell avgift. Ett nytt mätbrev kan därefter utfärdas till ägaren.
+
+(ii) Vid ägarbyte ska den nye ägaren inom 12 månader ansöka hos certifieringsmyndigheten om ett nytt mätbrev och erlägga eventuell avgift. Ett nytt mätbrev kan därefter utfärdas till den nye ägaren.
+
+(iii) Om ett föremål som kräver mätning enligt mätformuläret har ändrats ska det aktuella föremålet mätas om av en mätman och resultatet föras in i ett nytt mätformulär. Det nya formuläret ska sändas till  certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
+
+(iv) Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
 
 AVDELNING B – GODKÄNNANDE AV BÅT
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
