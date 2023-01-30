@@ -403,14 +403,20 @@ Roderbladet ska vara tillverkat av glasfiberarmerad polyester.
 ### E.5.4 DIMENSIONER
 Roder ska tillverkas i en form som är godkänd av NKF.
 #### (a) Dimensioner minimum maximum
-Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm
-Längd på roderblad från förligaste punkt till aktersta punkt 245 mm 260 mm
-Bredden på roderbladets profil 100 mm från nedersta punkten 18 mm
-Bredden på roderbladets profil 300 mm från nedersta punkten 20 mm
-Bredden på roderbladets profil 500 mm från nedersta punkten 23 mm
-Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm
+Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm.
 
-Roderbladet får slipas och spacklas intill 50 mm från för och akterkant. 
+Längd på roderblad från förligaste punkt till aktersta punkt 245 mm 260 mm.
+
+Bredden på roderbladets profil 100 mm från nedersta punkten 18 mm.
+
+Bredden på roderbladets profil 300 mm från nedersta punkten 20 mm.
+
+Bredden på roderbladets profil 500 mm från nedersta punkten 23 mm.
+
+Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm.
+
+Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
+
 ### E.5.5 RORKULT
 (i) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
 
@@ -493,19 +499,20 @@ Mast ska ha en fast likränna och får vara konad i toppen med början ovanför 
 
 ### F.4.6 DIMENSIONER
 #### (a) Dimensioner minimum maximum
-Mastlängd 7025 mm 7125 mm
-Mastsektion mellan 0-punkten och 5200mm;
-långskepps 75 mm
-tvärskepps 56 mm
-Mätmärkesbredd 10 mm
-Mastmätmärkeshöjder;
-nedre punkten 750 mm (min)
-övre punkten 6950 mm (max)
-Spinnakerfallshöjd 5860 mm 5870 mm
-Spinnakerbomsfäste 780 mm 1 110 mm
-Spridare;
-längd 600 mm 640 mm
-höjd 3240 mm 3250 mm
+Mastlängd 7025 mm 7125 mm.
+
+Mastsektion mellan 0-punkten och 5200mm; långskepps 75 mm, tvärskepps 56 mm.
+
+Mätmärkesbredd 10 mm.
+
+Mastmätmärkeshöjder; nedre punkten 750 mm (min), övre punkten 6950 mm (max).
+
+Spinnakerfallshöjd 5860 mm 5870 mm.
+
+Spinnakerbomsfäste 780 mm 1 110 mm.
+
+Spridare;längd 600 mm 640 mm, höjd 3240 mm 3250 mm.
+
 ### F.4.7 VIKT minimum maximum
 Mastvikt 9,5 kg
 ## F.5 Bom
@@ -535,8 +542,9 @@ Beslag eller spinnakerbomshölster för stuvning av spinnakerbom.
 
 ### F.5.6 DIMENSIONER
 #### (a) Dimensioner minimum maximum
-Mätmärkesbredd 10 mm
-Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm
+Mätmärkesbredd 10 mm.
+
+Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm.
 ### F.5.7 VIKT minimum
 Bomvikt 3 kg
 ## F.6 Spinnakerbom
@@ -552,8 +560,10 @@ Bomvikt 3 kg
 ### F.6.5 BESLAG
 #### (a) Beslag är valfria.
 ### F.6.6 DIMENSIONER minimum maximum
-Tvärsektion på spinnakerbommens rundhult 25 mm
-Spinnakerbomslängd 2200 mm
+Tvärsektion på spinnakerbommens rundhult 25 mm.
+
+Spinnakerbomslängd 2200 mm.
+
 ### F.6.7 VIKT minimum
 Spinnakerbomsvikt 1 kg
 ## F7 Stående rigg
@@ -660,25 +670,38 @@ Klassmärket ska överensstämma med dimensioner och föreskrifter i mätdiagram
 (v) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, fallhornsskädda med fästanordning,Cunninghamögla/-talja, lattfickeförstärkning, elastiskt band för lattfickor, ändbeslag för lattfickor, mast- och bomtravare, snörplina med justeranordning, 2 fönster, 1 fönster för att se fockens akterlik, kontrastband, segel identifikation, segelmakarmärke, mätdekal, tell tails. 
 ### G.5.3 DIMENSIONER
 #### (a) Dimensioner minimum maximum
-Akterlikslängd 6400 mm 6600 mm
-Kvartsbredd 2120 mm 2220 mm
-Halvbredd 1670 mm 1770 mm
-Trekvartsbredd 1120 mm 1220 mm
-Övre bredd 300 mm från fallhornspunkten mm 450 mm
-Underliksmedian 6200 mm 6400 mm
-Fallhornsbredd 120 mm
-Dukvikt i seglets huvuddel 180 gr/m2
-Fönster yta (per fönster) 0,25 m2
-Avståndet från fönster till segellik 100 mm
-Primärförstärkning 500 mm
-Lattfickelängd, icke genomgående lattor 1000 mm
-Lattfickebredd 60 mm
-Fallhornspunkten till skärningspunkten akterlik och
-centrumlinjen för översta lattfickan 1050 mm
-Fallhornspunkten till skärningspunkten förlik och
-centrumlinjen för översta lattfickan 1150 mm
-Skothornspunkten till skärningspunkten akterlik och
-centrumlinjen för nedersta lattfickan 1200 mm
+Akterlikslängd 6400 mm 6600 mm.
+
+Kvartsbredd 2120 mm 2220 mm.
+
+Halvbredd 1670 mm 1770 mm.
+
+Trekvartsbredd 1120 mm 1220 mm.
+
+Övre bredd 300 mm från fallhornspunkten mm 450 mm.
+
+Underliksmedian 6200 mm 6400 mm.
+
+Fallhornsbredd 120 mm.
+
+Dukvikt i seglets huvuddel 180 gr/m2.
+
+Fönster yta (per fönster) 0,25 m2.
+
+Avståndet från fönster till segellik 100 mm.
+
+Primärförstärkning 500 mm.
+
+Lattfickelängd, icke genomgående lattor 1000 mm.
+
+Lattfickebredd 60 mm.
+
+Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan 1050 mm.
+
+Fallhornspunkten till skärningspunkten förlik och centrumlinjen för översta lattfickan 1150 mm.
+
+Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1200 mm.
+
 ## G.6 Försegel
 ### G.6.1 UPPBYGGNAD
 (i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
@@ -691,24 +714,38 @@ centrumlinjen för nedersta lattfickan 1200 mm
 
 ### G.6.2 DIMENSIONER
 #### (a) Dimensioner minimum maximum
-Förlikslängd 5450 mm 5550 mm
-Akterlikslängd 5050 mm 5150 mm
-Underlikslängd 2200 mm 2300 mm
-Underliksmedian 5400 mm 5500 mm
-Halvbredd 1100 mm 1180 mm
-Trekvartsbredd 570 mm 650 mm
-Fallhornsbredd 40 mm
-Dukvikt i seglets huvuddel 180 gr/m2
-Lattfickelängd undre 600 mm
-Lattfickelängd mellersta 500 mm
-Lattfickelängd övre 400 mm
-Lattfickebredd 50 mm
-Fönsterhöjd (vardera) 200 mm
-Fönsterlängd (vardera) 900 mm
-Fallhornspunkten till skärningspunkten akterlik och
-centrumlinjen för översta lattfickan 1250 mm
-Skothornspunkten till skärningspunkten akterlik och
-centrumlinjen för nedersta lattfickan 1250 mm
+Förlikslängd 5450 mm 5550 mm.
+
+Akterlikslängd 5050 mm 5150 mm.
+
+Underlikslängd 2200 mm 2300 mm.
+
+Underliksmedian 5400 mm 5500 mm.
+
+Halvbredd 1100 mm 1180 mm.
+
+Trekvartsbredd 570 mm 650 mm.
+
+Fallhornsbredd 40 mm.
+
+Dukvikt i seglets huvuddel 180 gr/m2.
+
+Lattfickelängd undre 600 mm.
+
+Lattfickelängd mellersta 500 mm.
+
+Lattfickelängd övre 400 mm.
+
+Lattfickebredd 50 mm.
+
+Fönsterhöjd (vardera) 200 mm.
+
+Fönsterlängd (vardera) 900 mm.
+
+Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan 1250 mm.
+
+Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1250 mm.
+
 ## G.7 Spinnaker
 ### G.7.1 UPPBYGGNAD
 (i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
@@ -719,20 +756,31 @@ centrumlinjen för nedersta lattfickan 1250 mm
 
 ### G.7.2 DIMENSIONER
 #### (a) Dimensioner minimum maximum
-Stående lik längd 5800 mm 6000 mm
-Underlikslängd 3600 mm 3800 mm
-Underliksmedian 6700 mm 6900 mm
-Halvbredd 3900 mm 4100 mm
-Dukvikt i seglets huvuddel 38 gr/m2
-Primärförstärkning 500 mm
+Stående lik längd 5800 mm 6000 mm.
+
+Underlikslängd 3600 mm 3800 mm.
+
+Underliksmedian 6700 mm 6900 mm.
+
+Halvbredd 3900 mm 4100 mm.
+
+Dukvikt i seglets huvuddel 38 gr/m2.
+
+Primärförstärkning 500 mm.
+
 # Del III – Appendix
 AVDELNING H – RITNINGAR
 ## H.1 Officiella ritningar är förvarade hos den licensierade tillverkaren.
 ### H.1.1 KONSTRUKTIONSRITNINGAR
-Ritning nr
-Grundritning 000408
-Linjeritning 001111
-Spantruta 001112
-Däcksritning 010131
-Sammanställning 000202
-Kölritning 001206
+#### (a) Ritning nr
+(i) Grundritning 000408.
+
+(ii) Linjeritning 001111.
+
+(iii) Spantruta 001112.
+
+(iv) Däcksritning 010131.
+
+(v) Sammanställning 000202.
+
+(vi) Kölritning 001206.
