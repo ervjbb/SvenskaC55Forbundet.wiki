@@ -1,42 +1,48 @@
 # Del 1 - Administration
 AVDELNING A – ALLMÄNNA REGLER
 ## A.1 Typ av klassregler
-### A.1.1 Dessa regler är förbjudande klassregler.
+Dessa regler är förbjudande klassregler.
 ## A.2 Språk
-### A.2.1 Klassens officiella språk är svenska och vid tvist angående översättning ska den svenska texten gälla.
-### A.2.2 Ordet ”ska” och är tvingande och ordet ”får” är tillåtande.
+(i) Klassens officiella språk är svenska och vid tvist angående översättning ska den svenska texten gälla.
+
+(ii) Ordet ”ska” och är tvingande och ordet ”får” är tillåtande.
+
 ## A.3 Förkortningar
-### A.3.1 SSF Svenska Seglarförbundet
-NKF Svenska C55 Förbundet
-RSR Redskapsreglerna
-KSR Kappseglingsreglerna
+(i) SSF Svenska Seglarförbundet.
+
+(ii) NKF Svenska C55 Förbundet.
+
+(iii) RSR Redskapsreglerna.
+
+(iv) KSR Kappseglingsreglerna.
+
 ## A.4 Myndighet och ansvar
-### A.4.1 Certifieringsmyndighet för klassen är SSF som ska samarbeta med NKF i alla frågor som rör de här
+(i) Certifieringsmyndighet för klassen är SSF som ska samarbeta med NKF i alla frågor som rör de här
 klassreglerna.
-### A.4.2 Varken SSF, en förbundsmätman eller NKF har något rättsligt ansvar med avseende på de här
-klassreglerna eller mätnoggrannhet och inga krav kan ställas med avseende på dem.
-### A.4.3 Oberoende av de här klassreglerna kan certifieringsmyndigheten dra in ett mätbrev, och ska göra
+
+(ii) Varken SSF, en förbundsmätman eller NKF har något rättsligt ansvar med avseende på de här klassreglerna eller mätnoggrannhet och inga krav kan ställas med avseende på dem.
+
+(iii) Oberoende av de här klassreglerna kan certifieringsmyndigheten dra in ett mätbrev, och ska göra
 det på uppmaning av SSF.
+
 ## A.5 Klassens administration
-### A.5.1 SSFs funktioner i enlighet med de här klassreglerna kan delegeras till NKF.
+SSFs funktioner i enlighet med de här klassreglerna kan delegeras till NKF.
 ## A.6 ISAF regler
-### A.6.1 De här klassreglerna ska läsas tillsammans med RSR, och mätning ska utföras i enlighet med dem
-om inte annat föreskrivs. När en term används i sin definierade betydelse är den skriven i fet stil om
-den är definierad i RSR och ”kursiv” stil om den är definierad i KSR.
+De här klassreglerna ska läsas tillsammans med RSR, och mätning ska utföras i enlighet med dem om inte annat föreskrivs. När en term används i sin definierade betydelse är den skriven i fet stil om den är definierad i RSR och ”kursiv” stil om den är definierad i KSR.
 ## A.7 Seglingsföreskrifter
-### A.7.1 De här klassreglerna får ändras av seglingsföreskrifter om klassförbundet tillåter det.
+De här klassreglerna får ändras av seglingsföreskrifter om klassförbundet tillåter det.
 ## A.8 Ändringar i klassregler
-### A.8.1 Ändringar i de här klassreglerna ska föreslås av NKF med anmodan om godkännande av SSF.
-### A.8.2 SSF kan anmoda C55 Förbundet att ändra de här klassreglerna.
+(i) Ändringar i de här klassreglerna ska föreslås av NKF med anmodan om godkännande av SSF.
+
+(ii) SSF kan anmoda C55 Förbundet att ändra de här klassreglerna.
+
 ## A.9 Tolkningar av klassregler
 ### A.9.1 ALLMÄNT
-#### (a) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om
-tolkningen.
+#### (a) Tolkningar av klassregler ska göras av NKF som snarast möjligt ska informera SSF om tolkningen.
 #### (b) En tolkning kan endast begäras av en medlem i NKF eller av en protestkommitté.
 #### (c) En tolkning kan överklagas till SSF endast av en medlem i NKF
 ### A.9.2 VID EN REGATTA
-#### a) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta
-göras av en protestkommitté.
+#### a) Om NKF av praktiska och tidsmässiga skäl inte kan utföra tolkning av klassregler, får detta göras av en protestkommitté.
 #### b) Denna tolkning gäller bara under den regattan.
 #### c) SSF och NKF ska informeras om tolkningen så snart som praktiskt möjligt efter regattan.
 ## A.10 Nationell klassavgift och byggplåt
