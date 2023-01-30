@@ -86,6 +86,7 @@ underhåll.
 (iv) Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
 
 __AVDELNING B – GODKÄNNANDE AV BÅT__
+
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
 ## B.1 Mätbrev
 Båten ska ha ett giltigt mätbrev inklusive värden för eventuella korrektionsvikter.
