@@ -88,34 +88,23 @@ underhåll.
 AVDELNING B – GODKÄNNANDE AV BÅT
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
 ## B.1 Mätbrev
-### B.1.1 Båten ska ha ett giltigt mätbrev inklusive värden för eventuella korrektionsvikter.
+Båten ska ha ett giltigt mätbrev inklusive värden för eventuella korrektionsvikter.
 ## B.2 Certifieringsmärke
-### B.2.1 Föremål som kräver certifieringsmärke ska ha ett sådant .
+Föremål som kräver certifieringsmärke ska ha ett sådant .
 ## B.3 Byggplåt
-### B.3.1 Certifieringsmyndighetens båtindentitet (HIN-kod) ska vara ingjuten i akterspegeln på SB sida.
+Certifieringsmyndighetens båtindentitet (HIN-kod) ska vara ingjuten i akterspegeln på SB sida.
 ## B.4 Klassmärke
-### B.4.1 Ett giltigt klassmärke ska vara applicerat på insida akterspegeln. BB sida.
+Ett giltigt klassmärke ska vara applicerat på insida akterspegeln. BB sida.
 ## B.5 Jämförande kontrollmätning
-Om den situationen uppstår att en båt vid en regatta, genom ett protestförfarande, påstås inte vara i 
-överensstämmelse med Klassreglerna, på grund av en egenskap som påstås vara reglerad i Klassreglerna 
-och protestkommittén finner att Klassreglerna saknar en tillämpbar reglering av den ifrågavarande 
-egenskapen, bör protestkommittén tillämpa följande metod:
+Om den situationen uppstår att en båt vid en regatta, genom ett protestförfarande, påstås inte vara i överensstämmelse med Klassreglerna, på grund av en egenskap som påstås vara reglerad i Klassreglerna och protestkommittén finner att Klassreglerna saknar en tillämpbar reglering av den ifrågavarande egenskapen, bör protestkommittén tillämpa följande metod:
 
-a) Minst 5 referensbåtar ska tas ut bland de i regattan deltagande båtarna genom lottning.
+(i) Minst 5 referensbåtar ska tas ut bland de i regattan deltagande båtarna genom lottning.
 
-b) Den ifrågasatta egenskapen kontrolleras genom mätning, både på den båt som ska kontrolleras och 
-referensbåtarna med identisk mätmetod.
+(ii) Den ifrågasatta egenskapen kontrolleras genom mätning, både på den båt som ska kontrolleras och referensbåtarna med identisk mätmetod.
 
-c) Om den uppmätta egenskapen på den båt som protesten avser inte ligger inom det intervall som bildas 
-av delen på referensbåtarna, ska protestkommittén genast rikta en fråga till NKF:s styrelse, som utan 
-fördröjning ska besluta om avvikelsen ska anses strida mot Klassreglerna eller ej. Beslutet får fattas 
-med enkel majoritet och vid lika röstetal har ordföranden utslagsröst. Om Styrelsen inte kan 
-sammanträda inom en timme från det att dess ordförande fått frågan från protestkommittén, ska 
-protestkommittén besluta i frågan på mätorganisationens rekommendationer. Ett sådant beslut är bara 
-giltigt under den aktuella regattan.
+(iii) Om den uppmätta egenskapen på den båt som protesten avser inte ligger inom det intervall som bildas av delen på referensbåtarna, ska protestkommittén genast rikta en fråga till NKF:s styrelse, som utan fördröjning ska besluta om avvikelsen ska anses strida mot Klassreglerna eller ej. Beslutet får fattas med enkel majoritet och vid lika röstetal har ordföranden utslagsröst. Om Styrelsen inte kan sammanträda inom en timme från det att dess ordförande fått frågan från protestkommittén, ska protestkommittén besluta i frågan på mätorganisationens rekommendationer. Ett sådant beslut är bara giltigt under den aktuella regattan.
 
-d) Fallet i sin helhet ska rapporteras till SSF snarast möjligt och NKF ska söka justera Klassreglerna 
-snarast för att reglera den ifrågasatta egenskapen.
+(iv) Fallet i sin helhet ska rapporteras till SSF snarast möjligt och NKF ska söka justera Klassreglerna snarast för att reglera den ifrågasatta egenskapen.
 
 # DEL II – Föreskrifter och begränsningar
 Besättningen och båten ska överensstämma med reglerna i Del II vid tävling. Mätning som föreskrivs i Del II, med 
@@ -125,16 +114,12 @@ I den här avdelningen finns regler som endast kontrolleras i samband med kappse
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
 ## C.1 Besättning
 ### C.1.1 BEGRÄNSNING
-(a) Besättningen ska bestå av minst 2 personer.
+(i) Besättningen ska bestå av minst 2 personer.
 
-(b) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar
-med samma besättning. Dock får besättningens sammansättning ändras under förutsättning att
-detta anmälts till seglingsnämnden senast före första seglingens start. Dessutom kan
-seglingsnämnden efter begäran medge ändring under seglingens gång om speciella skäl
-föreligger, tex. sjukdom. Ändringar av besättningens sammansättning utan begäran eller
-godkännande leder ovillkorligen till diskvalifikation i alla seglingarna.
+(ii) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar med samma besättning. Dock får besättningens sammansättning ändras under förutsättning att detta anmälts till seglingsnämnden senast före första seglingens start. Dessutom kan seglingsnämnden efter begäran medge ändring under seglingens gång om speciella skäl föreligger, tex. sjukdom. Ändringar av besättningens sammansättning utan begäran eller godkännande leder ovillkorligen till diskvalifikation i alla seglingarna.
 
-(c) Ingen begränsning av besättningens totalvikt.
+(iii) Ingen begränsning av besättningens totalvikt.
+
 ## C.2 Reklam
 ### C.2.1 BEGRÄNSNINGAR
 Båten får bara föra sådan reklam som tillåts i KSR, Appendix G, Kategori C
@@ -145,6 +130,7 @@ Båten får bara föra sådan reklam som tillåts i KSR, Appendix G, Kategori C
 
 (ii) Ett flytplagg med en flytkraft om minst 50 N för varje besättningsmedlem. Uppblåsbara
 flyttvästar godkända enligt CE-norm är tillåtna.
+
 #### (b) Frivilligt
 (i) Elektronisk eller mekanisk tidtagarutrustning.
 
@@ -174,52 +160,41 @@ löpande rigg.
 ### C.4.2 VIKT
 Båtens vikt i torrt tillstånd skall vara minimum 530 kg
 ### C.4.3 KORREKTIONSVIKTER
-#### (a) Eventuella korrektionsvikter, om sådana är nödvändiga för att uppnå minimivikten, ska vara placerade i 
-främre delen av sidostuvfacken. Korrektionsvikter ska vara fastsatta eller stuvade på så sätt att de inte kan 
-lossna eller komma ur läge i någon riktning, även om båten broachar eller kapsejsar. Se även reglerna 
-A.14.4 och B.1.1.
+Eventuella korrektionsvikter, om sådana är nödvändiga för att uppnå minimivikten, ska vara placerade i främre delen av sidostuvfacken. Korrektionsvikter ska vara fastsatta eller stuvade på så sätt att de inte kan lossna eller komma ur läge i någon riktning, även om båten broachar eller kapsejsar. Se även reglerna A.14 och B.1.
+
 ## C.5 Skrov
 ### C.5.1 UNDERHÅLL
-#### (a) Normalt underhåll såsom målning och polering är tillåtet.
+Normalt underhåll såsom målning och polering är tillåtet.
 ## C.6 Skrovbihang
 ### C.6.1 UNDERHÅLL
-#### (a) Normalt underhåll såsom målning och polering är tillåtet.
+Normalt underhåll såsom målning och polering är tillåtet.
 ### C.6.2 BEGRÄNSNINGAR
-#### (a) Bara en köl och ett roder ska användas på en regatta som omfattar mindre än 5 på varandra
-följande dagar, utom när ett skrovbihang har förkommit eller skadats så mycket att det inte kan
-repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens godkännande.
+Bara en köl och ett roder ska användas på en regatta som omfattar mindre än 5 på varandra följande dagar, utom när ett skrovbihang har förkommit eller skadats så mycket att det inte kan repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens godkännande.
 ### C.6.3 KÖL
 #### (a) Användning
-(i) Kölen ska fixeras i sitt nedersta läge med en låssprint och får ej hissas under kappsegling.
+Kölen ska fixeras i sitt nedersta läge med en låssprint och får ej hissas under kappsegling.
 ### C.6.4 RODER
 #### (a) Användning
-(i) Rodret ska vara i sitt nedersta läge.
+Rodret ska vara i sitt nedersta läge.
 ## C.7 Rigg
 ### C.7.1 UNDERHÅLL
-#### (a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
+Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
 ### C.7.2 BEGRÄNSNINGAR
-#### (a) Bara en omgång av rundhult och stående rigg ska användas på en regatta som omfattar mindre
-än 5 på varandra följande dagar, utom när ett föremål har förkommit eller skadats så mycket att 
-det inte kan repareras. Ersättning av ett sådant får bara göras med regattanämndens godkännande.
+Bara en omgång av rundhult och stående rigg ska användas på en regatta som omfattar mindre än 5 på varandra följande dagar, utom när ett föremål har förkommit eller skadats så mycket att det inte kan repareras. Ersättning av ett sådant får bara göras med regattanämndens godkännande.
 ### C.7.3 MAST
 #### (a) Användning
-(i) Masten ska placeras i mastfoten så att mastroten inte kan flytta sig i långskeppsled eller vrida sig
-sidledes under pågående kappsegling
+Masten ska placeras i mastfoten så att mastroten inte kan flytta sig i långskeppsled eller vrida sig sidledes under pågående kappsegling
 ### C.7.4 Bom
 #### (a) Användning
-(i) Skärningspunkten mellan akterkant mastens rundhult och översidan av bommens
-rundhult, båda förlängda om det behövs, ska inte befinna sig lägre än mastens nedre
-punkt när bommens rundhult befinner sig 90° mot mastens rundhult.
+Skärningspunkten mellan akterkant mastens rundhult och översidan av bommens rundhult, båda förlängda om det behövs, ska inte befinna sig lägre än mastens nedre punkt när bommens rundhult befinner sig 90° mot mastens rundhult.
 ### C.7.5 SPINNAKERBOM
 #### (a) Användning
-(i) Spinnakerbommen får endast användas till att spira spinnaker och försegel då ena änden av 
-spinnakerbommen är fixerad i sin bygel på masten.
+Spinnakerbommen får endast användas till att spira spinnaker och försegel då ena änden av spinnakerbommen är fixerad i sin bygel på masten.
 ### C.7.6 STÅENDE RIGG
 #### (a) Användning
 (i) Rigglänkar och vantskruvar får inte justeras under kappsegling.
 
-(ii) Förstag är obligatoriskt och ska möta däcket framför focken. Wire i focken är ej att
-betrakta som förstag. Förstagsprofil är ej tillåtet.
+(ii) Förstag är obligatoriskt och ska möta däcket framför focken. Wire i focken är ej att betrakta som förstag. Förstagsprofil är ej tillåtet.
 
 ### C.7.7 LÖPANDE RIGG
 #### (a) Användning
@@ -227,94 +202,102 @@ betrakta som förstag. Förstagsprofil är ej tillåtet.
 
 (ii) Försegelskot skall löpa direkt mellan försegel och block på travare på skotskena.
 
-(iv) Utväxling av fockskotet är fri. Anordning för justering av fockskotet i tvärskeppsled (barber haul 
-eller in haul) är inte tillåtet.
+(iv) Utväxling av fockskotet är fri. Anordning för justering av fockskotet i tvärskeppsled (barber haul eller in haul) är inte tillåtet.
 
 ## C.8 Segel
 ### C.8.1 UNDERHÅLL
-#### (a) Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
+Normalt underhåll är tillåtet och kräver inte ommätning och om-certifiering.
 ### C.8.2 BEGRÄNSNINGAR
-#### (a) Inte fler än 1 storsegel, 1 fock och 1 spinnaker ska finnas ombord.
-#### (b) Inte fler än 1 storsegel, 1 fock, och 1 spinnaker ska användas på en regatta, som omfattar mindre
-än 5 på varandra följande dagar, utom när ett segel har förkommit eller skadats så mycket att det
-inte kan repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens godkännande.
+(i) Inte fler än 1 storsegel, 1 fock och 1 spinnaker ska finnas ombord.
+
+(ii) Inte fler än 1 storsegel, 1 fock, och 1 spinnaker ska användas på en regatta, som omfattar mindre än 5 på varandra följande dagar, utom när ett segel har förkommit eller skadats så mycket att det inte kan repareras. Ersättning av ett sådant får bara göras med tävlingsnämndens godkännande.
+
 ### C.8.3 STORSEGEL
 #### (a) Identifikation
 (i) Segelnummer och nationalitetsbokstäver ska överensstämma med KSR.
 
-(ii) Segelnummer får avvika från det som finns ingjutet i akterspegeln på SB sida om inte samma 
-kombination av nationalitetsbeteckning och segelnummer förekommer hos någon annan båt i den 
-kappseglingen eller regattan.
+(ii) Segelnummer får avvika från det som finns ingjutet i akterspegeln på SB sida om inte samma kombination av nationalitetsbeteckning och segelnummer förekommer hos någon annan båt i den kappseglingen eller regattan.
 
 #### (b) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner 
-till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
-(ii) Seglets högsta synliga punkt, projicerad 90° mot mastens rundhult, ska inte befinna
-sig högre än mastens övre punkt. Skärningspunkten mellan akterliket och överkant av
-bommens rundhult, båda förlängda om det behövs, ska inte befinna sig akter om
-bommens yttre punkt.
+(ii) Seglets högsta synliga punkt, projicerad 90° mot mastens rundhult, ska inte befinna sig högre än mastens övre punkt. Skärningspunkten mellan akterliket och överkant av bommens rundhult, båda förlängda om det behövs, ska inte befinna sig akter om bommens yttre punkt.
 
-(iv)Förliksrep eller travare ska vara i mastens likrännor.
+(iv) Förliksrep eller travare ska vara i mastens likrännor.
 
 ### C.8.4 FOCK
 #### (a) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner 
-till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
 ### C.8.5 SPINNAKER
 #### (a) Identifikation
 Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR. 
 #### (b) Användning
-(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till 
-havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
+(i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.7.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
 AVDELNING D – SKROV
 ## D.1 Ingående delar
 ### D.1.1 Obligatoriskt
-#### (a) Skrovskal.
-#### (b) Däck, som bildar både däck, durk och köllåda.
-#### (c) Flyttankar.
-#### (d) Balksystem.
-#### (e) Költrumma.
-#### (f) Piedestal för storskot.
+(i) Skrovskal.
+
+(ii) Däck, som bildar både däck, durk och köllåda.
+
+(iii) Flyttankar.
+
+(iv) Balksystem.
+
+(v) Költrumma.
+
+(vi) Piedestal för storskot.
+
 ### D.1.2 Frivilligt
-#### (a) Avbärarlist.
-#### (b) Fästplatta för utombordsmotor.
-#### (c) Kompasshållare.
+(i) Avbärarlist.
+
+(ii) Fästplatta för utombordsmotor.
+
+(iii) Kompasshållare.
+
 ## D.2 Dimensioner
 Skrovets dimensioner ges i Appendix avdelning H1 Officiella ritningar
 ## D.3 Mätning
 ### D.3.1 
-#### (a) Mätning ska utföras i enlighet med RSR.
-#### (b) Det åligger tillverkaren att intyga att varje skrov och däck tillverkats i formar som kommit från
-en masterplugg för respektive detalj.
+(i) Mätning ska utföras i enlighet med RSR.
+
+(ii) Det åligger tillverkaren att intyga att varje skrov och däck tillverkats i formar som kommit från en masterplugg för respektive detalj.
+
 ## D.4 Certifiering
-### D.4.1 Skrovet ska överensstämma med Klassreglerna.
-### D.4.2 Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
+(i) Skrovet ska överensstämma med Klassreglerna.
+
+(ii) Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
+
 ## D.5 Identifikation av skrov
-### D.5.1 Skrovet ska ha Hull identifikation kod (HIN-kod) på akterspegeln
+Skrovet ska ha Hull identifikation kod (HIN-kod) på akterspegeln
 ## D.6 Tillverkare
-### D.6.1 Skrovet ska tillverkas av en av NKF godkänd tillverkare.
-### D.6.2 Alla formar ska vara godkända av NKF.
+(i) Skrovet ska tillverkas av en av NKF godkänd tillverkare.
+
+(ii) Alla formar ska vara godkända av NKF.
+
 ## D.7 Skrovskal
 ### D.7.1 MATERIAL
-#### (a) Skrovskalet ska byggas av glasfiberarmerad polyester.
+Skrovskalet ska byggas av glasfiberarmerad polyester.
 ### D.7.2 UPPBYGGNAD
-#### (a) Skrovskalet skall byggas i en form som byggts på den av NKF.
-godkända masterpluggen.
-#### (b) Uppbyggnaden av skrovskalet skall följa av NKF godkända instruktioner.
+(i) Skrovskalet skall byggas i en form som byggts på den av NKF godkända masterpluggen.
+
+(ii) Uppbyggnaden av skrovskalet skall följa av NKF godkända instruktioner.
+
 ## D.8 Däck
 ### D.8.1 MATERIAL
-#### (a) Däcket ska byggas av glasfiberarmerad polyester.
+Däcket ska byggas av glasfiberarmerad polyester.
 ### D.8.2 UPPBYGGNAD
-#### (a) Däcket skall byggas i en form som byggts på den av NKF godkända masterpluggen.
-#### (b) Uppbyggnaden av däcket skall följa av NKF godkända instruktioner.
+(i) Däcket skall byggas i en form som byggts på den av NKF godkända masterpluggen.
+
+(ii) Uppbyggnaden av däcket skall följa av NKF godkända instruktioner.
+
 ## D.9 Flyttankar
 ### D.9.1 UPPBYGGNAD
-#### (a) Flytmedel ska bestå av luft.
+Flytmedel ska bestå av luft.
 ## D.10 Avbärarlist
-### D.10.1 Avbärarlist är frivillig.
+Avbärarlist är frivillig.
 ## D.11 Skrov
 ### D.11.1 BESLAG
 #### (a) Obligatoriskt
@@ -349,8 +332,7 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 (vii) Lås för rorkult.
 
-(viii) Krängband ska fästas i minst 4 av de 7 fästpunkterna på var sida på sittbrunnsdurken avsedda  för detta. Materialet till krängbanden är fritt. Krängbandens längd får inte justeras under  pågående kappsegling och får maximalt vara sådan att måttet mellan respektive 
-krängbandsöglas mest avlägsna del och durken mitt emellan dess båda fästpunkter i durken är  högst 45 cm. 
+(viii) Krängband ska fästas i minst 4 av de 7 fästpunkterna på var sida på sittbrunnsdurken avsedda  för detta. Materialet till krängbanden är fritt. Krängbandens längd får inte justeras under  pågående kappsegling och får maximalt vara sådan att måttet mellan respektive krängbandsöglas mest avlägsna del och durken mitt emellan dess båda fästpunkter i durken är  högst 45 cm. 
 
 (ix) Inspektionslucka/or i flyttank under förutsättning att lock inte oavsiktlig kan ryckas bort.
 
@@ -377,19 +359,22 @@ AVDELNING E – SKROVBIHANG
 ## E.2 Dimensioner
 Skrovbihangens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 ## E.3 Mätning
-### E.3.1 Mätning ska utföras i enlighet med RSR.
+Mätning ska utföras i enlighet med RSR.
 ## E.4 Köl
 ### E.4.1 CERTIFIERING
-#### (a) Kölen ska överensstämma med Klassreglerna.
-#### (b) Reparation och spackling av kölskada är tillåtet utan om-certifiering
+(i) Kölen ska överensstämma med Klassreglerna.
+
+(ii) Reparation och spackling av kölskada är tillåtet utan om-certifiering.
+
 ### E.4.2 TILLVERKARE
-#### (a) Tillverkare ska godkännas av NKF
+Tillverkare ska godkännas av NKF.
 ### E.4.3 MATERIAL
-#### (a) Köl ska vara av glasfiberarmerad polyester och bly.
+Köl ska vara av glasfiberarmerad polyester och bly.
 ### E.4.4 UPPBYGGNAD OCH FORM
-#### (a) Köl ska byggas i en form som byggts på den av NKF godkända
-masterpluggen.
-#### (b) Uppbyggnaden av kölen ska följa av NKF godkända instruktioner.
+(i) Köl ska byggas i en form som byggts på den av NKF godkända masterpluggen.
+
+(ii) Uppbyggnaden av kölen ska följa av NKF godkända instruktioner.
+
 ### E.4.5 BESLAG
 #### (a) Obligatoriskt
 (i) Upphängningsbeslag.
@@ -403,56 +388,72 @@ masterpluggen.
 170 kg 190 kg
 ## E.5 Roder, rorkult och rorkultsförlängning
 ### E.5.1 CERTIFIERING
-#### (a) Roder ska överensstämma med Klassreglerna.
-#### (b) Roderbladet får vara fast eller fällbart.
-#### (c) Reparation och spackling av roderskada är tillåtet utan om-certifiering.
+(i) Roder ska överensstämma med Klassreglerna.
+
+(ii) Roderbladet får vara fast eller fällbart.
+
+(iii) Reparation och spackling av roderskada är tillåtet utan om-certifiering.
+
 ### E.5.2 TILLVERKARE
-#### (a) Tillverkare ska godkännas av NKF. 
+Tillverkare ska godkännas av NKF. 
 ### E.5.3 MATERIAL
-#### (a) Roderbladet ska vara tillverkat av glasfiberarmerad polyester.
+Roderbladet ska vara tillverkat av glasfiberarmerad polyester.
 ### E.5.4 DIMENSIONER
 Roder ska tillverkas i en form som är godkänd av NKF.
-minimum maximum
+#### (a) Dimensioner minimum maximum
 Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm
 Längd på roderblad från förligaste punkt till aktersta punkt 245 mm 260 mm
 Bredden på roderbladets profil 100 mm från nedersta punkten 18 mm
 Bredden på roderbladets profil 300 mm från nedersta punkten 20 mm
 Bredden på roderbladets profil 500 mm från nedersta punkten 23 mm
 Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm
+
 Roderbladet får slipas och spacklas intill 50 mm från för och akterkant. 
-### E.5.5 
-#### (a) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
-#### (b) Rorkultsförlängning. Material och dimension är fritt. 
+### E.5.5 RORKULT
+(i) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
+
+(ii) Rorkultsförlängning. Material och dimension är fritt.
+
 ### E.5.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
 AVDELNING F – RIGG
 ## F.1 Ingående delar
 ### F.1.1 Obligatoriskt
-#### (a) Mast.
-#### (b) Bom.
-#### (c) Stående rigg.
-#### (d) Löpande rigg.
+(i) Mast.
+
+(ii) Bom.
+
+(iii) Stående rigg.
+
+(iv) Löpande rigg.
+
 ### F.1.2 Frivilligt
-(a) Spinnakerbom
+Spinnakerbom
 ## F.2 Allmänt
 ### F.2.1 MÄTNING
-#### (a) Mätning ska utföras i enlighet med RSR.
-#### (b) Mastens 0-punkt mastens rotpunkt.
+(i) Mätning ska utföras i enlighet med RSR.
+
+(ii) Mastens 0-punkt mastens rotpunkt.
+
 ## F.3 Dimensioner
 Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 ## F.4 Mast
 ### F.4.1 CERTIFIERING
-#### (a) Mast och beslag ska överensstämma med Klassreglerna.
-#### (b) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera mast hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
-#### (c) Förbundsmätmannen ska certifiera mast och ska signera godkännandemarkeringen samt datera den med datum för inmätning.
-#### (d) Reparation och spackling av mastskada är tillåtet utan om-certifiering
+(i) Mast och beslag ska överensstämma med Klassreglerna.
+
+(ii) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera mast hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
+
+(iii) Förbundsmätmannen ska certifiera mast och ska signera godkännandemarkeringen samt datera den med datum för inmätning.
+
+(iV) Reparation och spackling av mastskada är tillåtet utan om-certifiering.
+
 ### F.4.2 TILLVERKARE
-#### (a) Tillverkare är valfri
+Tillverkare är valfri
 ### F.4.3 MATERIAL
-#### (a) Mast ska vara av aluminiumlegering. Den får vara eloxerad.
+Mast ska vara av aluminiumlegering. Den får vara eloxerad.
 ### F.4.4 UPPBYGGNAD
-#### (a) Mast ska ha en fast likränna och får vara konad i toppen med början ovanför toppvantens infästning i masten.
+Mast ska ha en fast likränna och får vara konad i toppen med början ovanför toppvantens infästning i masten.
 ### F.4.5 BESLAG
 #### (a) Obligatoriskt
 (i) Masttoppsbeslag.
@@ -489,7 +490,7 @@ Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 (v) Block med fästanordning för spinnakerboms nedhal.
 
 ### F.4.6 DIMENSIONER
-minimum maximum
+#### (a) Dimensioner minimum maximum
 Mastlängd 7025 mm 7125 mm
 Mastsektion mellan 0-punkten och 5200mm;
 långskepps 75 mm
@@ -507,14 +508,16 @@ höjd 3240 mm 3250 mm
 Mastvikt 9,5 kg
 ## F.5 Bom
 ### F.5.1 CERTIFIERING
-#### (a) Bom och beslag ska överensstämma med Klassreglerna.
-#### (b) Reparation och spackling av bomskada är tillåtet utan om-certifiering.
+(i) Bom och beslag ska överensstämma med Klassreglerna.
+
+(ii) Reparation och spackling av bomskada är tillåtet utan om-certifiering.
+
 ### F.5.2 TILLVERKARE
-#### (a) Tillverkare är valfri.
+Tillverkare är valfri.
 ### F.5.3 MATERIAL
-#### (a) Bom ska vara av aluminiumlegering. Den får vara eloxerad.
+Bom ska vara av aluminiumlegering. Den får vara eloxerad.
 ### F.5.4 UPPBYGGNAD
-#### (a) Bom ska ha en fast likränna och får vara snedkapad i akterkant.
+Bom ska ha en fast likränna och får vara snedkapad i akterkant.
 ### F.5.5 BESLAG
 #### (a) Obligatoriskt
 (i) Fästanordning för storskot.
@@ -526,7 +529,7 @@ Mastvikt 9,5 kg
 (iv) Fästanordning för bom.
 
 #### (b) Frivilligt
-(i) Beslag eller spinnakerbomshölster för stuvning av spinnakerbom.
+Beslag eller spinnakerbomshölster för stuvning av spinnakerbom.
 
 ### F.5.6 DIMENSIONER
 #### (a) Dimensioner minimum maximum
