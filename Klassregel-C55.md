@@ -109,7 +109,9 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 # DEL II – Föreskrifter och begränsningar
 Besättningen och båten ska överensstämma med reglerna i Del II vid tävling. Mätning som föreskrivs i Del II, med 
 undantag för Avdelning C, förutom C 4,2 Vikt, är del av inmätning och ska utföras av förbundsmätman.
+
 __AVDELNING C – VILLKOR VID TÄVLING__
+
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
 ## C.1 Besättning
@@ -236,6 +238,7 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 (i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.8.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
 __AVDELNING D – SKROV__
+
 ## D.1 Ingående delar
 ### D.1.1 Obligatoriskt
 (i) Skrovskal.
@@ -346,6 +349,7 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 
 __AVDELNING E – SKROVBIHANG__
+
 ## E.1 Ingående delar
 ### E.1.1 (a) Obligatoriskt
 (i) Köl.
@@ -426,6 +430,7 @@ Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
 __AVDELNING F – RIGG__
+
 ## F.1 Ingående delar
 ### F.1.1 Obligatoriskt
 (i) Mast.
@@ -633,6 +638,7 @@ Material är valfritt.
 
 
 __AVDELNING G – SEGEL__
+
 ## G.1 Ingående delar
 ### G.1.1 Obligatoriskt
 (i) Storsegel.
