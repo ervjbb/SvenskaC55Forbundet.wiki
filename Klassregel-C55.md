@@ -241,7 +241,7 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 __AVDELNING D – SKROV__
 
 ## D.1 Ingående delar
-### D.1.1 Obligatoriskt
+### (a) Obligatoriskt
 (i) Skrovskal.
 
 (ii) Däck, som bildar både däck, durk och köllåda.
@@ -254,7 +254,7 @@ __AVDELNING D – SKROV__
 
 (vi) Piedestal för storskot.
 
-### D.1.2 Frivilligt
+### (b) Frivilligt
 (i) Avbärarlist.
 
 (ii) Fästplatta för utombordsmotor.
@@ -264,18 +264,19 @@ __AVDELNING D – SKROV__
 ## D.2 Dimensioner
 Skrovets dimensioner ges i Appendix avdelning H1 Officiella ritningar
 ## D.3 Mätning
-### D.3.1 
+
 (i) Mätning ska utföras i enlighet med RSR.
 
 (ii) Det åligger tillverkaren att intyga att varje skrov och däck tillverkats i formar som kommit från en masterplugg för respektive detalj.
 
 ## D.4 Certifiering
+
 (i) Skrovet ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
 
 ## D.5 Identifikation av skrov
-Skrovet ska ha Hull identifikation kod (HIN-kod) på akterspegeln
+Skrovet ska ha Hull Identifikation kod (HIN-kod) på akterspegeln.
 ## D.6 Tillverkare
 (i) Skrovet ska tillverkas av en av NKF godkänd tillverkare.
 
@@ -352,14 +353,14 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 __AVDELNING E – SKROVBIHANG__
 
 ## E.1 Ingående delar
-### E.1.1 (a) Obligatoriskt
+### (a) Obligatoriskt
 (i) Köl.
 
 (ii) Roder.
 
 (iv) Rorkult.
 
-(b) Frivilligt.
+### (b) Frivilligt
 
 (i) Rorkultsförlängning.
 
@@ -433,7 +434,7 @@ Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg
 __AVDELNING F – RIGG__
 
 ## F.1 Ingående delar
-### F.1.1 Obligatoriskt
+### (a) Obligatoriskt
 (i) Mast.
 
 (ii) Bom.
@@ -442,7 +443,7 @@ __AVDELNING F – RIGG__
 
 (iv) Löpande rigg.
 
-### F.1.2 Frivilligt
+### (b) Frivilligt
 Spinnakerbom
 ## F.2 Allmänt
 ### F.2.1 MÄTNING
@@ -519,7 +520,7 @@ Spinnakerbomsfäste 780 mm 1 110 mm.
 
 Spridare;längd 600 mm 640 mm, höjd 3240 mm 3250 mm.
 
-### F.4.7 VIKT minimum maximum
+### F.4.7 VIKT minimum
 Mastvikt 9,5 kg
 ## F.5 Bom
 ### F.5.1 CERTIFIERING
@@ -647,12 +648,12 @@ Material är valfritt.
 __AVDELNING G – SEGEL__
 
 ## G.1 Ingående delar
-### G.1.1 Obligatoriskt
+### (a) Obligatoriskt
 (i) Storsegel.
 
 (ii) Försegel.
 
-### G.1.2 Frivilligt
+### (b) Frivilligt
 Spinnaker
 ## G.2 Mätning
 (i) Mätning ska utföras i enlighet med RSR.
