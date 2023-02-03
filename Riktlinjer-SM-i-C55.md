@@ -21,7 +21,7 @@ Start kl. 16:00
 ### Aftersail
 Daily first prisutdelning
 ### Årsmöte
-C55 Förbundets Årsmöte
+C55 Förbundets informationsmöte
 ## Lördag
 Start kl. 10:00
 4-5 seglingar
