@@ -20,14 +20,13 @@ Start kl. 16:00
 2 seglingar
 ### Aftersail
 Daily first prisutdelning
-### Informationsmöte C55 klassen
-C55 Förbundets informationsmöte
 ## Lördag
 Start kl. 10:00
 4-5 seglingar
 Aftersail
 Daily first prisutdelning
 ### Regattamiddag
+C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
 ## Söndag
 Start kl. 09:00
 3 seglingar
