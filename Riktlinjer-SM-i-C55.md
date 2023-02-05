@@ -96,6 +96,3 @@ Information om olika boendemöjligheter är önskvärd. Om det pågår andra
 arrangemang i närheten av kappseglingsområdet är det trevligt att få information
 om dessa. 
 
-December 2018
-Svenska C55 förbundet
-www.c55sweden.com
