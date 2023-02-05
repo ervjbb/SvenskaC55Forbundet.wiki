@@ -149,7 +149,7 @@ flyttvästar godkända enligt CE-norm är tillåtna.
 
 ### C.3.2 SOM INTE FÅR ANVÄNDAS 
 #### (a) Obligatoriskt
-(i) Bogserlina, minst 10 m lång och minst 8 mm diameter.
+(i) Bogserlina, minst 10 m lång och minst 10 mm diameter.
 
 (ii) En paddel, minst 1600 mm lång och minst 0,060 m2 bladyta.
 
