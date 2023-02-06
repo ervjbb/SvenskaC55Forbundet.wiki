@@ -5,7 +5,6 @@ Daily first priser.
 Publikvänligt upplägg med bana nära land.
 Bra möjligheter för övernattning vid race-base (allt för sammanhållningen).
 Bra möjligheter för båtar i vatten.
-Tillhandahålla plats för samling till årsmöte, som hålls efter fredagens seglingar.
 Toalett, dusch och omklädningsmöjligheter i tillräcklig omfattning.
 Bra parkeringsmöjligheter för bilar och släp.
 Aftersail med enklare mat och dryck (korv, hamburgare eller liknande, öl, vin, 
