@@ -2,13 +2,13 @@
 
 East
 
-Lars Gradén 070 545 46 947
+Lars Gradén 070 545 46 947 (Norrtälje)
+Magnus Gustasson 0725 771473 (Nyköping)
+Leif Andersson (Motala)
 
 West
 
 Gunnar Malmberg 070 81 936 10 
-
- 
 
 Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar. Dessa utfärdas av mätmännen. Kontakta dem vid frågor.
 
