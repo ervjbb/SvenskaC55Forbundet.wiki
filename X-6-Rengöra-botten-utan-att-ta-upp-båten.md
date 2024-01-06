@@ -1,3 +1,5 @@
+Här kommer ett tips från Björn Sandberg:
+
 Om du behöver tvätta botten på en C55 så ﬁnns det ett sätt att göra det med båten
 liggandes i sjön:
 
@@ -7,7 +9,7 @@ liggandes i sjön:
 
 När du drar i de två tamparna  med upphissad köl kommer båten att börja luta. Fäst dem när du har fått den lutning som du behöver för att kunna tvätta halva boten.
 
-Du kan göra tvärt om också, dvs fästa de två tamparna och dra luta båten genom att dra i storfallet.
+Du kan göra tvärt om också, dvs fästa de två tamparna och dra i storfallet.
 
 Det blir ganska bra kraft i linorna så det är bra att vara två och ta en lina var för att enklare binda fast linorna när rätt lutning är uppnådd.
 
