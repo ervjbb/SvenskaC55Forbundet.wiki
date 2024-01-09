@@ -6,7 +6,7 @@ Lars Gradén 070 545 46 947 (Norrtälje)
 
 Magnus Gustasson 0725 771473 (Nyköping)
 
-Leif Andersson (Motala)
+Leif Andersson 070 7231991 (Motala) leif andersson11 gmail com
 
 West
 
