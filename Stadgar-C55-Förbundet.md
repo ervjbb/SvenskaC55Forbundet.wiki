@@ -70,8 +70,7 @@ mötet.
 Vid upplösning av klassförbundet ska dess tillgångar överföras till Svenska Seglarförbundet.
 # KAPITEL II – ÅRSMÖTE
 ## § 13 Ordinarie årsmöte
-Ordinarie årsmöte ska hållas årligen under perioden 1/6 – 31/8 på tid och plats enligt 
-styrelsens beslut.
+Ordinarie årsmöte ska hållas årligen under nästkommande års första kvartal på tid och plats eller som videokonferens enligt styrelsens beslut.
 Styrelsen kallar till ordinarie årsmöte genom skriftligt meddelande till medlemmarna och SSF 
 senast 21 dagar före mötet. Kallelsen ska innehålla förslag till dagordning, verksamhets- och 
 förvaltningsberättelser, eventuella motioner samt styrelsens kommentarer, styrelsens egna 
