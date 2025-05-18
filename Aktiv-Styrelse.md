@@ -1,13 +1,13 @@
 # Styrelsen
 
-Thomas Wrande - Ordförande och kassör Tel: 070 619 67 14
+Martin Hansen - Ordförande och kassör Tel: xxx xxxx
 
 Johan Bärring - Ledamot Tel: 070 98 65637
 
-Oscar Johansson - Ledamot Tel: 0704973708
+Oscar Johansson - Ledamot Tel: 070 49 73708
 
 Hugo Johansson - Ledamot
 
-Rickard Lautman - Ledamot
+Richard Lautmann - Ledamot
 
-Kontakta oss gärna vid frågor! Antingen genom telefon eller skicka ett mail till thomas.wrande@gmail.com
+Kontakta oss gärna vid frågor! Antingen genom telefon eller skicka ett mail till johan.barring@bahnhof.se
