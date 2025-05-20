@@ -6,6 +6,7 @@ Allmänna bestämmelser.
 C55-förbundet företräder C55 klassen.
 ## §2 Ändamål
 C55-förbundet bildat 20 november 2002 har till ändamål att:
+
 a) C55-förbundet verkar för att stärka C55:an som entypsklass och för att kappsegling med 
 C55:an ej i onödan ska fördyras,
 
@@ -120,54 +121,82 @@ tillställa styrelsen motion i ärendet.
 Det åvilar styrelsen att avge yttrande till årsmötet över inlämnad motion.
 ## § 18 Mötesordning
 Vid ordinarie årsmöte ska följande frågor upptas till behandling: 
+
 a) Årsmötets öppnande
+
 b) Upprop och upprättande av röstlängd
+
 c) Val av justeringsman att jämte mötesordföranden justera årsmötets protokoll
+
 d) Val av rösträknare
+
 e) Fråga angående mötets behöriga utlysande
+
 f) Val av ordförande samt sekreterare för mötet
+
 g) Styrelsens verksamhets- och förvaltningsrapport
+
 h) Revisionsberättelse
+
 i) Fråga om ansvarsfrihet för styrelsen
+
 j) Val av ordförande samt två (2) ledamöter enligt §19
+
 k) Val av två revisorer och två revisorsuppleanter
+
 l) Val av tre ledamöter i valnämnd
+
 m) Behandling av motioner
+
 n) Övriga ärenden vilka styrelsen vill lägga fram för årsmötets beslut
+
 o) Fastställande av utgifts- och inkomststat samt årsavgift för kommande 
 verksamhetsår
+
 p) Övriga frågor
+
 q) Årsmötets avslutande
+
 KAPITEL III - FÖRBUNDSSTYRELSE
 ## § 19 Sammansättning
 Styrelsen ska bestå av ordförande och minst fyra (4) ledamöter.
+
 Ordföranden väljs på ett (1) år.
+
 Övriga ledamöter väljs på två (2) år, varav två väljs udda år och två jämna år.
+
 Klasstränare kan adjungeras till styrelsen.
+
 ## § 20 Kallelse, beslutsmässighet
 Styrelsen sammanträder på kallelse av ordförande och är beslutsmässig då ordförande 
 (eller vice ordförande) och minst två (2) ledamöter är närvarande och om beslutet är ense.
+
 Röstning får ej ske genom fullmakt.
-Stadgar för C55-förbundet, 2011
+
 ## § 21 Arbetsutskott
 Styrelsen äger inom sig utse arbetsutskott bestående av högst tre ledamöter.
 Arbetsutskottet sammanträder på kallelse av utskottets ordförande och är beslutsmässig då 
 samtliga är närvarande.
 ## § 22 Åligganden
-Styrelsen är gemensamt ansvarig för förvaltningen av förbundets tillgångar. Det åligger 
-styrelsen - med den begränsningen som följer av särskilda bestämmelser i dessa stadgar –
+Styrelsen är gemensamt ansvarig för förvaltningen av förbundets tillgångar. 
+
+Det åligger styrelsen - med den begränsningen som följer av särskilda bestämmelser i dessa stadgar –
 att verka för att fullgöra klassförbundets mål enligt § 2 och från tid till annan överenskomma 
 med SSF om lämplig ansvarsfördelning mellan SSF och klassförbundet.
+
 Styrelsen fördelar arbetsuppgifterna inom sig.
+
 ## § 23 Styrelsen, kommittéer och arbetsgruppen
 Styrelsen har rätt att tillsätta kommittéer och arbetsgrupper när så erfordras.
 KAPITEL IV – VALNÄMND
 ## § 24 Sammansättning
 Årsmötet tillsätter genom val en valnämnd bestående av ordförande och två ledamöter.
-För uppdrag inom välnämnden är ledamot av styrelsen, revisorer och revisorssuppleant icke 
+
+För uppdrag inom valnämnden är ledamot av styrelsen, revisorer och revisorssuppleant icke 
 valbar.
 ## § 25 Valnämndens uppgift
 Valnämnden åligger att upprätta förslag på kandidater till styrelsen enligt § 19, revisorer och 
 revisorsuppleanter enligt § 10 och § 18.
+
 Det åligger valnämnden också att senast 35 dagar före ordinarie årsmöte till styrelsen 
 inkomma med för årsmötet ställda förslag.
