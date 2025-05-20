@@ -3,8 +3,10 @@ Alla är välkomna som medlemmar i Svenska C55 förbundet. Medlemsavgiften anvä
 
 Medlemsavgifter:
 
-Rorsman med privatägd båt eller klubb-båt 250:- 
-Stödjande senior 100:- 
+Rorsman med privatägd båt eller klubb-båt 250:-
+
+Stödjande senior 100:-
+
 Junior rorsman 50:- 
 
 Anmäl dig genom att betala till C55-förbundets plusgiro: 1007510-9
