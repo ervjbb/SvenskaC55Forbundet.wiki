@@ -1,10 +1,10 @@
 # Styrelsen
 
-Martin Hansen - Ordförande och kassör. email: open60 at gmail.com
+Martin Hansen - Ordförande och kassör
 
-Johan Bärring - Ledamot Tel: 070 98 65637
+Johan Bärring - Ledamot
 
-Oscar Johansson - Ledamot Tel: 070 49 73708
+Oscar Johansson - Ledamot
 
 Hugo Johansson - Ledamot
 
