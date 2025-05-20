@@ -1,4 +1,6 @@
-# Auktoriserade mätmän
+Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar.
+
+Auktoriserade mätmän för C55:
 
 East
 
@@ -12,9 +14,13 @@ West
 
 Gunnar Malmberg 070 81 936 10 
 
-Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar. Dessa utfärdas av mätmännen. Kontakta dem vid frågor.
+Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de kan inte väga båten. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka i så fall med viktcertifikatet med mätprotokollet till SSF.
 
-C55 klassen använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll.
+Vid köp av begagnad C55 som redan har ett registrerat vikt- och mätprotokoll på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen.
+
+C55 Förbundet innehar en kalibrerad våg för vägningen.
+
+C55 Förbundet använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll.
 
 För ett mätbrev behöver mätmannen mäta de mått som är angivna i Klassregeln (se menyerna ovan) och kontrollera viktprotokollet, alternativt väga båten om inget sådant finns. Därefter skickar båtens ägare in mätprotokollet i original till seglarförbundets mätbrevskontor, adressen hittas på www.svensksegling.se.
 
