@@ -1,6 +1,12 @@
 # Medlemskap
-Alla är välkomna som medlemmar i Svenska C55 förbundet. Medlemsavgiften är:
+Alla är välkomna som medlemmar i Svenska C55 förbundet. Medlemsavgiften används främst för att betala SSF för rättigheten att arrangera Svenskt Mästerskap (2000:- per SM), samt för att bekosta träningsverksamhet. Som medlem i förbundet har man rätt att rösta vid årsmötet samt deltaga i vårt SM.
 
-Privatägd båt 250:- Klubb-båt 250:- Stödjande senior 100:- Junior 50:- Anmäl dig genom att betala till C55-förbundets plusgiro: 1007510-9
+Medlemsavgifter:
 
-Vi betalning uppge: Namn, email adress, båtens skrovnummer, klubbförkortning
+Rorsman med privatägd båt eller klubb-båt 250:- 
+Stödjande senior 100:- 
+Junior rorsman 50:- 
+
+Anmäl dig genom att betala till C55-förbundets plusgiro: 1007510-9
+
+Vi betalning uppge: Namn, email, båtens skrovnummer (sista tre siffrorna), klubbförkortning
