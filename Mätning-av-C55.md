@@ -14,7 +14,7 @@ West
 
 Gunnar Malmberg 070 81 936 10 
 
-Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de kan inte väga båten. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka i så fall med viktcertifikatet med mätprotokollet till SSF.
+Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka i så fall med viktcertifikatet med mätprotokollet till SSF. Om en lokal mätman ger sig på att också väga båten ska det påpekas att den ska vägas med riggen liggande i (inte seglen) men rodret ska tas ur båten.
 
 Vid köp av begagnad C55 som redan har ett registrerat vikt- och mätprotokoll på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen.
 
