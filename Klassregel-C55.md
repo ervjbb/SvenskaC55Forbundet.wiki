@@ -448,10 +448,10 @@ Spinnakerbom
 
 (ii) Mastens 0-punkt mastens rotpunkt.
 
-### F.3 Dimensioner
+#### F.2.2 Dimensioner
 Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
-### F.4 Mast
-#### F.4.1 CERTIFIERING
+### F.3 Mast
+#### F.3.1 CERTIFIERING
 (i) Mast och beslag ska överensstämma med Klassreglerna.
 
 (ii) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera mast hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
@@ -460,13 +460,13 @@ Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 
 (iV) Reparation och spackling av mastskada är tillåtet utan om-certifiering.
 
-#### F.4.2 TILLVERKARE
+#### F.3.2 TILLVERKARE
 Tillverkare är valfri
-#### F.4.3 MATERIAL
+#### F.3.3 MATERIAL
 Mast ska vara av aluminiumlegering. Den får vara eloxerad.
-#### F.4.4 UPPBYGGNAD
+#### F.3.4 UPPBYGGNAD
 Mast ska ha en fast likränna och får vara konad i toppen med början ovanför toppvantens infästning i masten.
-#### F.4.5 BESLAG
+#### F.3.5 BESLAG
 ##### (a) Obligatoriskt
 (i) Masttoppsbeslag.
 
@@ -501,7 +501,7 @@ Mast ska ha en fast likränna och får vara konad i toppen med början ovanför 
 
 (v) Block med fästanordning för spinnakerboms nedhal.
 
-#### F.4.6 DIMENSIONER
+#### F.3.6 DIMENSIONER
 ##### (a) Dimensioner minimum maximum
 Mastlängd 7025 mm 7125 mm.
 
@@ -517,21 +517,21 @@ Spinnakerbomsfäste 780 mm 1 110 mm.
 
 Spridare;längd 600 mm 640 mm, höjd 3240 mm 3250 mm.
 
-#### F.4.7 VIKT minimum
+#### F.3.7 VIKT minimum
 Mastvikt 9,5 kg
-### F.5 Bom
-#### F.5.1 CERTIFIERING
+### F.3 Bom
+#### F.34.1 CERTIFIERING
 (i) Bom och beslag ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av bomskada är tillåtet utan om-certifiering.
 
-#### F.5.2 TILLVERKARE
+#### F.4.2 TILLVERKARE
 Tillverkare är valfri.
-#### F.5.3 MATERIAL
+#### F.4.3 MATERIAL
 Bom ska vara av aluminiumlegering. Den får vara eloxerad.
-#### F.5.4 UPPBYGGNAD
+#### F.4.4 UPPBYGGNAD
 Bom ska ha en fast likränna och får vara snedkapad i akterkant.
-#### F.5.5 BESLAG
+#### F.4.5 BESLAG
 ##### (a) Obligatoriskt
 (i) Fästanordning för storskot.
 
@@ -544,45 +544,45 @@ Bom ska ha en fast likränna och får vara snedkapad i akterkant.
 ##### (b) Frivilligt
 Beslag eller spinnakerbomshölster för stuvning av spinnakerbom.
 
-#### F.5.6 DIMENSIONER
+#### F.4.6 DIMENSIONER
 ##### (a) Dimensioner minimum maximum
 Mätmärkesbredd 10 mm.
 
 Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm.
-#### F.5.7 VIKT minimum
+#### F.4.7 VIKT minimum
 Bomvikt 3 kg
-### F.6 Spinnakerbom
-#### F.6.1 CERTIFIERING
+### F.5 Spinnakerbom
+#### F.5.1 CERTIFIERING
 (i) Spinnakerbom och beslag ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av spinnakerbomskada är tillåtet utan om-certifiering.
 
-#### F.6.2 TILLVERKARE
+#### F.5.2 TILLVERKARE
 Tillverkare är valfri.
-#### F.6.3 MATERIAL
+#### F.5.3 MATERIAL
 Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
-#### F.6.4 UPPBYGGNAD
+#### F.5.4 UPPBYGGNAD
 Spinnakerbom får vara konad i ändarna.
-#### F.6.5 BESLAG
+#### F.5.5 BESLAG
 Beslag är valfria.
-#### F.6.6 DIMENSIONER
+#### F.5.6 DIMENSIONER
 ##### (a) Dimensioner minimum maximum
 
 Tvärsektion på spinnakerbommens rundhult 25 mm.
 
 Spinnakerbomslängd 2200 mm.
 
-#### F.6.7 VIKT minimum
+#### F.5.7 VIKT minimum
 Spinnakerbomsvikt 1 kg.
-### F.7 Stående rigg
-#### F.7.1 CERTIFIERING
+### F.6 Stående rigg
+#### F.6.1 CERTIFIERING
 (i) Stående rigg ska överensstämma med Klassreglerna. 
 (ii) Ingen certifiering behövs.
-#### F.7.2 TILLVERKARE
+#### F.6.2 TILLVERKARE
 Tillverkare är valfri.
-#### F.7.3 MATERIAL
+#### F.6.3 MATERIAL
 Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten).
-#### F.7.4 UPPBYGGNAD
+#### F.6.4 UPPBYGGNAD
 ##### (a) Obligatoriskt
 (i) Ett förstag av wire.
 
@@ -590,7 +590,7 @@ Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är t
 
 (iii) Två undervant av wire.
 
-#### F.7.5 BESLAG
+#### F.6.5 BESLAG
 ##### (a) Frivilligt
 (i) Vantskruvar.
 
@@ -602,17 +602,17 @@ Förstagets diameter 3 mm.
 
 Vantdiameter 3 mm.
 
-### F.8 Löpande Rigg
-#### F.8.1 CERTIFIERING
+### F.6 Löpande Rigg
+#### F.7.1 CERTIFIERING
 (i) Löpande rigg ska överensstämma med klassreglerna.
 
 (ii) Ingen certifiering behövs.
 
-#### F.8.2 TILLVERKARE
+#### F.7.2 TILLVERKARE
 Tillverkare är valfri
-#### F.8.3 MATERIAL
+#### F.7.3 MATERIAL
 Material är valfritt.
-#### F.8.4 UPPBYGGNAD
+#### F.7.4 UPPBYGGNAD
 ##### (a) Obligatoriskt
 (i) Storfall.
 
