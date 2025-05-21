@@ -116,7 +116,7 @@ __AVDELNING C – VILLKOR VID TÄVLING__
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
 ## C.1 Besättning
-### C.1.1 BEGRÄNSNING
+### C1.1 BEGRÄNSNING
 (i) Besättningen ska bestå av minst 2 personer.
 
 (ii) Båt som startar i kappsegling som består av flera delseglingar skall genomföra alla delseglingar med samma besättning. Dock får besättningens sammansättning ändras under förutsättning att detta anmälts till seglingsnämnden senast före första seglingens start. Dessutom kan seglingsnämnden efter begäran medge ändring under seglingens gång om speciella skäl föreligger, tex. sjukdom. Ändringar av besättningens sammansättning utan begäran eller godkännande leder ovillkorligen till diskvalifikation i alla seglingarna.
@@ -240,8 +240,8 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 
 __AVDELNING D – SKROV__
 
-## D1 Skrov
-### D1.1 Ingående delar
+## D Skrov
+### D.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Skrovskal.
 
@@ -353,8 +353,8 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 __AVDELNING E – SKROVBIHANG__
 
-## E1 Skrovbihang
-### E.1.1 Ingående delar
+## E Skrovbihang
+### E.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Köl.
 
@@ -435,8 +435,8 @@ Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg
 
 __AVDELNING F – RIGG__
 
-## F1 Rigg
-### F.1.1 Ingående delar
+## F Rigg
+### F.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Mast.
 
