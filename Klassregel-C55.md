@@ -240,8 +240,9 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 
 __AVDELNING D – SKROV__
 
-## D.1 Ingående delar
-### (a) Obligatoriskt
+## D.1 Skrov
+### D1.1 Ingående delar
+#### (a) Obligatoriskt
 (i) Skrovskal.
 
 (ii) Däck, som bildar både däck, durk och köllåda.
@@ -254,58 +255,58 @@ __AVDELNING D – SKROV__
 
 (vi) Piedestal för storskot.
 
-### (b) Frivilligt
+#### (b) Frivilligt
 (i) Avbärarlist.
 
 (ii) Fästplatta för utombordsmotor.
 
 (iii) Kompasshållare.
 
-## D.2 Dimensioner
+### D.2 Dimensioner
 Skrovets dimensioner ges i Appendix avdelning H1 Officiella ritningar
-## D.3 Mätning
+### D.3 Mätning
 
 (i) Mätning ska utföras i enlighet med RSR.
 
 (ii) Det åligger tillverkaren att intyga att varje skrov och däck tillverkats i formar som kommit från en masterplugg för respektive detalj.
 
-## D.4 Certifiering
+### D.4 Certifiering
 
 (i) Skrovet ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
 
-## D.5 Identifikation av skrov
+### D.5 Identifikation av skrov
 Skrovet ska ha Hull Identifikation kod (HIN-kod) på akterspegeln.
-## D.6 Tillverkare
+### D.6 Tillverkare
 (i) Skrovet ska tillverkas av en av NKF godkänd tillverkare.
 
 (ii) Alla formar ska vara godkända av NKF.
 
-## D.7 Skrovskal
-### D.7.1 MATERIAL
+### D.7 Skrovskal
+#### D.7.1 MATERIAL
 Skrovskalet ska byggas av glasfiberarmerad polyester.
-### D.7.2 UPPBYGGNAD
+#### D.7.2 UPPBYGGNAD
 (i) Skrovskalet skall byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av skrovskalet skall följa av NKF godkända instruktioner.
 
-## D.8 Däck
-### D.8.1 MATERIAL
+### D.8 Däck
+#### D.8.1 MATERIAL
 Däcket ska byggas av glasfiberarmerad polyester.
-### D.8.2 UPPBYGGNAD
+#### D.8.2 UPPBYGGNAD
 (i) Däcket skall byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av däcket skall följa av NKF godkända instruktioner.
 
-## D.9 Flyttankar
-### D.9.1 UPPBYGGNAD
+### D.9 Flyttankar
+#### D.9.1 UPPBYGGNAD
 Flytmedel ska bestå av luft.
-## D.10 Avbärarlist
+### D.10 Avbärarlist
 Avbärarlist är frivillig.
-## D.11 Skrov
-### D.11.1 BESLAG
-#### (a) Obligatoriskt
+### D.11 Skrovbeslag
+#### D.11.1 BESLAG
+##### (a) Obligatoriskt
 Följande beslag ska vara placerade i enlighet med ritning C5.5-1.03:
 
 (i) Förstagsbeslag.
@@ -322,7 +323,7 @@ Följande beslag ska vara placerade i enlighet med ritning C5.5-1.03:
 
 (vii) Mastfot.
 
-#### (b) Frivilligt
+##### (b) Frivilligt
 Montering av beslag får inte äventyra lufttankarnas funktion.
 
 (i) Block, svirvelarm och skotlås för storsegelskot placerade på storskotspiedestal.
@@ -352,63 +353,64 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 __AVDELNING E – SKROVBIHANG__
 
-## E.1 Ingående delar
-### (a) Obligatoriskt
+## E.1 Skrovbihang
+### E.1.1 Ingående delar
+#### (a) Obligatoriskt
 (i) Köl.
 
 (ii) Roder.
 
 (iv) Rorkult.
 
-### (b) Frivilligt
+#### (b) Frivilligt
 
 (i) Rorkultsförlängning.
 
-## E.2 Dimensioner
+### E.2 Dimensioner
 Skrovbihangens dimensioner ges i Appendix avdelning H1 Officiella ritningar
-## E.3 Mätning
+### E.3 Mätning
 Mätning ska utföras i enlighet med RSR.
-## E.4 Köl
-### E.4.1 CERTIFIERING
+### E.4 Köl
+#### E.4.1 CERTIFIERING
 (i) Kölen ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av kölskada är tillåtet utan om-certifiering.
 
-### E.4.2 TILLVERKARE
+#### E.4.2 TILLVERKARE
 Tillverkare ska godkännas av NKF.
-### E.4.3 MATERIAL
+#### E.4.3 MATERIAL
 Köl ska vara av glasfiberarmerad polyester och bly.
-### E.4.4 UPPBYGGNAD OCH FORM
+#### E.4.4 UPPBYGGNAD OCH FORM
 (i) Köl ska byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av kölen ska följa av NKF godkända instruktioner.
 
-### E.4.5 BESLAG
-#### (a) Obligatoriskt
+#### E.4.5 BESLAG
+##### (a) Obligatoriskt
 (i) Upphängningsbeslag.
 
 (ii) Öglebult för att fästa kölhiss.
 
-#### (b) Frivilligt
+##### (b) Frivilligt
 (i) Kölkilar.
 
-### E.4.6 VIKT minimum maximum
+#### E.4.6 VIKT minimum maximum
 170 kg 190 kg
-## E.5 Roder, rorkult och rorkultsförlängning
-### E.5.1 CERTIFIERING
+### E.5 Roder, rorkult och rorkultsförlängning
+#### E.5.1 CERTIFIERING
 (i) Roder ska överensstämma med Klassreglerna.
 
 (ii) Roderbladet får vara fast eller fällbart.
 
 (iii) Reparation och spackling av roderskada är tillåtet utan om-certifiering.
 
-### E.5.2 TILLVERKARE
+#### E.5.2 TILLVERKARE
 Tillverkare ska godkännas av NKF. 
-### E.5.3 MATERIAL
+#### E.5.3 MATERIAL
 Roderbladet ska vara tillverkat av glasfiberarmerad polyester.
-### E.5.4 DIMENSIONER
+#### E.5.4 DIMENSIONER
 Roder ska tillverkas i en form som är godkänd av NKF.
-#### (a) Dimensioner minimum maximum
+##### (a) Dimensioner minimum maximum
 Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm.
 
 Längd på roderblad från förligaste punkt till aktersta punkt 245 mm 260 mm.
@@ -423,18 +425,19 @@ Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm.
 
 Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
 
-### E.5.5 RORKULT
+#### E.5.5 RORKULT
 (i) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
 
 (ii) Rorkultsförlängning. Material och dimension är fritt.
 
-### E.5.6 VIKT minimum
+#### E.5.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
 __AVDELNING F – RIGG__
 
-## F.1 Ingående delar
-### (a) Obligatoriskt
+## F.1 Rigg
+### F.1.1 Ingående delar
+#### (a) Obligatoriskt
 (i) Mast.
 
 (ii) Bom.
@@ -443,18 +446,18 @@ __AVDELNING F – RIGG__
 
 (iv) Löpande rigg.
 
-### (b) Frivilligt
+#### (b) Frivilligt
 Spinnakerbom
-## F.2 Allmänt
-### F.2.1 MÄTNING
+### F.2 Allmänt
+#### F.2.1 MÄTNING
 (i) Mätning ska utföras i enlighet med RSR.
 
 (ii) Mastens 0-punkt mastens rotpunkt.
 
-## F.3 Dimensioner
+### F.3 Dimensioner
 Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
-## F.4 Mast
-### F.4.1 CERTIFIERING
+### F.4 Mast
+#### F.4.1 CERTIFIERING
 (i) Mast och beslag ska överensstämma med Klassreglerna.
 
 (ii) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera mast hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
@@ -463,14 +466,14 @@ Riggens dimensioner ges i Appendix avdelning H1 Officiella ritningar
 
 (iV) Reparation och spackling av mastskada är tillåtet utan om-certifiering.
 
-### F.4.2 TILLVERKARE
+#### F.4.2 TILLVERKARE
 Tillverkare är valfri
-### F.4.3 MATERIAL
+#### F.4.3 MATERIAL
 Mast ska vara av aluminiumlegering. Den får vara eloxerad.
-### F.4.4 UPPBYGGNAD
+#### F.4.4 UPPBYGGNAD
 Mast ska ha en fast likränna och får vara konad i toppen med början ovanför toppvantens infästning i masten.
-### F.4.5 BESLAG
-#### (a) Obligatoriskt
+#### F.4.5 BESLAG
+##### (a) Obligatoriskt
 (i) Masttoppsbeslag.
 
 (ii) Vantinfästning.
@@ -493,7 +496,7 @@ Mast ska ha en fast likränna och får vara konad i toppen med början ovanför 
 
 (xi) Mastfotsbeslag med falltrissor.
 
-#### (b) Frivilligt
+##### (b) Frivilligt
 (i) En mekanisk vindindikator.
 
 (ii) Kompasshållare.
@@ -504,8 +507,8 @@ Mast ska ha en fast likränna och får vara konad i toppen med början ovanför 
 
 (v) Block med fästanordning för spinnakerboms nedhal.
 
-### F.4.6 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### F.4.6 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 Mastlängd 7025 mm 7125 mm.
 
 Mastsektion mellan 0-punkten och 5200mm; långskepps 75 mm, tvärskepps 56 mm.
@@ -520,22 +523,22 @@ Spinnakerbomsfäste 780 mm 1 110 mm.
 
 Spridare;längd 600 mm 640 mm, höjd 3240 mm 3250 mm.
 
-### F.4.7 VIKT minimum
+#### F.4.7 VIKT minimum
 Mastvikt 9,5 kg
-## F.5 Bom
-### F.5.1 CERTIFIERING
+### F.5 Bom
+#### F.5.1 CERTIFIERING
 (i) Bom och beslag ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av bomskada är tillåtet utan om-certifiering.
 
-### F.5.2 TILLVERKARE
+#### F.5.2 TILLVERKARE
 Tillverkare är valfri.
-### F.5.3 MATERIAL
+#### F.5.3 MATERIAL
 Bom ska vara av aluminiumlegering. Den får vara eloxerad.
-### F.5.4 UPPBYGGNAD
+#### F.5.4 UPPBYGGNAD
 Bom ska ha en fast likränna och får vara snedkapad i akterkant.
-### F.5.5 BESLAG
-#### (a) Obligatoriskt
+#### F.5.5 BESLAG
+##### (a) Obligatoriskt
 (i) Fästanordning för storskot.
 
 (ii) Anordning för uthal.
@@ -544,79 +547,79 @@ Bom ska ha en fast likränna och får vara snedkapad i akterkant.
 
 (iv) Fästanordning för bom.
 
-#### (b) Frivilligt
+##### (b) Frivilligt
 Beslag eller spinnakerbomshölster för stuvning av spinnakerbom.
 
-### F.5.6 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### F.5.6 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 Mätmärkesbredd 10 mm.
 
 Yttre punktens avstånd från akterkant av mastens rundhult 2400 mm.
-### F.5.7 VIKT minimum
+#### F.5.7 VIKT minimum
 Bomvikt 3 kg
-## F.6 Spinnakerbom
-### F.6.1 CERTIFIERING
+### F.6 Spinnakerbom
+#### F.6.1 CERTIFIERING
 (i) Spinnakerbom och beslag ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av spinnakerbomskada är tillåtet utan om-certifiering.
 
-### F.6.2 TILLVERKARE
+#### F.6.2 TILLVERKARE
 Tillverkare är valfri.
-### F.6.3 MATERIAL
+#### F.6.3 MATERIAL
 Spinnakerbom ska vara av aluminiumlegering. Den får vara eloxerad.
-### F.6.4 UPPBYGGNAD
+#### F.6.4 UPPBYGGNAD
 Spinnakerbom får vara konad i ändarna.
-### F.6.5 BESLAG
+#### F.6.5 BESLAG
 Beslag är valfria.
-### F.6.6 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### F.6.6 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 
 Tvärsektion på spinnakerbommens rundhult 25 mm.
 
 Spinnakerbomslängd 2200 mm.
 
-### F.6.7 VIKT minimum
+#### F.6.7 VIKT minimum
 Spinnakerbomsvikt 1 kg.
-## F7 Stående rigg
-### F.7.1 CERTIFIERING
+### F7 Stående rigg
+#### F.7.1 CERTIFIERING
 (i) Stående rigg ska överensstämma med Klassreglerna. 
 (ii) Ingen certifiering behövs.
-### F.7.2 TILLVERKARE
+#### F.7.2 TILLVERKARE
 Tillverkare är valfri.
-### F.7.3 MATERIAL
+#### F.7.3 MATERIAL
 Stående rigg ska vara av rostfritt stålwire med minst 7 trådar. (Dyform är tillåten).
-### F.7.4 UPPBYGGNAD
-#### (a) Obligatoriskt
+#### F.7.4 UPPBYGGNAD
+##### (a) Obligatoriskt
 (i) Ett förstag av wire.
 
 (ii) Två toppvant av wire.
 
 (iii) Två undervant av wire.
 
-### F.7.5 BESLAG
-#### (a) Frivilligt
+#### F.7.5 BESLAG
+##### (a) Frivilligt
 (i) Vantskruvar.
 
 (ii) Rigglänkar.
 
-### F.7.6 DIMENSIONER
-#### (a) Dimensioner minimum
+#### F.7.6 DIMENSIONER
+##### (a) Dimensioner minimum
 Förstagets diameter 3 mm.
 
 Vantdiameter 3 mm.
 
-## F.8 Löpande Rigg
-### F.8.1 CERTIFIERING
+### F.8 Löpande Rigg
+#### F.8.1 CERTIFIERING
 (i) Löpande rigg ska överensstämma med klassreglerna.
 
 (ii) Ingen certifiering behövs.
 
-### F.8.2 TILLVERKARE
+#### F.8.2 TILLVERKARE
 Tillverkare är valfri
-### F.8.3 MATERIAL
+#### F.8.3 MATERIAL
 Material är valfritt.
-### F.8.4 UPPBYGGNAD
-#### (a) Obligatoriskt
+#### F.8.4 UPPBYGGNAD
+##### (a) Obligatoriskt
 (i) Storfall.
 
 (ii) Storskot.
@@ -633,7 +636,7 @@ Material är valfritt.
 
 (x) Storsegels Cunninghamlina.
 
-#### (b) Frivilligt
+##### (b) Frivilligt
 (i) Spinnakerskot och -gaj.
 
 (ii) Spinnakerboms upp- och nedhal.
@@ -647,32 +650,33 @@ Material är valfritt.
 
 __AVDELNING G – SEGEL__
 
-## G.1 Ingående delar
-### (a) Obligatoriskt
+## G Segel
+### G.1 Ingående delar
+#### (a) Obligatoriskt
 (i) Storsegel.
 
 (ii) Försegel.
 
-### (b) Frivilligt
+#### (b) Frivilligt
 Spinnaker
-## G.2 Mätning
+### G.2 Mätning
 (i) Mätning ska utföras i enlighet med RSR.
 
 (ii) Lattor får sitta kvar i seglet vid mätning.
 
-## G.3 Certifiering
+### G.3 Certifiering
 (i) Segel ska överensstämma med klassreglerna.
  
 (ii) SSF kan utse en eller fler personer hos en tillverkare att mäta och certifiera segel hos den tillverkaren. En särskild licens ska utfärdas för det ändamålet.
 
 (iii) Storsegel och försegel ska certifieras med signerat och daterat certifieringsmärke vid halshornet och spinnaker vid fallhornet.
 
-## G.4 Segelmakare
+### G.4 Segelmakare
 Segelmakare är valfri.
-## G.5 Storsegel
-### G.5.1 IDENTIFIKATION
+### G.5 Storsegel
+#### G.5.1 IDENTIFIKATION
 Klassmärket ska överensstämma med dimensioner och föreskrifter i mätdiagram C 55 - KLASSMÄRKE.
-### G.5.2 UPPBYGGNAD
+#### G.5.2 UPPBYGGNAD
 (i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
 
 (ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
@@ -682,8 +686,8 @@ Klassmärket ska överensstämma med dimensioner och föreskrifter i mätdiagram
 (iv) Akterliket får inte befinna sig utanför en rak linje från aktre fallhornspunkten till skärningspunkten av akterliket och övre kanten av den övre lattfickan och en rak linje mellan skothornspunkten och skärningspunkten av akterliket och undre kanten av den nedersta lattfickan.
 
 (v) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, fallhornsskädda med fästanordning,Cunninghamögla/-talja, lattfickeförstärkning, elastiskt band för lattfickor, ändbeslag för lattfickor, mast- och bomtravare, snörplina med justeranordning, 2 fönster, 1 fönster för att se fockens akterlik, kontrastband, segel identifikation, segelmakarmärke, mätdekal, tell tails. 
-### G.5.3 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### G.5.3 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 Akterlikslängd 6400 mm 6600 mm.
 
 Kvartsbredd 2120 mm 2220 mm.
@@ -716,8 +720,8 @@ Fallhornspunkten till skärningspunkten förlik och centrumlinjen för översta 
 
 Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1200 mm.
 
-## G.6 Försegel
-### G.6.1 UPPBYGGNAD
+### G.6 Försegel
+#### G.6.1 UPPBYGGNAD
 (i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
 
 (ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester.
@@ -726,8 +730,8 @@ Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta
 
 (iv) Följande är tillåtet: sömnad, lim, tejp, likrep, hornringar, hakar, elastiskt band för lattfickor, lattfickeförstärkning, ändbeslag för lattfickor, snörplina med justeranordning, 2 fönster, 3 fönster för telltales, segelmakarmärke, kontrastband, tell tails mätdekal.
 
-### G.6.2 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### G.6.2 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 Förlikslängd 5450 mm 5550 mm.
 
 Akterlikslängd 5050 mm 5150 mm.
@@ -760,16 +764,16 @@ Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta
 
 Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1250 mm.
 
-## G.7 Spinnaker
-### G.7.1 UPPBYGGNAD
+### G.7 Spinnaker
+#### G.7.1 UPPBYGGNAD
 (i) Uppbyggnaden ska vara: mjukt segel, enkelduksegel.
 
 (ii) Seglets huvuddel ska endast bestå av samma typ av vävd duk. Fibrerna i duken ska vara av polyester eller polyamid.
 
 (iii) Följande är tillåtet: sömnad, lim, tejp, fallhornsskädda, skothorns skäddor, hornringar, segelmakarmärke, kontrastband, telltails, mätdekal, identifikations märke.
 
-### G.7.2 DIMENSIONER
-#### (a) Dimensioner minimum maximum
+#### G.7.2 DIMENSIONER
+##### (a) Dimensioner minimum maximum
 Stående lik längd 5800 mm 6000 mm.
 
 Underlikslängd 3600 mm 3800 mm.
