@@ -1,3 +1,4 @@
+
 Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar.
 
 Auktoriserade mätmän för C55:
@@ -24,4 +25,8 @@ C55 Förbundet använder Svenska Seglarförbundets service för att hantera mät
 
 För ett mätbrev behöver mätmannen mäta de mått som är angivna i Klassregeln (se menyerna ovan) och kontrollera viktprotokollet, alternativt väga båten om inget sådant finns. Därefter skickar båtens ägare in mätprotokollet i original till seglarförbundets mätbrevskontor, adressen hittas på www.svensksegling.se.
 
-Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren
+Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren.
+
+Så här ska mätprotokollet se ut:
+
+[Mätbrev C55 SWE-475.pdf](https://github.com/user-attachments/files/20366398/Matbrev.C55.SWE-475.pdf)
