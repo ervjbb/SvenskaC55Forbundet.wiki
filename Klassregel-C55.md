@@ -85,7 +85,7 @@ underhåll.
 
 (iv) Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
 
-__AVDELNING B – GODKÄNNANDE AV BÅT__
+## AVDELNING B – GODKÄNNANDE AV BÅT__
 
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
 ## B.1 Mätbrev
@@ -111,7 +111,7 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 Besättningen och båten ska överensstämma med reglerna i Del II vid tävling. Mätning som föreskrivs i Del II, med 
 undantag för Avdelning C, förutom C 4,2 Vikt, är del av inmätning och ska utföras av förbundsmätman.
 
-__AVDELNING C – VILLKOR VID TÄVLING__
+## AVDELNING C – VILLKOR VID TÄVLING__
 
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
@@ -238,9 +238,7 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 #### (b) Användning
 (i) Seglet ska hissas med ett fall. Arrangemanget ska möjliggöra att seglet kan hissas och tas ner till havs. (Se F.8.4 (b) (v) om utväxling av obligatorisk löpande rigg).
 
-__AVDELNING D – SKROV__
-
-## D Skrov
+## AVDELNING D – SKROV
 ### D.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Skrovskal.
@@ -351,9 +349,7 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 (xii) Anordning som hindrar vatten att backa in i sittbrunnen genom självlänsarna i akterspegeln  får anbringas på akterspegeln.
 
 
-__AVDELNING E – SKROVBIHANG__
-
-## E Skrovbihang
+## AVDELNING E – SKROVBIHANG
 ### E.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Köl.
@@ -433,9 +429,7 @@ Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
 #### E.5.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
-__AVDELNING F – RIGG__
-
-## F Rigg
+## AVDELNING F – RIGG
 ### F.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Mast.
@@ -648,9 +642,7 @@ Material är valfritt.
 (v) Utväxling av obligatorisk löpande rigg är fri, förutsatt att arrangemanget ger en kraftförstärkning för den som hissar. Nerväxling, som istället ger en hastighetsförstärkning, är ej tillåtet.
 
 
-__AVDELNING G – SEGEL__
-
-## G Segel
+## AVDELNING G – SEGEL
 ### G.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Storsegel.
@@ -787,7 +779,7 @@ Dukvikt i seglets huvuddel 38 gr/m2.
 Primärförstärkning 500 mm.
 
 # Del III – Appendix
-AVDELNING H – RITNINGAR
+## AVDELNING H – RITNINGAR
 ## H.1 Officiella ritningar är förvarade hos den licensierade tillverkaren.
 ### H.1.1 KONSTRUKTIONSRITNINGAR
 #### (a) Ritning nr
