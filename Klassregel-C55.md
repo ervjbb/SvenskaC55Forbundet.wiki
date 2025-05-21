@@ -1,5 +1,5 @@
 # Del 1 - Administration
-__AVDELNING A – ALLMÄNNA REGLER__
+## AVDELNING A – ALLMÄNNA REGLER__
 ## A.1 Typ av klassregler
 Dessa regler är förbjudande klassregler.
 ## A.2 Språk
@@ -580,7 +580,7 @@ Spinnakerbomslängd 2200 mm.
 
 #### F.6.7 VIKT minimum
 Spinnakerbomsvikt 1 kg.
-### F7 Stående rigg
+### F.7 Stående rigg
 #### F.7.1 CERTIFIERING
 (i) Stående rigg ska överensstämma med Klassreglerna. 
 (ii) Ingen certifiering behövs.
