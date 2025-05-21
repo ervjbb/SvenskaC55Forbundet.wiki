@@ -85,7 +85,7 @@ underhåll.
 
 (iv) Om korrektionsvikter förändras ska en mätman väga om båten och de nya värdena ska skrivas in i ett nytt mätformulär. Det nya formuläret ska sändas till certifieringsmyndigheten inom 2 månader efter avslutad mätning. Ett nytt mätbrev som visar ursprungligt samt nytt datum för certifieringskontroll kan därefter utfärdas till ägaren.
 
-## AVDELNING B – GODKÄNNANDE AV BÅT__
+## AVDELNING B – GODKÄNNANDE AV BÅT
 
 För att en båt ska godkännas att tävla ska den överensstämma med reglerna i den här avdelningen.
 ## B.1 Mätbrev
@@ -111,7 +111,7 @@ Om den situationen uppstår att en båt vid en regatta, genom ett protestförfar
 Besättningen och båten ska överensstämma med reglerna i Del II vid tävling. Mätning som föreskrivs i Del II, med 
 undantag för Avdelning C, förutom C 4,2 Vikt, är del av inmätning och ska utföras av förbundsmätman.
 
-## AVDELNING C – VILLKOR VID TÄVLING__
+## AVDELNING C – VILLKOR VID TÄVLING
 
 I den här avdelningen finns regler som endast kontrolleras i samband med kappsegling samt regler för båten, där
 inmätning, certifieringskontroll eller besiktning kräver samtidig tillgång till flera delar av båten.
