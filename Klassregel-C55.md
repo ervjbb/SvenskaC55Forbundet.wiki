@@ -365,24 +365,24 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 ### E.2 Dimensioner
 Skrovbihangens dimensioner ges i Appendix avdelning H1 Officiella ritningar
-### E.3 Mätning
+#### E.2.1 Mätning
 Mätning ska utföras i enlighet med RSR.
-### E.4 Köl
-#### E.4.1 CERTIFIERING
+### E.3 Köl
+#### E.3.1 CERTIFIERING
 (i) Kölen ska överensstämma med Klassreglerna.
 
 (ii) Reparation och spackling av kölskada är tillåtet utan om-certifiering.
 
-#### E.4.2 TILLVERKARE
+#### E.3.2 TILLVERKARE
 Tillverkare ska godkännas av NKF.
-#### E.4.3 MATERIAL
+#### E.3.3 MATERIAL
 Köl ska vara av glasfiberarmerad polyester och bly.
-#### E.4.4 UPPBYGGNAD OCH FORM
+#### E.3.4 UPPBYGGNAD OCH FORM
 (i) Köl ska byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av kölen ska följa av NKF godkända instruktioner.
 
-#### E.4.5 BESLAG
+#### E.3.5 BESLAG
 ##### (a) Obligatoriskt
 (i) Upphängningsbeslag.
 
@@ -391,21 +391,21 @@ Köl ska vara av glasfiberarmerad polyester och bly.
 ##### (b) Frivilligt
 (i) Kölkilar.
 
-#### E.4.6 VIKT minimum maximum
+#### E.3.6 VIKT minimum maximum
 170 kg 190 kg
-### E.5 Roder, rorkult och rorkultsförlängning
-#### E.5.1 CERTIFIERING
+### E.4 Roder, rorkult och rorkultsförlängning
+#### E.4.1 CERTIFIERING
 (i) Roder ska överensstämma med Klassreglerna.
 
 (ii) Roderbladet får vara fast eller fällbart.
 
 (iii) Reparation och spackling av roderskada är tillåtet utan om-certifiering.
 
-#### E.5.2 TILLVERKARE
+#### E.4.2 TILLVERKARE
 Tillverkare ska godkännas av NKF. 
-#### E.5.3 MATERIAL
+#### E.4.3 MATERIAL
 Roderbladet ska vara tillverkat av glasfiberarmerad polyester.
-#### E.5.4 DIMENSIONER
+#### E.4.4 DIMENSIONER
 Roder ska tillverkas i en form som är godkänd av NKF.
 ##### (a) Dimensioner minimum maximum
 Djup på roderblad från nedersta punkten till undersida undre roderbeslag 840 mm 850 mm.
@@ -422,12 +422,12 @@ Bredden på roderbladets profil 700 mm från nedersta punkten 23 mm.
 
 Roderbladet får slipas och spacklas intill 50 mm från för och akterkant.
 
-#### E.5.5 RORKULT
+#### E.4.5 RORKULT
 (i) Rorkult ska vara av aluminiumlegering. Den får vara eloxerad. Längd och dimension är fritt.
 
 (ii) Rorkultsförlängning. Material och dimension är fritt.
 
-#### E.5.6 VIKT minimum
+#### E.4.6 VIKT minimum
 Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg 
 
 ## AVDELNING F – RIGG
