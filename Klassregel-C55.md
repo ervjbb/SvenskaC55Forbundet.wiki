@@ -160,9 +160,10 @@ flyttvästar godkända enligt CE-norm är tillåtna.
 ### C.4.1 INGÅENDE DELAR
 I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg.
-### C.4.2 VIKT
+### C.4.2 - tomt med avsikt -
+### C.4.3 VIKT
 Båtens vikt i torrt tillstånd skall vara minimum 530 kg
-### C.4.3 KORREKTIONSVIKTER
+### C.4.4 KORREKTIONSVIKTER
 Eventuella korrektionsvikter, om sådana är nödvändiga för att uppnå minimivikten, ska vara placerade i främre delen av sidostuvfacken. Korrektionsvikter ska vara fastsatta eller stuvade på så sätt att de inte kan lossna eller komma ur läge i någon riktning, även om båten broachar eller kapsejsar. Se även reglerna A.14 och B.1.
 
 ## C.5 Skrov
@@ -274,36 +275,36 @@ Skrovets dimensioner ges i Appendix avdelning H1 Officiella ritningar
 
 (ii) Reparation och spackling av skrovskada är tillåtet utan om-certifiering.
 
-### D.5 Identifikation av skrov
+#### D.4.1 Identifikation av skrov
 Skrovet ska ha Hull Identifikation kod (HIN-kod) på akterspegeln.
-### D.6 Tillverkare
+### D.5 Tillverkare
 (i) Skrovet ska tillverkas av en av NKF godkänd tillverkare.
 
 (ii) Alla formar ska vara godkända av NKF.
 
-### D.7 Skrovskal
-#### D.7.1 MATERIAL
+### D.6 Skrovskal
+#### D.6.1 MATERIAL
 Skrovskalet ska byggas av glasfiberarmerad polyester.
-#### D.7.2 UPPBYGGNAD
+#### D.6.2 UPPBYGGNAD
 (i) Skrovskalet skall byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av skrovskalet skall följa av NKF godkända instruktioner.
 
-### D.8 Däck
-#### D.8.1 MATERIAL
+### D.7 Däck
+#### D.7.1 MATERIAL
 Däcket ska byggas av glasfiberarmerad polyester.
-#### D.8.2 UPPBYGGNAD
+#### D.7.2 UPPBYGGNAD
 (i) Däcket skall byggas i en form som byggts på den av NKF godkända masterpluggen.
 
 (ii) Uppbyggnaden av däcket skall följa av NKF godkända instruktioner.
 
-### D.9 Flyttankar
-#### D.9.1 UPPBYGGNAD
+### D.8 Flyttankar
+#### D.8.1 UPPBYGGNAD
 Flytmedel ska bestå av luft.
-### D.10 Avbärarlist
+### D.9 Avbärarlist
 Avbärarlist är frivillig.
-### D.11 Skrovbeslag
-#### D.11.1 BESLAG
+### D.10 Skrovbeslag
+#### D.10.1 BESLAG
 ##### (a) Obligatoriskt
 Följande beslag ska vara placerade i enlighet med ritning C5.5-1.03:
 
