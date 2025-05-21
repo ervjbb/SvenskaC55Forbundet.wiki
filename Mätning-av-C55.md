@@ -1,4 +1,6 @@
 
+[C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
+
 Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar.
 
 Auktoriserade mätmän för C55:
@@ -29,4 +31,4 @@ Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrev
 
 Så här ska mätprotokollet se ut:
 
-[Mätbrev C55 SWE-475.pdf](https://github.com/user-attachments/files/20366398/Matbrev.C55.SWE-475.pdf)
+[C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
