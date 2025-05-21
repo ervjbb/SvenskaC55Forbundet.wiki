@@ -240,7 +240,7 @@ Frivilligt. Om segelsiffror används ska dessa överensstämma med KSR.
 
 __AVDELNING D – SKROV__
 
-## D.1 Skrov
+## D1 Skrov
 ### D1.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Skrovskal.
