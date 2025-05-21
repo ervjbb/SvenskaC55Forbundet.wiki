@@ -353,7 +353,7 @@ Montering av beslag får inte äventyra lufttankarnas funktion.
 
 __AVDELNING E – SKROVBIHANG__
 
-## E.1 Skrovbihang
+## E1 Skrovbihang
 ### E.1.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Köl.
@@ -435,7 +435,7 @@ Roder, roderhuvud, rorkult och rorkultsförlängning. 7,0 kg
 
 __AVDELNING F – RIGG__
 
-## F.1 Rigg
+## F1 Rigg
 ### F.1.1 Ingående delar
 #### (a) Obligatoriskt
 (i) Mast.
