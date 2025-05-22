@@ -34,7 +34,7 @@ För ett mätbrev behöver mätmannen mäta de mått som är angivna i Klassrege
 
 Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren.
 
-Så här ska mätprotokollet se ut (mätprotokollet refererar till klausuler i Klassregeln, se menyn till höger):
+Här är ett exempel på ifyllt mätformulär:
 
 [C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
 
