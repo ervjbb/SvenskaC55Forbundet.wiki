@@ -22,6 +22,8 @@ Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt m�
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
 
+Båten vägd på detta sätt ska väga minst 530 Kg.
+
 Vid köp av begagnad C55 som redan har ett registrerat vikt- och mätprotokoll på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen.
 
 C55 Förbundet innehar en kalibrerad våg för vägningen.
@@ -35,3 +37,7 @@ Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrev
 Så här ska mätprotokollet se ut (mätprotokollet refererar till klausuler i Klassregeln, se menyn till höger):
 
 [C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
+
+Här finns ett tomt mätformular:
+
+[Mätblankett-C55.pdf](https://github.com/user-attachments/files/20388987/Matblankett-C55.pdf)
