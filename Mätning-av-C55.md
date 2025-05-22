@@ -22,7 +22,7 @@ löpande rigg."
 
 Båten vägd på detta sätt ska väga minst 530 Kg.
 
-Vid köp av begagnad C55 som redan har ett registrerat vikt- och mätprotokoll på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen.
+Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen.
 
 C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behöver man en kran att lyfta båten i. Vägningen kan ju också lösas på andra sätt, känner man någon inom polisen kan man kanske snacka till sig att få låna en av deras kontrollstationer, under överseende av en auktoriserad mätman förstås. Eller om man har andra kontakter, kanske inom spedition.
 
