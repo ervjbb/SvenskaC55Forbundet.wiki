@@ -38,6 +38,6 @@ Så här ska mätprotokollet se ut (mätprotokollet refererar till klausuler i K
 
 [C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
 
-Här finns ett tomt mätformular:
+Här finns en tom mätblankett:
 
 [Mätblankett-C55.pdf](https://github.com/user-attachments/files/20388987/Matblankett-C55.pdf)
