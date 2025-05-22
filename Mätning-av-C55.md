@@ -15,7 +15,7 @@ West
 
 Gunnar Malmberg 070 81 936 10 
 
-Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka i så fall med viktcertifikatet med mätprotokollet till SSF. Om en lokal mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom (men inte seglen) och rodret i båten, spinnackerbom och spinnackerskot (med eventuella lösa block) ska tas ur båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
+Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en lokal mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom (men inte seglen) och rodret i båten, spinnackerbom och spinnackerskot (med eventuella lösa block) ska tas ur båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
