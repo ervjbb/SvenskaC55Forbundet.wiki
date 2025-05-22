@@ -1,7 +1,5 @@
 
-[C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
-
-Varje C55 ska inneha ett mätbrev för att kunna delta i tävlingar.
+En C55 ska inneha ett mätbrev för att kunna deltaga i tävlingar.
 
 Auktoriserade mätmän för C55:
 
