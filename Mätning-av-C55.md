@@ -40,4 +40,4 @@ Så här ska mätprotokollet se ut (mätprotokollet refererar till klausuler i K
 
 Här finns ett tomt mätformulär:
 
-[Mätblankett-C55.pdf](https://github.com/user-attachments/files/20388987/Matblankett-C55.pdf)
+[MätformulärC55 rev A.pdf](https://github.com/user-attachments/files/20389624/MatformularC55.rev.A.pdf)
