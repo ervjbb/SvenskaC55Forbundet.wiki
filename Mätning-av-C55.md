@@ -30,10 +30,6 @@ C55 Förbundet använder Svenska Seglarförbundets service för att hantera mät
 
 Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren.
 
-Här är ett exempel på ifyllt mätformulär:
-
-[C55-465.pdf](https://github.com/user-attachments/files/20366434/C55-465.pdf)
-
 Här finns ett tomt mätformulär:
 
 [MätformulärC55 rev A.pdf](https://github.com/user-attachments/files/20389624/MatformularC55.rev.A.pdf)
