@@ -32,4 +32,4 @@ Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrev
 
 Här finns ett tomt mätformulär:
 
-[MätformulärC55 rev A.pdf](https://github.com/user-attachments/files/20389624/MatformularC55.rev.A.pdf)
+[MätformulärC55 rev B.pdf](https://github.com/user-attachments/files/20397956/MatformularC55.rev.B.pdf)
