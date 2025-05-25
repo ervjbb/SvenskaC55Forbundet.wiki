@@ -29,5 +29,4 @@ C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid b
 C55 Förbundet använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll.
 
 Här finns ett tomt mätformulär:
-
-[MätformulärC55 rev B.pdf](https://github.com/user-attachments/files/20397956/MatformularC55.rev.B.pdf)
+[MätformulärC55 rev C.pdf](https://github.com/user-attachments/files/20431627/MatformularC55.rev.C.pdf)
