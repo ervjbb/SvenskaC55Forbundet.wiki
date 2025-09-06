@@ -32,9 +32,9 @@ Startprocedur bör påbörjas efter kl. 14:25 på söndag
 ## Krav för att få deltaga
 Förutom de krav som ställs av SSF:
 
-Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
+(i) Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
 
-Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
+(ii) Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
 Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
 
 ## Bana
@@ -53,17 +53,10 @@ En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 Rådande förhållande för seglingsvattnet avgör alltid möjligheten att starta en 
 kappsegling. 
 ## Kontroll av båtarna
-Klassförbundet önskar att arrangören kontrollerar båtar och segel enligt bifogade
-”mätdokument”.
 
-Klassförbundet önskar även att stickprovskontroller utförs av arrangören under 
+Klassförbundet önskar att stickprovskontroller utförs av arrangören under 
 regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet (vattenflaskor godkänns ej).
-## Mat och dryck
-Seglarna uppskattar om arrangerande klubb ordnar med gemensam frukost och 
-att den ingår i startavgiften.
 
-Seglarna uppskattar också om enklare mat och dryck efter avslutade seglingar 
-erbjuds.
 ## Upptagning av båtarna efter avslutat regatta.
 Efter söndagens seglingar bör de mest långväga deltagarna beredas företräde vid
 upptagning av båtarna. Information om detta kan med fördel finnas i inbjudan 
