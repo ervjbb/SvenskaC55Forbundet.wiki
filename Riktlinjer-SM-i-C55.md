@@ -57,7 +57,7 @@ ansluten till SSF och ansvarig person ska ha kappseglingslicens.
 
 Båten ska inneha giltigt mätbrev.
 
-Svenska C55 Förbundet önskar att alla deltagare är medlemmar i
+Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
 Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
 
 Båtarna ska vara ansvarsförsäkrade under arrangemanget.
