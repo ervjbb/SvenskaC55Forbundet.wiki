@@ -38,7 +38,8 @@ Daily first prisutdelning
 C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
 ## Söndag
 Start kl. 10:00
-3 seglingar
+
+3-4 seglingar
 
 Ingen startprocedur bör påbörjas efter kl. 14:25 på söndag 
 ### Prisutdelning så snart som möjligt.
