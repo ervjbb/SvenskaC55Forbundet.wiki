@@ -1,6 +1,10 @@
 # Riktlinjer för SM tävling
 Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar.
 
+Ansökan om sanktion av arrangerande klubb.
+
+Inbjudan publiceras på Sailarena.
+
 
 ## Fredag
 ### Tune up race / träningsrace
@@ -15,39 +19,30 @@ Start kl. 11:00
 
 4-5 seglingar
 
-### Aftersail
-Daily first prisutdelning
-### Regattamiddag
+### After Sail / Regattamiddag
 C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
 ## Söndag
 Start kl. 10:00
 
 3-4 seglingar
 
-Ingen startprocedur bör påbörjas efter kl. 14:25 på söndag 
+Startprocedur bör påbörjas efter kl. 14:25 på söndag 
 ### Prisutdelning så snart som möjligt.
-## Rekommendation till arrangör
-Ansökan om sanktion av den arrangerande klubben.
 
-Inbjudan publiceras på Sailarena.
-
-## Krav för att få delta
-Enligt SSF:s regler måste minst en tävlande i varje båt vara medlem i en klubb 
-ansluten till SSF och ansvarig person ska ha kappseglingslicens.
+## Krav för att få deltaga
+Förutom de krav som ställs av SSF:
 
 Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
 
 Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
 Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
 
-Båtarna ska vara ansvarsförsäkrade under arrangemanget.
 ## Bana
 Svenska C55 förbundet rekommenderar kryss/länsbana.
 
 Seglingsledningen bör anpassa banans längd så att en segling tar ca 35 minuter.
 
 Vi tycker att ”svart flagg” inte ska tillämpas om det inte är absolut nödvändigt.
-Flagga I eller U är ett bättre alternativ. 
 ## Straff
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
 vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
