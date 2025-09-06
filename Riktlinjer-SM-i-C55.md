@@ -15,7 +15,7 @@ Start kl. 11:00
 
 4-5 seglingar
 
-Aftersail
+### Aftersail
 Daily first prisutdelning
 ### Regattamiddag
 C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
