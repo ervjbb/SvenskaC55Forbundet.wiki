@@ -1,23 +1,6 @@
 # Riktlinjer för SM tävling
 Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar.
 
-Daily first priser uppskattas.
-
-Publikvänligt upplägg med bana nära land uppskattas.
-
-Bra möjligheter för övernattning vid race-base (allt för sammanhållningen).
-
-Bra möjligheter för båtar i vatten.
-
-Toalett, dusch och omklädningsmöjligheter i tillräcklig omfattning.
-
-Parkeringsmöjligheter för bilar och släp.
-
-Aftersail med enklare mat och dryck (korv, hamburgare eller liknande, öl, vin, 
-och annan dryck).
-
-Regattamiddag till en rimlig kostnad företrädesvis i närheten av race-base, är 
-uppskattat, dock är Aftersail än mer uppskattat. 
 
 ## Fredag
 ### Tune up race / träningsrace
