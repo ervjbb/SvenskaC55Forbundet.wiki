@@ -1,9 +1,7 @@
 # Riktlinjer för SM tävling
 Tävling pågår fredag till söndag.
 
-Resultatlistor se nedan.
-
-Daily first priser.
+Daily first priser uppskattas.
 
 Publikvänligt upplägg med bana nära land uppskattas.
 
@@ -13,7 +11,7 @@ Bra möjligheter för båtar i vatten.
 
 Toalett, dusch och omklädningsmöjligheter i tillräcklig omfattning.
 
-Bra parkeringsmöjligheter för bilar och släp.
+Parkeringsmöjligheter för bilar och släp.
 
 Aftersail med enklare mat och dryck (korv, hamburgare eller liknande, öl, vin, 
 och annan dryck).
