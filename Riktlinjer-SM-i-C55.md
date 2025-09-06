@@ -21,9 +21,8 @@ uppskattat, dock är Aftersail än mer uppskattat.
 
 ## Fredag
 ### Tune up race / träningsrace
-Informationsmöte kl. 14:00
 
-Start kl. 16:00
+Start ca kl. 16:00, tillåter långväga att deltaga med minimalt antal semesterdagar.
 
 2 seglingar
 ### Aftersail
