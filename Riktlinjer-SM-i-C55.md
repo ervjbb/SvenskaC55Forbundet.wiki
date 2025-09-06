@@ -1,5 +1,5 @@
 # Riktlinjer för SM tävling
-Tävling pågår fredag till söndag.
+Tävling lördag till söndag, tune-up / träningssegling fredag.
 
 Daily first priser uppskattas.
 
