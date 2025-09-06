@@ -1,5 +1,5 @@
 # Riktlinjer för SM tävling
-Tävling lördag till söndag, tune-up / träningssegling fredag.
+Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar.
 
 Daily first priser uppskattas.
 
@@ -48,12 +48,11 @@ Ansökan om sanktion av den arrangerande klubben.
 
 Inbjudan publiceras på Sailarena.
 
-SM seglingarna bör omfatta 8 kappseglingar.
 ## Krav för att få delta
 Enligt SSF:s regler måste minst en tävlande i varje båt vara medlem i en klubb 
 ansluten till SSF och ansvarig person ska ha kappseglingslicens.
 
-Båten ska inneha giltigt mätbrev.
+Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
 
 Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
 Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
