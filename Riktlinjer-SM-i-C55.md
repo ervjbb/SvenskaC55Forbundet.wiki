@@ -44,9 +44,9 @@ Start kl. 10:00
 Ingen startprocedur bör påbörjas efter kl. 14:25 på söndag 
 ### Prisutdelning så snart som möjligt.
 ## Rekommendation till arrangör
-Ansökan om sanktion ska sökas av den arrangerande klubben.
+Ansökan om sanktion av den arrangerande klubben.
 
-Inbjudan skall publiceras på Sailarena.
+Inbjudan publiceras på Sailarena.
 
 SM seglingarna bör omfatta 8 kappseglingar.
 ## Krav för att få delta
