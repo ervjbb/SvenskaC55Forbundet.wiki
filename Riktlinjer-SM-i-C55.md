@@ -22,7 +22,7 @@ Regattamiddag till en rimlig kostnad företrädesvis i närheten av race-base, �
 uppskattat, dock är Aftersail än mer uppskattat. 
 
 ## Fredag
-### Tune up race
+### Tune up race / träningsrace
 Informationsmöte kl. 14:00
 
 Start kl. 16:00
@@ -31,7 +31,7 @@ Start kl. 16:00
 ### Aftersail
 Daily first prisutdelning
 ## Lördag
-Start kl. 10:00
+Start kl. 11:00
 
 4-5 seglingar
 
@@ -40,18 +40,17 @@ Daily first prisutdelning
 ### Regattamiddag
 C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
 ## Söndag
-Start kl. 09:00
+Start kl. 10:00
 3 seglingar
 
-Ingen startprocedur bör påbörjas efter kl. 15:00 på söndag 
+Ingen startprocedur bör påbörjas efter kl. 14:25 på söndag 
 ### Prisutdelning så snart som möjligt.
 ## Rekommendation till arrangör
 Ansökan om sanktion ska sökas av den arrangerande klubben.
 
 Inbjudan skall publiceras på Sailarena.
 
-SM seglingarna bör omfatta 9-10 kappseglingar samt att antalet race som 
-borträknas är två vid 10 eller fler genomförda seglingar.
+SM seglingarna bör omfatta 8 kappseglingar.
 ## Krav för att få delta
 Enligt SSF:s regler måste minst en tävlande i varje båt vara medlem i en klubb 
 ansluten till SSF och ansvarig person ska ha kappseglingslicens.
@@ -59,13 +58,13 @@ ansluten till SSF och ansvarig person ska ha kappseglingslicens.
 Båten ska inneha giltigt mätbrev.
 
 Svenska C55 Förbundet önskar att alla deltagare är medlemmar i
-Svenska C55 Förbundet.
+Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
 
 Båtarna ska vara ansvarsförsäkrade under arrangemanget.
 ## Bana
 Svenska C55 förbundet rekommenderar kryss/länsbana.
 
-Seglingsledningen bör anpassa banans längd så att en segling tar ca 30 minuter.
+Seglingsledningen bör anpassa banans längd så att en segling tar ca 35 minuter.
 
 Vi tycker att ”svart flagg” inte ska tillämpas om det inte är absolut nödvändigt.
 Flagga I eller U är ett bättre alternativ. 
@@ -83,7 +82,7 @@ Klassförbundet önskar att arrangören kontrollerar båtar och segel enligt bif
 ”mätdokument”.
 
 Klassförbundet önskar även att stickprovskontroller utförs av arrangören under 
-regattan. 
+regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet (vattenflaskor godkänns ej).
 ## Mat och dryck
 Seglarna uppskattar om arrangerande klubb ordnar med gemensam frukost och 
 att den ingår i startavgiften.
@@ -95,16 +94,15 @@ Efter söndagens seglingar bör de mest långväga deltagarna beredas företräd
 upptagning av båtarna. Information om detta kan med fördel finnas i inbjudan 
 samt även tas upp vid skepparmöte.
 ## Resultatlistor
-Svenska C55 Förbundet efterstävar att separata resultatlistor tas fram om det 
+Svenska C55 Förbundet eftersträvar att separata resultatlistor tas fram om det 
 finns underlag till detta, för juniorer, seniorer, 55+ besättningar och för båtar 
-som seglas av seglarskolebesättningar, (vilket är en besättning
+som seglas av seglarskolebesättningar (vilket är en besättning
 som utgörs av ledare och/eller seglarskoleelever).
 
 En resultatlista omfattande alla deltagare skapas, om fem eller fler 
 junior-/seglarskole-besättningar startar, önskar vi att separata resultatlista för 
 dessa tas fram.
 
-Resultatet skall snarast efter tävlingen skickas till C55 Förbundet.
 ## Tilläggsinformation till deltagare
 - Adress eller vägbeskrivning till tävlingsplats.
 
