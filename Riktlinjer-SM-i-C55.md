@@ -26,7 +26,7 @@ Start kl. 10:00
 
 3-4 seglingar
 
-Startprocedur bör påbörjas efter kl. 14:25 på söndag 
+Ingen startprocedur bör påbörjas efter 14:25.
 ### Prisutdelning så snart som möjligt.
 
 ## Krav för att få deltaga
@@ -42,7 +42,6 @@ Svenska C55 förbundet rekommenderar kryss/länsbana.
 
 Seglingsledningen bör anpassa banans längd så att en segling tar ca 35 minuter.
 
-Vi tycker att ”svart flagg” inte ska tillämpas om det inte är absolut nödvändigt.
 ## Straff
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
 vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
@@ -50,8 +49,6 @@ på eget initiativ men om domaren dömer straffet bör tvåsvängsstraff tilläm
 ## Vindstyrka
 En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 
-Rådande förhållande för seglingsvattnet avgör alltid möjligheten att starta en 
-kappsegling. 
 ## Kontroll av båtarna
 
 Klassförbundet önskar att stickprovskontroller utförs av arrangören under 
@@ -63,35 +60,8 @@ upptagning av båtarna. Information om detta kan med fördel finnas i inbjudan
 samt även tas upp vid skepparmöte.
 ## Resultatlistor
 Svenska C55 Förbundet eftersträvar att separata resultatlistor tas fram om det 
-finns underlag till detta, för juniorer, seniorer, 55+ besättningar och för båtar 
+finns underlag till detta, för juniorer, seniorer och för båtar 
 som seglas av seglarskolebesättningar (vilket är en besättning
 som utgörs av ledare och/eller seglarskoleelever).
 
-En resultatlista omfattande alla deltagare skapas, om fem eller fler 
-junior-/seglarskole-besättningar startar, önskar vi att separata resultatlista för 
-dessa tas fram.
-
-## Tilläggsinformation till deltagare
-- Adress eller vägbeskrivning till tävlingsplats.
-
-- Information om mat och dryck erbjuds i samband med tävlingen.
-
-- Vilken bantyp planeras för seglingarna.
-
-- Ungefärlig utseglingstid/avstånd till kappseglingsplatsen.
-
-- Antal planerade race samt tidsgräns för sista start.
-
-- Information om omklädningsmöjligheter, dusch, bastu samt eventuell 
-låskod.
-
-- Deltagarlista tillgänglig i samband med anmälning.
-
-Svenska C55 Förbundet eftersträvar att information om olika sociala 
-arrangemang under tiden för kappseglingen sprids till deltagare och även 
-medföljande.
-
-Information om olika boendemöjligheter är önskvärd. Om det pågår andra 
-arrangemang i närheten av kappseglingsområdet är det trevligt att få information
-om dessa. 
 
