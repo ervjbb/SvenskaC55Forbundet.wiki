@@ -1,4 +1,4 @@
-# Fakta, tips & tricks
+
 Båten är utrustad med storsegel, fock och spinnaker och seglas oftast på 2-3 personer.
 
 C55an är tillgänglig runt om i landet i en upplaga om ca 240 båtar, främst distribuerad till seglarskolor och kappseglingsklubbar. Detta skapar hög tillgänglighet av båten vilket ger juniorerna som seglar mycket enmansjolle en chans att träna med sin besättning.
