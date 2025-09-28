@@ -1,3 +1,3 @@
 Se här för detaljerade riggningsinstruktioner för C55:
 
-[Riggningsinstruktioner C55](http://www.gunnar-malmgren.se/wp-content/uploads/2014/01/riggningsinstruktioner20130520.pdf)
+[Gunnar Malmgren manual 20130520.pdf](https://github.com/user-attachments/files/22582552/Gunnar.Malmgren.manual.20130520.pdf)
