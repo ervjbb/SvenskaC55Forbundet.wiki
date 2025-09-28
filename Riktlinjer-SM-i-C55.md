@@ -27,7 +27,6 @@ Start kl. 10:00
 3-4 seglingar
 
 Ingen startprocedur bör påbörjas efter 14:25.
-### Prisutdelning så snart som möjligt.
 
 ## Krav för att få deltaga
 Förutom de krav som ställs av SSF:
