@@ -1,30 +1,30 @@
 
 En C55 ska inneha ett mätbrev för att kunna deltaga i tävlingar.
 
-Auktoriserade mätmän för C55:
-
-East
+Mätmän vi vet gärna mäter in en C55:
 
 Lars Gradén 070 545 46 947 (Norrtälje)
 
 Magnus Gustasson 0725 771473 (Nyköping)
 
-Leif Andersson 070 7231991 (Motala) leif andersson11 gmail com
+Leif Andersson 070 7231991 (Motala)
 
-West
+Bengt Larsson, 073-4365631 (Lerberget, Skåne)
 
-Gunnar Malmberg 070 81 936 10 
+Björn Börje Gustavsson, ‭070-515 59 29‬ (Stockholm)
 
-Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en lokal mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom (men inte seglen) och rodret i båten, spinnackerbom och spinnackerskot (med eventuella lösa block) ska tas ur båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
+
+
+Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
+
+Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom och rodret i båten, spinnackerbom och spinnackerskot (med eventuella lösa block) ska tas ur båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
 
 Båten vägd på detta sätt ska väga minst 530 Kg.
 
-Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren.
-
-C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behöver man en kran att lyfta båten i. 
+Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren, detta är ett krav från SSF men C55 Förbundet bryr sig inte om ifall en båt har bytt ågare.
 
 C55 Förbundet använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll.
 
