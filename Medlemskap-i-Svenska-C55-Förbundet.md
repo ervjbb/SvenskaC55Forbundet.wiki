@@ -11,4 +11,4 @@ Junior rorsman 50:-
 
 Anmäl dig genom att betala till C55-förbundets plusgiro: 1007510-9
 
-Vi betalning uppge: Namn, email, (klubbförkortning). Kan vara svårt få plats med allt, har du en email adress med ditt namn inkluderat behövs inte både namn och email.
+Vi betalning uppge: Namn, email, klubbförkortning, (segelnummer). Kan vara svårt få plats med allt, har du en email adress med ditt namn inkluderat behövs inte både namn och email.
