@@ -9,15 +9,15 @@ Magnus Gustasson 0725 771473 (Nyköping)
 
 Leif Andersson 070 7231991 (Motala)
 
-Bengt Larsson, 073-4365631 (Lerberget, Skåne)
+Bengt Larsson 073-4365631 (Lerberget, Skåne)
 
-Björn Börje Gustavsson, ‭070-515 59 29‬ (Stockholm)
+Björn Börje Gustavsson ‭070-515 59 29‬ (Stockholm)
 
 
 
-Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
+Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i. Det är förstås en fördel om vi alltid väger med samma våg.
 
-Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom och rodret i båten, spinnackerbom och spinnackerskot (med eventuella lösa block) ska tas ur båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
+Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
