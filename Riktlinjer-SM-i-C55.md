@@ -52,7 +52,7 @@ En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 Klassförbundet önskar att stickprovskontroller utförs av arrangören under 
 regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet (vattenflaskor godkänns ej).
 
-## Upptagning av båtarna efter avslutat regatta
+## Upptagning av båtarna efter avslutad regatta
 Efter söndagens seglingar bör de mest långväga deltagarna beredas företräde vid
 upptagning av båtarna. Information om detta kan med fördel finnas i inbjudan 
 samt även tas upp vid skepparmöte.
