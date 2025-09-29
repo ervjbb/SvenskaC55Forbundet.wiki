@@ -1,5 +1,5 @@
 
-Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar. Om prognosen lovar bra vind även på söndagen rekommenderar förbundet att planera för 4 race var dag (5 race på lördagen endast om nödvändigt).
+Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar. Om prognosen lovar bra vind även på söndagen planera för 4 seglingar var dag (5 seglingar på lördagen endast om nödvändigt).
 
 Ansökan om sanktion av arrangerande klubb.
 
