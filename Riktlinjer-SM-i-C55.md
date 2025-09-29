@@ -1,4 +1,4 @@
-# Riktlinjer för SM tävling
+
 Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska omfatta 8 kappseglingar.
 
 Ansökan om sanktion av arrangerande klubb.
