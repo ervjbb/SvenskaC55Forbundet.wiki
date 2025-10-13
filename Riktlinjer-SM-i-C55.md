@@ -11,8 +11,6 @@ Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösning
 
 Start ca kl. 16:00, tillåter långväga att deltaga med minimalt antal semesterdagar.
 
-2 seglingar
-
 ## Lördag
 Start kl. 11:00
 
