@@ -1,8 +1,6 @@
 
 Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska planeras för 8 kappseglingar. Om prognosen lovar bra vind även på söndagen planera för 4 seglingar var dag (5 seglingar på lördagen endast om nödvändigt).
 
-Ansökan om sanktion av arrangerande klubb.
-
 Inbjudan publiceras på Sailarena. 
 
 Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösningar. Förbundet har bra erfarenhet av att vänta med full betalning till registreringen, det har visat sig skapa många anmälningar och fler deltagare.
