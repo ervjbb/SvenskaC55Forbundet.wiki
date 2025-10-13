@@ -41,7 +41,9 @@ Seglingsledningen bör anpassa banans längd så att en segling tar ca 35 minute
 ## Straff
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
 vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
-på eget initiativ men om domaren dömer straffet bör tvåsvängsstraff tillämpas. 
+på eget initiativ men om domare dömer straffet bör tvåsvängsstraff tillämpas. 
+
+Förbundet ser gärna direktdömning på banan.
 ## Vindstyrka
 En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 
