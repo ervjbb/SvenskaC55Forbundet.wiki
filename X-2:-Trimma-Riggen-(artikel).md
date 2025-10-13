@@ -62,7 +62,7 @@ När det gäller fockens infästning i halshornet sker det också en hel del exp
 
 Även Gransegel har besättningar aktiva i klassen. Gransegel har publicerat sin Granboken https://www.gransegel.se/bok/granbok_frame.html  som är skön läsning för alla trimmare.
 
-Även Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22) och ett flertal RM-guld genom legendarerna bröderna Gunnarsson. Ja listan kan göras längre, det finns många duktiga segelmakare som gärna syr upp racing-segel till C55, vad denna lilla artikel vill belysa är att man bör fråga sin segelmakare vilket mastböj denne utgår ifrån.
+Även Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22), silver -24 och ett flertal RM-guld genom legendarerna bröderna Gunnarsson. Ja listan kan göras längre, det finns många duktiga segelmakare som gärna syr upp racing-segel till C55, vad denna lilla artikel vill belysa är att man bör fråga sin segelmakare vilket mastböj denne utgår ifrån.
 
 Senaste tillskottet till C55 racing ställ är förstås OneSail i Oxelösund, som blev Svenska Mästare -23 genom Erik Linden och Tim Nyllinge som återfinns på loftet.
 
