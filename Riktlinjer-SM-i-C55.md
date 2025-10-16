@@ -34,9 +34,7 @@ Förutom de krav som ställs av SSF:
 Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
 
 ## Bana
-Svenska C55 förbundet rekommenderar kryss/länsbana.
-
-Seglingsledningen bör anpassa banans längd så att en segling tar ca 35 minuter.
+En segling bör tar ca 35 minuter och innehålla minst 2 kryssar.
 
 ## Straff
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
