@@ -31,7 +31,7 @@ Förutom de krav som ställs av SSF:
 (i) Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
 
 (ii) Svenska C55 Förbundet önskar att deltagande rorsmän (ansvarig ombord) är medlemmar i
-Svenska C55 Förbundet. Bakgrunden är att förbundet betalar 2000 sek till SSF för att få arrangera ett SM.
+Svenska C55 Förbundet.
 
 ## Bana
 En segling bör tar ca 35 minuter och innehålla minst 2 kryssar.
