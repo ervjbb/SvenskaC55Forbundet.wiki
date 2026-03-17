@@ -12,8 +12,11 @@ Välkomna till årsmöte för C55-förbundet den 23 mars 2026 kl. 19:30.
 Möte är digitalt via Teams. 
 
 Några av punkterna som kommer avhandlas:
+
 -Sänkta medlemsavgifter (förslag från styrelsen)
+
 -Inget krav på medlemskap i C55-förbundet för att deltaga i SM C55. (förslag från styrelsen)
+
 -Genomgång av årets SM C55 som seglas i Västerås och arrangeras av Jollekappseglarna Västerås JKV. 
 
 Årsmötet kommer ske i Teams och för att få inbjudningslänken mailar ni till ordförande Martin Hansen, [open60@gmail.com](mailto:open60@gmail.com). 
