@@ -4,10 +4,11 @@ Denna wiki samlar formell information från C55 Förbundet och dessutom en del t
 
 Nyheter och seglingskalendrar finns inte här utan kan istället med fördel njutas på Facebook: https://www.facebook.com/C55Sweden/
 
+--------------------------------------------------------------------------------------------------------------------------------
 
 Förbundet bjuder in till Årsmöte, alla C55 seglare är välkomna men för att rösta behöver man vara betalande medlem.
 
-Välkomna till årsmöte för C55-förbundet den 23 mars kl. 19:30. 
+Välkomna till årsmöte för C55-förbundet den 23 mars 2026 kl. 19:30. 
 Möte är digitalt via Teams. 
 
 Några av punkterna som kommer avhandlas:
