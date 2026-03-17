@@ -27,6 +27,7 @@ förstag 36
 toppvant 41
 undervant 31
 förböj ca 75 mm"
+
 North seglen är alltså sydda för ett visst förböj på masten. Många har upplevt att det är svårt att få till förböjet hur man än försöker. Ett trick är att montera toppvanten framför undervanten vid relingen, då kommer det ca 2 cm längre fram och sätter lite mer tryck på spridarna. Och följer man Björns råd och ställer masten längst bak på skenan uppnår man också en liknande effekt. Här kan noteras att det finns de som påstår att Björn har skrivit fel, att de kommer ihåg att Björn hade masten längst fram! Det här hör till den spännande mytologin i klassen. Det finns också seglare som menar att költrumman inte håller för att ställa masten längst bak och spänna så hårt som Björn föreskriver (Arne K, en legendar i svensk kappsegling och så också i C55 klassen har bevisligen behövt reparera trumman på sin båt av lite äldre modell).
 
  
