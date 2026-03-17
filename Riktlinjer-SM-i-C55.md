@@ -3,7 +3,7 @@ Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna
 
 Inbjudan publiceras på Sailarena. 
 
-Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösningar. Förbundet har bra erfarenhet av att vänta med full betalning till registreringen, det har visat sig skapa många anmälningar och fler deltagare.
+Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösningar. Förbundet har bra erfarenhet av att vänta med full betalning till registreringen, det har visat sig skapa många anmälningar och kanske fler deltagare.
 
 
 ## Fredag
