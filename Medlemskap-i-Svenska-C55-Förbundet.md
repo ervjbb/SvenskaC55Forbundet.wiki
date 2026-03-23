@@ -3,7 +3,7 @@ Alla är välkomna som medlemmar i Svenska C55 förbundet. Medlemsavgiften anvä
 
 Medlemsavgifter 2026 per båt (klubbar ska alltså betala per båt.
 
-Rorsman med privatägd båt eller klubb-båt (klubbar ska alltså betala per båt): 100:-
+Rorsman med privatägd båt eller klubb-båt (klubbar ska alltså betala per båt) 100:-
 
 Stödjande senior 100:-
 
