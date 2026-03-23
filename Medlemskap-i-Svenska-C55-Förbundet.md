@@ -1,7 +1,7 @@
 
 Alla är välkomna som medlemmar i Svenska C55 förbundet. Medlemsavgiften används främst för en Klassförbundsavgift till SSF (2000:-) samt för träningsverksamhet. Som medlem i förbundet har man rätt att rösta vid årsmötet.
 
-Medlemsavgifter 2026 per båt (klubbar ska alltså betala per båt).
+Medlemsavgifter 2026:
 
 Rorsman med privatägd båt eller klubb-båt (klubbar ska alltså betala per båt) 100:-
 
