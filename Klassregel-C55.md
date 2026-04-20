@@ -95,7 +95,7 @@ Föremål som kräver certifieringsmärke ska ha ett sådant .
 ## B.3 Byggplåt
 Certifieringsmyndighetens båtindentitet (HIN-kod) ska vara ingjuten i akterspegeln på SB sida.
 ## B.4 Klassmärke
-Ett giltigt klassmärke ska vara applicerat på insida akterspegeln. BB sida.
+~~Ett giltigt klassmärke ska vara applicerat på insida akterspegeln. BB sida.~~  (Detta krav har utgått 2026-04-20)
 ## B.5 Jämförande kontrollmätning
 Om den situationen uppstår att en båt vid en regatta, genom ett protestförfarande, påstås inte vara i överensstämmelse med Klassreglerna, på grund av en egenskap som påstås vara reglerad i Klassreglerna och protestkommittén finner att Klassreglerna saknar en tillämpbar reglering av den ifrågavarande egenskapen, bör protestkommittén tillämpa följande metod:
 
