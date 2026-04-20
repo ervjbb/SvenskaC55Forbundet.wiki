@@ -24,9 +24,9 @@ löpande rigg."
 
 Båten vägd på detta sätt ska väga minst 530 Kg.
 
-Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren, detta är ett krav från SSF men C55 Förbundet bryr sig inte om ifall en båt har bytt ägare.
+Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren, detta är ett krav från SSF.
 
-C55 Förbundet använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll.
+C55 Förbundet använder Svenska Seglarförbundets service för att hantera mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll. Det är ägarens ansvar att skicka in mätprotokollet och viktcertifikat till SSF och betala registreringsavgiften.
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revD.pdf](https://github.com/user-attachments/files/22582641/MatformularC55revD.pdf)
