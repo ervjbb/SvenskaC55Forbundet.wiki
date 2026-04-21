@@ -1,4 +1,4 @@
-# Prototokoll och bilagor från Svenska C-55-Förbundets årsmöte 2026-03-23
+# Årsmötet 2026-03-23
 
 [20260323 Protokoll C55 Förbundets Årsmöte (reviderat)(1).docx](https://github.com/user-attachments/files/26927099/20260323.Protokoll.C55.Forbundets.Arsmote.reviderat.1.docx)
 
