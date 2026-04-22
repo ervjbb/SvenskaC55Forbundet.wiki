@@ -29,7 +29,7 @@ Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbre
 
 C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll. Det är ägarens ansvar att skicka in mätprotokoll och viktcertifikat till SSF och betala registreringsavgiften.
 
-Mätmannen kan också markera OK på mätprotokollet avsnitt VIKT C4.3 när han inspekterar viktprotokollet och ägaren kan förvara viktprotokollet hemma, men vi vill väldigt gärna att även viktprotokollet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna.
+Mätmannen kan också markera OK på mätprotokollet avsnitt VIKT C.4.3 när han inspekterar viktprotokollet och ägaren kan förvara viktprotokollet hemma, men vi vill väldigt gärna att även viktprotokollet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna.
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revD.pdf](https://github.com/user-attachments/files/22582641/MatformularC55revD.pdf)
