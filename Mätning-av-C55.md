@@ -18,7 +18,7 @@ Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
 
 Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
 
-Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, visa det för mätmannen och skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
+Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten ska det påpekas att den ska vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås ska vara tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
