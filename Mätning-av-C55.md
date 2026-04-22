@@ -32,4 +32,4 @@ C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars m�
 Mätmannen kan också markera OK på mätprotokollet avsnitt VIKT C.4.3 när han inspekterar viktprotokollet och ägaren kan förvara viktprotokollet hemma, men vi vill väldigt gärna att även viktprotokollet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna.
 
 Här finns ett tomt mätformulär:
-[MätformulärC55revD.pdf](https://github.com/user-attachments/files/22582641/MatformularC55revD.pdf)
+[MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
