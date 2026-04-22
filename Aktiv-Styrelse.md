@@ -1,14 +1,14 @@
 # Styrelsen
 
-Martin Hansen - Ordförande
+Martin Hansen - Ordförande (omvald 2026, 1 år)
 
-Richard Lautmann - Ledamot
+Richard Lautmann - Ledamot / Sekreterare (vald 2025, 2 år)
 
-Björn Yrlid - Ledamot / Kassör
+Björn Yrlid - Ledamot / Kassör (vald 2025, 2 år)
 
-Johan Bärring - Ledamot
+Johan Bärring - Ledamot (vald 2026, 2 år)
 
-Mikael Asserfors - Ledamot
+Mikael Asserfors - Ledamot (vald 2026, 2 år)
 
 Revisorer är Christian Kark och Björn Sandberg med Thomas Wrande och Magnus Sandberg som suppleanter.
 
