@@ -31,7 +31,7 @@ C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars m�
 
 Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat (eller fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan välja att förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
 
-Observera också att de segel som används vid kappseglingar förstås skall vara signerade av autktoriserad mätman.
+Observera också att de segel som används vid kappseglingar förstås skall vara signerade av auktoriserad mätman.
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
