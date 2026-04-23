@@ -18,7 +18,7 @@ Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
 
 Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
 
-Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, skicka det tillsammans med mätprotokollet till SSF. Om en mätman accepterar att väga båten bör det påpekas att den skall vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås måste vara helt tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
+Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, mätmannen kan använda det för att skapa ett komplett mätbrev. Om en mätman accepterar att själv väga båten bör det påpekas att den skall vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås måste vara helt tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
 "I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
 löpande rigg."
@@ -30,6 +30,8 @@ Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbre
 C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktcertifikat och mätprotokoll. Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften.
 
 Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat (eller fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan välja att förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
+
+Observera också att de segel som används vid kappseglingar förstås skall vara signerade av autktoriserad mätman.
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
