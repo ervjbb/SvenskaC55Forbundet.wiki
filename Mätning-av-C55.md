@@ -27,9 +27,9 @@ Båten vägd på detta sätt skall väga minst 530 Kg.
 
 Vid köp av begagnad C55 som redan har ett registrerat mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Vid ägarbyte anmäler den nye ägaren detta till mätbrevskontoret och mätbrevet registreras på den nye ägaren.
 
-C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktprotokoll och mätprotokoll. Det är ägarens ansvar att skicka in mätprotokoll och viktcertifikat till SSF och betala registreringsavgiften.
+C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal, se denna länk: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/ Där finns också exempel på både viktcertifikat och mätprotokoll. Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften.
 
-Mätmannen kan också markera OK på mätprotokollet avsnitt VIKT C.4.3 när han inspekterar viktprotokollet (eller fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
+Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat (eller fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan välja att förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
