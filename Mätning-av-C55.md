@@ -3,7 +3,7 @@ En C55 skall inneha ett mätbrev för att kunna deltaga i tävlingar. Mätbrevet
 
 Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på frågor om inmätning. 072 2273592 (Norrtälje)
 
-# SSF auktoriserade mätmän vi vet gärna mäter in en C55:
+### SSF auktoriserade mätmän vi vet gärna mäter in en C55:
 
 Magnus Gustasson 072 5771473 (Nyköping)
 
