@@ -15,7 +15,7 @@ Andreas Rundqvist 076 8904420 (Råå, Skåne)
 
 Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
 
-### Instruktioner och riktlinjer
+### Instruktioner / riktlinjer för inmätning av Båten
 
 Alla av SSF auktoriserade mätmän kan upprätta ett giltigt mätprotokoll, men är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
 
@@ -32,7 +32,9 @@ C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars m�
 
 Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat (eller NOK och istället fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan välja att förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
 
-Observera också att de segel som används vid kappseglingar förstås skall vara signerade av auktoriserad mätman.
+### Inmätning av Segel
+
+De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman.
 
 ### Mätformulär
 
