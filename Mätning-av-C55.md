@@ -21,8 +21,8 @@ Alla av SSF auktoriserade mätmän kan upprätta ett giltigt mätprotokoll, men 
 
 Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, mätmannen kan använda det för att skapa ett komplett mätbrev. Om en mätman accepterar att själv väga båten bör det påpekas att den skall vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås måste vara helt tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
-"I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
-löpande rigg."
+*"I båten ingår skrov med fast monterade beslag, köl, roder och roderkult, mast och bom, stående och
+löpande rigg."*
 
 Båten vägd på detta sätt skall väga minst 530 Kg.
 
