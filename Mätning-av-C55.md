@@ -36,7 +36,7 @@ Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns 
 
 De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman.
 
-### Mätformulär
+### Mätformulär för Båten
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
