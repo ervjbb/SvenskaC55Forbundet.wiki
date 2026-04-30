@@ -1,9 +1,9 @@
 
 En C55 skall inneha ett mätbrev för att kunna deltaga i tävlingar. Mätbrevet skall vara registrerat på mätbrevsportalen för entypsbåtar hos Svenska Seglarförbundet (SSF), se en länk till denna nedan. Detta underlättar för arrangörer att enkelt kontrollera deltagarnas mätbrev.
 
-Mätmän vi vet gärna mäter en C55:
+Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på frågor om inmätning. 072 2273592 (Norrtälje)
 
-Lars Gradén 070 54546947 (Norrtälje)
+# SSF auktoriserade mätmän vi vet gärna mäter in en C55:
 
 Magnus Gustasson 072 5771473 (Nyköping)
 
@@ -16,7 +16,7 @@ Andreas Rundqvist 076 8904420 (Råå, Skåne)
 Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
 
 
-Alla av SSF auktoriserade mätmän kan mäta en C55 och upprätta ett giltigt mätprotokoll, men de är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
+Alla av SSF auktoriserade mätmän kan upprätta ett giltigt mätprotokoll, men är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
 
 Har båten ett viktcertifikat från tillverkaren behöver den inte vägas, mätmannen kan använda det för att skapa ett komplett mätbrev. Om en mätman accepterar att själv väga båten bör det påpekas att den skall vägas med riggen (stående och löpande) inklusive bom och rodret i båten, samt att den förstås måste vara helt tömd på vatten. Se definitionen i Klassregeln i menyn till höger:
 
