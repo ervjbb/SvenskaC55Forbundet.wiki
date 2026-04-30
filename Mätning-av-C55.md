@@ -37,6 +37,6 @@ Vid köp av begagnad C55 som redan har ett mätbrev på SSFs mätbrevsportal gä
 De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman. Måtten finns angivna i Klassregeln.
 
 ### Mätformulär för Båten
-e
+
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
