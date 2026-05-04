@@ -1,5 +1,5 @@
 
-En C55 skall inneha ett mätbrev för att kunna deltaga i tävlingar. Mätbrevet skall vara registrerat på mätbrevsportalen för entypsbåtar hos Svenska Seglarförbundet (SSF), se en länk till denna nedan. Detta underlättar för arrangörer att enkelt kontrollera deltagarnas mätbrev.
+En C55 skall inneha ett mätbrev för att kunna deltaga i tävlingar. Mätbrevet skall vara registrerat på mätbrevsportalen för entypsbåtar hos Svenska Seglarförbundet (SSF), se en länk till denna nedan. Detta underlättar för arrangörer att enkelt kontrollera deltagarnas mätbrev. Det duger inte att registrera sig med en bunt papper.
 
 Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på frågor om inmätning. 072 2273592 (Norrtälje)
 
@@ -45,3 +45,6 @@ C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars m�
 
 Ägaren kan välja att förvara sitt viktcertifikatet hemma efter att ha visat det för mätmannen, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
 
+### Köpa begagnad båt med registrerat mätbrev på portalen
+
+Mätbrevet gäller naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Den nye ägaren anmäler detta till SSF mätbrevskontor och betalar en omregistreringsavgift.
