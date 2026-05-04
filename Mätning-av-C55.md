@@ -26,9 +26,7 @@ löpande rigg."*
 
 Båten vägd på detta sätt skall väga minst 530 Kg.
 
-C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/  Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften.
-
-Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat alternativt väger båten själv (eller NOK och istället fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4) och ägaren kan välja att förvara viktcertifikatet hemma, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
+Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat alternativt väger båten själv (eller NOK och istället fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4).
 
 Vid köp av begagnad C55 som redan har ett mätbrev på SSFs mätbrevsportal gäller detta naturligtvis även för den nye ägaren och båten behöver inte vägas eller mätas igen. Den nye ägaren anmäler detta till SSF mätbrevskontor och betalar en omregistreringsavgift.
 
@@ -40,3 +38,10 @@ De segel som används vid kappseglingar skall vara signerade av auktoriserad mä
 
 Här finns ett tomt mätformulär:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
+
+### SSF Mätbrevsportal entypsbåtar
+
+C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/  Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften.
+
+Ägaren kan välja att förvara sitt viktcertifikatet hemma efter att ha visat det för mätmannen, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
+
