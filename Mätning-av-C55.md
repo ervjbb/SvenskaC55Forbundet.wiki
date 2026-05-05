@@ -32,10 +32,12 @@ Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns 
 
 De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman. Måtten finns angivna i Klassregeln.
 
-### Mätformulär för Båten
+### Mätformulär
 
-Här finns ett tomt mätformulär:
+Här finns ett tomt mätformulär för båten:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
+
+Här är ett extrakt av segelmåtten från Klassregeln: [Segel.pdf](https://github.com/user-attachments/files/27394094/Segel.pdf)
 
 ### SSF Mätbrevsportal entypsbåtar
 
