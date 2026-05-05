@@ -689,29 +689,29 @@ Halvbredd 1670 mm 1770 mm.
 
 Trekvartsbredd 1120 mm 1220 mm.
 
-Övre bredd 300 mm från fallhornspunkten mm 450 mm.
+Övre bredd 300 mm från fallhornspunkten max 450 mm.
 
 Underliksmedian 6200 mm 6400 mm.
 
-Fallhornsbredd 120 mm.
+Fallhornsbredd max 120 mm.
 
-Dukvikt i seglets huvuddel 180 gr/m2.
+Dukvikt i seglets huvuddel min 180 gr/m2.
 
-Fönster yta (per fönster) 0,25 m2.
+Fönster yta (per fönster) max 0,25 m2.
 
-Avståndet från fönster till segellik 100 mm.
+Avståndet från fönster till segellik min 100 mm.
 
-Primärförstärkning 500 mm.
+Primärförstärkning max 500 mm.
 
-Lattfickelängd, icke genomgående lattor 1000 mm.
+Lattfickelängd, icke genomgående lattor max 1000 mm.
 
-Lattfickebredd 60 mm.
+Lattfickebredd max 60 mm.
 
-Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan 1050 mm.
+Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan min 1050 mm.
 
-Fallhornspunkten till skärningspunkten förlik och centrumlinjen för översta lattfickan 1150 mm.
+Fallhornspunkten till skärningspunkten förlik och centrumlinjen för översta lattfickan min 1150 mm.
 
-Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1200 mm.
+Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan min 1200 mm.
 
 ### G.6 Försegel
 #### G.6.1 UPPBYGGNAD
@@ -737,25 +737,25 @@ Halvbredd 1100 mm 1180 mm.
 
 Trekvartsbredd 570 mm 650 mm.
 
-Fallhornsbredd 40 mm.
+Fallhornsbredd max 40 mm.
 
-Dukvikt i seglets huvuddel 180 gr/m2.
+Dukvikt i seglets huvuddel min 180 gr/m2.
 
-Lattfickelängd undre 600 mm.
+Lattfickelängd undre max 600 mm.
 
-Lattfickelängd mellersta 500 mm.
+Lattfickelängd mellersta max 500 mm.
 
-Lattfickelängd övre 400 mm.
+Lattfickelängd övre max 400 mm.
 
-Lattfickebredd 50 mm.
+Lattfickebredd max 50 mm.
 
-Fönsterhöjd (vardera) 200 mm.
+Fönsterhöjd (vardera) max 200 mm.
 
-Fönsterlängd (vardera) 900 mm.
+Fönsterlängd (vardera) max 900 mm.
 
-Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan 1250 mm.
+Fallhornspunkten till skärningspunkten akterlik och centrumlinjen för översta lattfickan min 1250 mm.
 
-Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan 1250 mm.
+Skothornspunkten till skärningspunkten akterlik och centrumlinjen för nedersta lattfickan min 1250 mm.
 
 ### G.7 Spinnaker
 #### G.7.1 UPPBYGGNAD
@@ -775,9 +775,9 @@ Underliksmedian 6700 mm 6900 mm.
 
 Halvbredd 3900 mm 4100 mm.
 
-Dukvikt i seglets huvuddel 38 gr/m2.
+Dukvikt i seglets huvuddel min 38 gr/m2.
 
-Primärförstärkning 500 mm.
+Primärförstärkning max 500 mm.
 
 # Del III – Appendix
 ## AVDELNING H – RITNINGAR
