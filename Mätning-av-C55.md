@@ -15,7 +15,7 @@ Andreas Rundqvist 076 8904420 (Råå, Skåne)
 
 Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
 
-### Instruktioner / riktlinjer för inmätning av Båten
+### Inmätning av Båten
 
 Alla av SSF auktoriserade mätmän kan upprätta ett giltigt mätprotokoll, men är vanligtvis inte vana eller tränade att väga båtar. Men det är en bra start att få alla mätpunkterna inmätta, vägning av båt försöker vi alltid ordna så att det kan göras i samband med ett SM. C55 Förbundet innehar en kalibrerad våg för vägningen som vi lånar ut vid behov. För att använda den behövs en kran att lyfta båten i.
 
