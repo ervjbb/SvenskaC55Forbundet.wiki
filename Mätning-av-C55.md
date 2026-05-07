@@ -37,7 +37,9 @@ De segel som används vid kappseglingar skall vara signerade av auktoriserad mä
 Här finns ett tomt mätformulär för båten:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
 
-Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pdf). De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Redskapsreglerna: https://www.svensksegling.se/om-oss/dokumentbanken/937-redskapsregler-2025-2028-v421.pdf/
+Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pdf). 
+
+De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Redskapsreglerna: https://www.svensksegling.se/om-oss/dokumentbanken/937-redskapsregler-2025-2028-v421.pdf/
 
 ### SSF Mätbrevsportal entypsbåtar
 
