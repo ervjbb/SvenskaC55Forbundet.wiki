@@ -37,7 +37,7 @@ De segel som används vid kappseglingar skall vara signerade av auktoriserad mä
 Här finns ett tomt mätformulär för båten:
 [MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
 
-Här finns tabeller med segelmåtten från Klassregeln: [Segel-revB.pdf](https://github.com/user-attachments/files/27398730/Segel-revB.pdf)
+Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pdf)
 
 ### SSF Mätbrevsportal entypsbåtar
 
