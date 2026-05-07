@@ -1,5 +1,5 @@
 
-Klassregeln finns också som PDF fil hos Svenska Seglarförbundet: https://www.svensksegling.se/om-oss/dokumentbanken/452-c55-klassregler-2011.pdf/. Den enda ändring som gjorts sedan 2011 är att kravet på ett Klassmärke i båten har utgått (B.4); denna ändring har inte införts i PDF filen. (C55 Förbundet producerar inte långre något Klassmärke)
+Klassregeln finns också som PDF fil hos Svenska Seglarförbundet: https://www.svensksegling.se/om-oss/dokumentbanken/452-c55-klassregler-2011.pdf/. Den enda ändring som gjorts sedan 2011 är att kravet på ett Klassmärke i båten har utgått (B.4); denna ändring har inte införts i PDF filen. (C55 Förbundet producerar inte längre något Klassmärke)
 
 # Del 1 - Administration
 ## AVDELNING A – ALLMÄNNA REGLER__
