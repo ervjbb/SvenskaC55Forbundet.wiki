@@ -1,3 +1,6 @@
+
+Klassregeln finns också som PDF fil hos Svenska Seglarförbundet: https://www.svensksegling.se/om-oss/dokumentbanken/452-c55-klassregler-2011.pdf/
+
 # Del 1 - Administration
 ## AVDELNING A – ALLMÄNNA REGLER__
 ## A.1 Typ av klassregler
