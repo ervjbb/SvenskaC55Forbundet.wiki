@@ -43,7 +43,7 @@ De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Red
 
 ### SSF Mätbrevsportal entypsbåtar
 
-C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/  Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften.
+C55 Förbundet använder Svenska Seglarförbundets service för entypsbåtars mätbrevsoriginal: https://www.svensksegling.se/Forbatagare/Entypsmatbrev/  Det är ägarens ansvar att skicka in mätprotokoll / viktcertifikat till SSF och betala registreringsavgiften, och detta ska ske inom 6 månader från det att mätprotokollet undertecknades av mätman.
 
 Ägaren kan välja att förvara sitt viktcertifikatet hemma efter att ha visat det för mätmannen, men vi vill gärna att även viktcertifikatet arkiveras på mätbrevsportalen. Det ökar transparensen mellan seglarna och minskar risken att viktcertifikatet försvinner.
 
