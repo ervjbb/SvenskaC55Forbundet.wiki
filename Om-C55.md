@@ -21,6 +21,11 @@ Spinnaker: 21 m2
 
 [Manual c55 seglarskola nr2.pdf](https://github.com/user-attachments/files/27585826/Manual.c55.seglarskola.nr2.pdf)
 
+## Riggningsinstruktion
+
+[Gunnar Malmgren manual 20130520.pdf](https://github.com/user-attachments/files/22582552/Gunnar.Malmgren.manual.20130520.pdf)
+
+
 ## Trimma riggen
 
 Att trimma riggen rätt är ett mytiskt område i C55 klassen. Segelmakarna har dock publicerat instruktioner för sina segel, och de skiljer sig en del.
