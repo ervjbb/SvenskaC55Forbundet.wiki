@@ -37,6 +37,8 @@ Sedan har den ju alla andra fördelar som brukar nämnas, enkel att rigga och en
 
 Att trimma riggen rätt är ett mytiskt område i C55 klassen. Segelmakarna har dock publicerat instruktioner för sina segel, och de skiljer sig en del.
 
+För den som börjar segla C55 är kanske den viktigaste instruktionen den här: Storseglet skall skotas stenhårt, bommen skall alltid i alla vindar vara mitt i båten. Och även focken tål betydligt hårdare skotning än vad man först tror. När det friskar i skall båten seglas nära vinden på kryssen med hård skotning, börjar men istället släppa lite i skoten och falla av en grad eller två blir båten ganska vildsint och svårkontrollerad.
+
 Björn Österberg hos North har seglat aktivt i klassen och vann också SM själv en gång med sina segel. Björn publicerade följande instruktion för seglen:
 
 "Vi kör med masten längst bak på skenan och förstag på 6130 pin-to-pin. Spridarna är på minlängd med max svep. Vi använder en LOOS mod A riggspänningsmätare för följande bas-inställning:
