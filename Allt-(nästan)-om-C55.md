@@ -107,7 +107,7 @@ En segelmakare med stora framgångar i klassen (SM Guld 2014 och ett stort antal
 
 Qantum och Elvström har C55 i sin databas, men någon trim-guide hittar jag inte.
 
-Gransegel har besättningar aktiva i klassen. Gransegel har publicerat sin Granboken https://www.gransegel.se/bok/granbok_frame.html  som är skön läsning för alla trimmare.
+Gransegel har haft besättningar aktiva i klassen. Gransegel har publicerat sin Granboken https://www.gransegel.se/bok/granbok_frame.html  som är skön läsning för alla trimmare.
 
 Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22), silver -24 och ett flertal RM-guld genom legendarerna bröderna Gunnarsson.
 
