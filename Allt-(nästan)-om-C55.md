@@ -41,7 +41,7 @@ För den som börjar segla C55 är kanske den viktigaste instruktionen den här:
 
 Det är viktigt att tänka på att klass-regeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen.
 
-## North
+## North trimguide
 
 Björn Österberg hos North har seglat aktivt i klassen och vann också SM själv en gång med sina segel. Björn publicerade följande instruktion för seglen:
 
@@ -72,7 +72,7 @@ förböj ca 75 mm"
 
 North seglen är alltså sydda för ett visst förböj på masten. Många har upplevt att det är svårt att få till förböjet hur man än försöker. Ett trick är att montera toppvanten framför undervanten vid relingen, då kommer det ca 2 cm längre fram och sätter lite mer tryck på spridarna. Och följer man Björns råd och ställer masten längst bak på skenan uppnår man också en liknande effekt. Här kan noteras att det finns de som påstår att Björn har skrivit fel, att de kommer ihåg att Björn hade masten längst fram! Det här hör till den spännande mytologin i klassen. Det finns också seglare som menar att költrumman inte håller för att ställa masten längst bak och spänna så hårt som Björn föreskriver (Arne K, en legendar i svensk kappsegling och så också i C55 klassen har bevisligen behövt reparera trumman på sin båt av lite äldre modell).
 
-## Edman Sails
+## Edman Sails trimguide
 
 En annan framgångsrik segelmakare i klassen (ett och ett halvt  SM Guld, endast focken i ett av dem) som också seglat framgångsrikt i klassen (brons i Skanör 2015) är världsmästaren i H-båt 2016 Henrik Edman i Malmö. Henrik syr istället seglen för en rak mast och är mer försiktig med vantspänningarna. Så här står det på edmansails.com:
 
@@ -93,7 +93,7 @@ När vinden ökar över 5 m/s ska alla akterlikstellisar i storen peka bakåt. B
 Det viktigaste i hårdvind är att styra så att båten inte kränger mer än 10-15 grader samtidigt som man bibehåller båtens fart. Det är en balansakt som kräver en del träning. Eftersom det är svårt att plana ut seglet så tvingas man släppa av på storskotet i hårdvind för att inte kränga för mycket. Man kan också pröva att  dra cunningham hårt och dra kicken hårt. Då böjer masten något  och buken flyttas fram vilket leder till att kraften i seglet miskar.
 Lycka till med dina segel och kontakta gärna Edman Sails du har frågor om dina segel.
 
- ----------------------------
+----------------------------
 
 ## Övriga segelmakare
 
@@ -106,6 +106,8 @@ Gransegel har besättningar aktiva i klassen. Gransegel har publicerat sin Granb
 Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22), silver -24 och ett flertal RM-guld genom legendarerna bröderna Gunnarsson.
 
 Senaste tillskottet till C55 racingställ är OneSails i Oxelösund / Saltsjö-Bo, som blev Svenska Mästare -23 genom Erik Linden / Tim Nyllinge som återfinns på loftet, och brons -25 genom Kristian Kark / Jonas Glaumann. 
+
+## Olika ideer om fockens form
 
 När det gäller focken menar tex Henrik Edman att en sk "bandy-klubba" inte passar på C55, den är ganska tung-driven i sjögång och mellanvind. Med det menar han att C55 behöver en rund form på hela focken sett uppifrån, till skillnad mot de försegel man kan se på extremt lätt-drivna båtar som kan ha form bara efter förstaget och sedan en plan yta bakåt. Men det finns segelmakare som inte håller med om detta, och kanske skulle man vilja ha en bandy-klubba för hårdvinds-segling? Och något man bör fråga sin segelmakare är vilket kryss-spår denne utgår ifrån, dvs vilken erfarenhets-nivå som förväntas av den som beställer ett racing-ställ. Det sägs att North alltid utgår från att den som beställt ett sådant klarar att segla ett riktigt smalt spår även i besvärlig sjögång (inte det lättaste i en C55 med begränsade möjligheter att trimma ur storen), andra kan ha en något mer förlåtande spår-vidd (tex Elvström påstås traditionellt ha ett något bredare spår i sina standard-racing ställ). Det här är förstås mycket små skillnader och jag kan inte verifiera påståendena, men mytologin runt allt detta utgör i sig en spännande krydda i C55-seglandet, eller hur?
 
