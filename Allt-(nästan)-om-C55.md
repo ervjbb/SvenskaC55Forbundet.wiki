@@ -59,18 +59,18 @@ Björn Österberg hos North har seglat aktivt i klassen och vann också SM själ
 
 *Lätt (1-3 m/s)*
 
-förstag 25
-toppvant 33
-undervant 26
-förböj ca 10 mm
-För hårdvind tar vi hem 5 varv (mot bas) i vardera toppvant.
+*förstag 25*
+*toppvant 33*
+*undervant 26*
+*förböj ca 10 mm*
+*För hårdvind tar vi hem 5 varv (mot bas) i vardera toppvant*
 
-Hård +6 m/s
+*Hård +6 m/s*
 
-förstag 36
-toppvant 41
-undervant 31
-förböj ca 75 mm*
+*förstag 36*
+*toppvant 41*
+*undervant 31*
+*förböj ca 75 mm*
 
 ------------------
 
