@@ -74,6 +74,8 @@ Björn Österberg hos North har seglat aktivt i klassen och vann också SM själ
 
 ------------------
 
+(Vi tror att Björn med "Model A" syftade på Tension Gauge - 91 Model A som inte är den man oftast hittar hos båthandlarna, men den finns on-line: https://loosco.com/product/sanlo/tension-gauge-91-model-a/)
+
 North seglen är alltså sydda för ett visst förböj på masten. Många har upplevt att det är svårt att få till förböjet hur man än försöker. Ett trick är att montera toppvanten framför undervanten vid relingen, då kommer det ca 2 cm längre fram och sätter lite mer tryck på spridarna. Och följer man Björns råd och ställer masten längst bak på skenan uppnår man också en liknande effekt. Det finns seglare som menar att költrumman inte håller för att ställa masten längst bak och spänna så hårt som Björn föreskriver (Arne K, en legendar i svensk kappsegling och så också i C55 klassen har onekligen behövt reparera trumman på sin båt).
 
 ## Edman Sails trimguide
