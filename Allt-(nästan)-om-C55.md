@@ -39,6 +39,8 @@ Att trimma riggen rätt är ett mytiskt område i C55 klassen. Segelmakarna har 
 
 För den som börjar segla C55 är kanske den viktigaste instruktionen den här: Storseglet skall skotas stenhårt, bommen skall alltid i alla vindar vara mitt i båten. Och även focken tål betydligt hårdare skotning än vad man först tror, men här får man experimentera en hel del i olika vindar. När det friskar i skall båten seglas nära vinden på kryssen med hård skotning, börjar man istället släppa lite i skoten och falla av en grad blir båten ganska vildsint och svårkontrollerad. Håll båten nära vinden och släpp efter lite i storskotet om det blir för mycket, alternativt lova upp ytterligare lite men undvik till varje pris en broach på kryssen.
 
+Det är viktigt att tänka på att klass-regeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen.
+
 Björn Österberg hos North har seglat aktivt i klassen och vann också SM själv en gång med sina segel. Björn publicerade följande instruktion för seglen:
 
 "Vi kör med masten längst bak på skenan och förstag på 6130 pin-to-pin. Spridarna är på minlängd med max svep. Vi använder en LOOS mod A riggspänningsmätare för följande bas-inställning:
@@ -91,19 +93,15 @@ Lycka till med dina segel och kontakta gärna Edman Sails du har frågor om dina
 
  ----------------------------
 
-En ytterligare segelmakare med stora framgångar i klassen (SM Guld 2014 och ett stort antal topp-placeringar) är Boding sails. De har  haft segelmakare aktiva i klassen . Men någon trim-instruktion hittar jag inte på deras hemsida, möjligen får man en sådan när man köper segel.
+En segelmakare med stora framgångar i klassen (SM Guld 2014 och ett stort antal topp-placeringar) är Boding Sails. De har  haft segelmakare aktiva i klassen . Men någon trim-instruktion hittar jag inte på deras hemsida, möjligen får man en sådan när man köper segel.
 
-Likaså Qantum har C55 i sin databas, men någon trim-guide hittar jag inte.
+Qantum och Elvström har C55 i sin databas, men någon trim-guide hittar jag inte.
 
-Det är viktigt att tänka på att klass-regeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen.
+Gransegel har besättningar aktiva i klassen. Gransegel har publicerat sin Granboken https://www.gransegel.se/bok/granbok_frame.html  som är skön läsning för alla trimmare.
 
-När det gäller fockens infästning i halshornet sker det också en hel del experimenterande. Det finns de C55-seglare som bestämt hävdar att man aldrig skall ha fock-skot skenan någon annanstans än längst bak, och att man istället skall ha öglor arrangerade i stäven för att sätta halshornet olika högt beroende på vindstyrkan. Men att arrangera ett löpande trim som på Expressen är inte tillåtet enligt klassregeln. Testa själv vilket som passar dig bäst.
+Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22), silver -24 och ett flertal RM-guld genom legendarerna bröderna Gunnarsson.
 
-Även Gransegel har besättningar aktiva i klassen. Gransegel har publicerat sin Granboken https://www.gransegel.se/bok/granbok_frame.html  som är skön läsning för alla trimmare.
-
-Även Hans Hamel i Karlshamn har en lång närvaro och minst två SM-guld (senast i Stenungsund -22), silver -24 och ett flertal RM-guld genom legendarerna bröderna Gunnarsson. Ja listan kan göras längre, det finns många duktiga segelmakare som gärna syr upp racing-segel till C55, vad denna lilla artikel vill belysa är att man bör fråga sin segelmakare vilket mastböj denne utgår ifrån.
-
-Senaste tillskottet till C55 racingställ är förstås OneSails i Oxelösund / Saltsjö-Bo, som blev Svenska Mästare -23 genom Erik Linden / Tim Nyllinge som återfinns på loftet, och ett brons -25 genom Kristian Kark / Jonas Glaumann. 
+Senaste tillskottet till C55 racingställ är OneSails i Oxelösund / Saltsjö-Bo, som blev Svenska Mästare -23 genom Erik Linden / Tim Nyllinge som återfinns på loftet, och brons -25 genom Kristian Kark / Jonas Glaumann. 
 
 När det gäller focken menar tex Henrik Edman att en sk "bandy-klubba" inte passar på C55, den är ganska tung-driven i sjögång och mellanvind. Med det menar han att C55 behöver en rund form på hela focken sett uppifrån, till skillnad mot de försegel man kan se på extremt lätt-drivna båtar som kan ha form bara efter förstaget och sedan en plan yta bakåt. Men det finns segelmakare som inte håller med om detta, och kanske skulle man vilja ha en bandy-klubba för hårdvinds-segling? Och något man bör fråga sin segelmakare är vilket kryss-spår denne utgår ifrån, dvs vilken erfarenhets-nivå som förväntas av den som beställer ett racing-ställ. Det sägs att North alltid utgår från att den som beställt ett sådant klarar att segla ett riktigt smalt spår även i besvärlig sjögång (inte det lättaste i en C55 med begränsade möjligheter att trimma ur storen), andra kan ha en något mer förlåtande spår-vidd (tex Elvström påstås traditionellt ha ett något bredare spår i sina standard-racing ställ). Det här är förstås mycket små skillnader och jag kan inte verifiera påståendena, men mytologin runt allt detta utgör i sig en spännande krydda i C55-seglandet, eller hur?
 
