@@ -17,23 +17,23 @@ Storsegel: 10,8 m2
 Fock: 6,5 m2
 Spinnaker: 21 m2
 
-## Aktiv segling för två eller tre
+# Aktiv segling för två eller tre
 Efter ytterligare ett Tjörn Runt på kanten slog det mig hur många talangfulla seglare som mest sitter på kanten på kryssen. Säkert har de flesta ombord på 40-fotarna (och även J70na, Melgesna mfl!) med svarta segel lång och gedigen bakgrund inom jollesegling och entyps-segling, där de själva ansvarat för att positionera sig i starten och besluta när det är dags att slå på ett vindskift. Men på Tjörn Runt, och alla andra storbåts-seglingar, nöjer sig minst hälften av besättningen med en ganska passiv roll i starten och på kryssen.
 
 Här utmärker sig C55-seglingen på ett positivt sätt, den kräver två eller tre mycket aktiva seglare både i starten och på kryssen. En del besättningar delar upp rollerna så att rorsman koncentrera sig på att styra snabbt och gasten spanar efter moln och vindvrid, eller försöker bedöma vilken boj i gaten som ger den snabbaste rundningen. Det här gör C55-seglingen så mycket roligare för alla ombord.
 
 Sedan har den ju alla andra fördelar som brukar nämnas, enkel att rigga och enkel att transportera mellan kappseglingar på sin trailer.
 
-## Manual för seglarskolor
+# Manual för seglarskolor
 
 [Manual c55 seglarskola nr2.pdf](https://github.com/user-attachments/files/27585826/Manual.c55.seglarskola.nr2.pdf)
 
-## Riggningsinstruktion
+# Riggningsinstruktion
 
 [Gunnar Malmgren manual 20130520.pdf](https://github.com/user-attachments/files/22582552/Gunnar.Malmgren.manual.20130520.pdf)
 
 
-## Trimma riggen
+# Trimma riggen
 
 Att trimma riggen rätt är ett mytiskt område i C55 klassen. Segelmakarna har dock publicerat instruktioner för sina segel, och de skiljer sig en del.
 
@@ -111,7 +111,7 @@ Senaste tillskottet till C55 racingställ är OneSails i Oxelösund / Saltsjö-B
 
 När det gäller focken menar tex Henrik Edman att en sk "bandy-klubba" inte passar på C55, den är ganska tung-driven i sjögång och mellanvind. Med det menar han att C55 behöver en rund form på hela focken sett uppifrån, till skillnad mot de försegel man kan se på extremt lätt-drivna båtar som kan ha form bara efter förstaget och sedan en plan yta bakåt. Men det finns segelmakare som inte håller med om detta, och kanske skulle man vilja ha en bandy-klubba för hårdvinds-segling? Och något man bör fråga sin segelmakare är vilket kryss-spår denne utgår ifrån, dvs vilken erfarenhets-nivå som förväntas av den som beställer ett racing-ställ. Det sägs att North alltid utgår från att den som beställt ett sådant klarar att segla ett riktigt smalt spår även i besvärlig sjögång (inte det lättaste i en C55 med begränsade möjligheter att trimma ur storen), andra kan ha en något mer förlåtande spår-vidd (tex Elvström påstås traditionellt ha ett något bredare spår i sina standard-racing ställ). Det här är förstås mycket små skillnader och jag kan inte verifiera påståendena, men mytologin runt allt detta utgör i sig en spännande krydda i C55-seglandet, eller hur?
 
-## Risk med äldre vantinfästning
+# Risk med äldre vantinfästning
 
 Det har varit ett rigghaveri i Stockholms fleeten. Det har visat sig att CREMO i äldre båtar har använt ett för litet beslag under relingslisten för att hålla vanten, vi rekommenderar att alla med äldre båtar kontrollerar detta. Har man ett av de för små beslagen lovar CREMO att skicka ett av de nya kostnadsfritt.
 
@@ -127,7 +127,7 @@ Så här ska ett bra beslag se ut som orkar bära riggen i en brant undanvind:
 Så här ser de äldre ut som är för korta och kan orsaka haveri:
 ![short rigg holder](https://user-images.githubusercontent.com/45194960/208244766-33b8c9c6-b512-44c7-aff8-ac65a3d2c21f.jpg)
 
-## Tips för att rengöra botten utan att ta upp båten
+# Tips för att rengöra botten utan att ta upp båten
 
 Här kommer ett tips från Björn Sandberg:
 
