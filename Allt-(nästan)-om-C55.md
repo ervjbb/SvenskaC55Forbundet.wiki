@@ -47,17 +47,17 @@ Björn Österberg hos North har seglat aktivt i klassen och vann också SM själ
 
 -------------------
 
-*Vi kör med masten längst bak på skenan och förstag på 6130 pin-to-pin. Spridarna är på minlängd med max svep. Vi använder en LOOS mod A riggspänningsmätare för följande bas-inställning:
+*Vi kör med masten längst bak på skenan och förstag på 6130 pin-to-pin. Spridarna är på minlängd med max svep. Vi använder en LOOS mod A riggspänningsmätare för följande bas-inställning*
 
-Bas (3-6 m/S)
+*Bas (3-6 m/S)*
 
-förstag 31
-toppvant 38
-undervant 28
-förböj ca 35 mm
-För riktig lättvind släpper vi 4 varv i vardera toppvant.
+*förstag 31*
+*toppvant 38*
+*undervant 28*
+*förböj ca 35 mm*
+*För riktig lättvind släpper vi 4 varv i vardera toppvant*
 
-Lätt (1-3 m/s)
+*Lätt (1-3 m/s)*
 
 förstag 25
 toppvant 33
