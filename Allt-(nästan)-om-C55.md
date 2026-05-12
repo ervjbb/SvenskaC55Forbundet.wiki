@@ -41,6 +41,8 @@ För den som börjar segla C55 är kanske den viktigaste instruktionen den här:
 
 Det är viktigt att tänka på att klass-regeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen.
 
+## North
+
 Björn Österberg hos North har seglat aktivt i klassen och vann också SM själv en gång med sina segel. Björn publicerade följande instruktion för seglen:
 
 "Vi kör med masten längst bak på skenan och förstag på 6130 pin-to-pin. Spridarna är på minlängd med max svep. Vi använder en LOOS mod A riggspänningsmätare för följande bas-inställning:
@@ -70,7 +72,7 @@ förböj ca 75 mm"
 
 North seglen är alltså sydda för ett visst förböj på masten. Många har upplevt att det är svårt att få till förböjet hur man än försöker. Ett trick är att montera toppvanten framför undervanten vid relingen, då kommer det ca 2 cm längre fram och sätter lite mer tryck på spridarna. Och följer man Björns råd och ställer masten längst bak på skenan uppnår man också en liknande effekt. Här kan noteras att det finns de som påstår att Björn har skrivit fel, att de kommer ihåg att Björn hade masten längst fram! Det här hör till den spännande mytologin i klassen. Det finns också seglare som menar att költrumman inte håller för att ställa masten längst bak och spänna så hårt som Björn föreskriver (Arne K, en legendar i svensk kappsegling och så också i C55 klassen har bevisligen behövt reparera trumman på sin båt av lite äldre modell).
 
- 
+## Edman Sails
 
 En annan framgångsrik segelmakare i klassen (ett och ett halvt  SM Guld, endast focken i ett av dem) som också seglat framgångsrikt i klassen (brons i Skanör 2015) är världsmästaren i H-båt 2016 Henrik Edman i Malmö. Henrik syr istället seglen för en rak mast och är mer försiktig med vantspänningarna. Så här står det på edmansails.com:
 
@@ -92,6 +94,8 @@ Det viktigaste i hårdvind är att styra så att båten inte kränger mer än 10
 Lycka till med dina segel och kontakta gärna Edman Sails du har frågor om dina segel.
 
  ----------------------------
+
+## Övriga segelmakare
 
 En segelmakare med stora framgångar i klassen (SM Guld 2014 och ett stort antal topp-placeringar) är Boding Sails. De har  haft segelmakare aktiva i klassen . Men någon trim-instruktion hittar jag inte på deras hemsida, möjligen får man en sådan när man köper segel.
 
