@@ -41,7 +41,7 @@ För den som börjar segla C55 är kanske den viktigaste instruktionen den här:
 
 Klassregeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen. Riggspänningen är framförallt viktig för att ge förstaget rätt böj.
 
-Klassregeln tillåter inte heller ett flytande horn på förseglet, liknande det som Expressen använder och många andra klasser. Men det är förstås tillåtet att ha ett antal fasta öglor att fästa förseglet i för olika vindar. Ju högre man sätter fast förseglet i båten desto mer stänger man akterliket givet samma skotpunkt på skenan i båten. Det kan vara fördelaktigt att hitta det trim man vill ha mitt på skotskenan och därmed ha mer möjlighet att trimma om akterliket när vinden ökar eller minskar. I hårdvind är det kanske extra värdefullt att ha möjlighet att snabbt flytta bak skotpunkten om vinden öker än mer och man har svårt att segla med fullt driv.
+Klassregeln tillåter inte heller ett flytande halshorn på förseglet, liknande det som Expressen och många fler klasser använder. Men det är förstås tillåtet att ha ett antal fasta öglor att fästa förseglet i för olika vindar. Ju högre man sätter förseglet desto mer stänger man akterliket givet samma skotpunkt på skenan i båten. Det kan vara fördelaktigt att hitta det trim man vill ha mitt på skotskenan och därmed ha mer möjlighet att trimma om akterliket när vinden ökar eller minskar. I hårdvind är det kanske extra värdefullt att ha möjlighet att snabbt flytta bak skotpunkten om vinden öker än mer och man har svårt att segla med fullt driv.
 
 ## North trimguide
 
