@@ -39,7 +39,7 @@ Att trimma riggen rätt är ett mytiskt område i C55 klassen. Segelmakarna har 
 
 För den som börjar segla C55 är kanske den viktigaste instruktionen den här: Storseglet skall skotas stenhårt, bommen skall alltid i alla vindar vara mitt i båten. Och även focken tål betydligt hårdare skotning än vad man först tror, men här får man experimentera en hel del i olika vindar. När det friskar i skall båten seglas nära vinden på kryssen med hård skotning, börjar man istället släppa lite i skoten och falla av en grad blir båten ganska vildsint och svårkontrollerad. Håll båten nära vinden och släpp efter lite i storskotet om det blir för mycket, alternativt lova upp ytterligare lite men undvik till varje pris en broach på kryssen.
 
-Klassregeln inte tillåter ändring riggspänningen under segling, det får man göra mellan racen. Riggspänningen är framförallt viktig för att ge förstaget rätt böj.
+Klassregeln tillåter inte ändring av riggspänningen under segling, det får man göra mellan racen. Riggspänningen är framförallt viktig för att ge förstaget rätt böj.
 
 Klassregeln tillåter inte heller ett flytande halshorn på förseglet, liknande det som Expressen och många fler klasser använder. Men det är förstås tillåtet att ha ett antal fasta öglor att fästa förseglet i för olika vindar. Ju högre man sätter förseglet desto mer stänger man akterliket givet samma skotpunkt på skenan i båten. Det kan vara fördelaktigt att hitta det trim man vill ha mitt på skotskenan och därmed ha mer möjlighet att trimma om akterliket när vinden ökar eller minskar. I hårdvind är det kanske extra värdefullt att ha möjlighet att snabbt flytta bak skotpunkten om vinden öker än mer och man har svårt att segla med fullt driv.
 
