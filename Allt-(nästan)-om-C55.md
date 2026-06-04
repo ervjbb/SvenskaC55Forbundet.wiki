@@ -42,6 +42,8 @@ Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem
 # Risk med äldre vantinfästning
 
 Det har varit ett rigghaveri i Stockholms fleeten. Det har visat sig att CREMO i äldre båtar har använt ett för litet beslag under relingslisten för att hålla vanten, vi rekommenderar att alla med äldre båtar kontrollerar detta. Har man ett av de för små beslagen lovar CREMO att skicka ett av de nya kostnadsfritt.
+[Riggbeslag under relingslisten.pdf](https://github.com/user-attachments/files/28596196/Riggbeslag.under.relingslisten.pdf)
+
 
 Det var en äldre dåligt avlastad vantinfästning, se bild ”ÄLDRE”, som var orsaken till haveriet
 
