@@ -41,15 +41,9 @@ Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem
 
 # Risk med äldre vantinfästning
 
-Det har varit ett rigghaveri i Stockholms fleeten. Det har visat sig att CREMO i äldre båtar har använt ett för litet beslag under relingslisten för att hålla vanten, vi rekommenderar att alla med äldre båtar kontrollerar detta. Har man ett av de för små beslagen lovar CREMO att skicka ett av de nya kostnadsfritt.
-[Riggbeslag under relingslisten.pdf](https://github.com/user-attachments/files/28596196/Riggbeslag.under.relingslisten.pdf)
+CREMO har i äldre båtar använt ett för litet beslag under relingslisten för att hålla vanten, vi rekommenderar att alla med äldre båtar kontrollerar detta. Har man ett av de för små beslagen lovar CREMO att skicka de nya kostnadsfritt.
 
-
-Det var en äldre dåligt avlastad vantinfästning, se bild ”ÄLDRE”, som var orsaken till haveriet
-
-Någon gång EFTER serienummer 323 (producerad i juli 2007) bytte Cremo till ett betydligt längre underbeslag, se bild ”NY”, vilket avlastar relingslisten bättre.
-
-Innan dessa beslag är bytta så bör vanten inte sättas så hårt som North rekommenderar för hårdvind (41 enl Loos mod B) och det är tveksamt  att  segla hårdvind överhuvudtaget innan underbeslagen är bytta.
+Någon gång EFTER serienummer 323 (producerad i juli 2007) bytte Cremo till ett betydligt längre underbeslag.
 
 Så här ska ett bra beslag se ut som orkar bära riggen i en brant undanvind:
 ![long rigg holder](https://user-images.githubusercontent.com/45194960/208244754-5d30a4fb-54af-45bb-8eda-824f4c64d2d8.jpg)
