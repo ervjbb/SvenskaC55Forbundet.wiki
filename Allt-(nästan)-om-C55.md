@@ -39,6 +39,15 @@ Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem
 
 [Segeltrim och segelmakare.pdf](https://github.com/user-attachments/files/28595992/Segeltrim.och.segelmakare.pdf)
 
+# Spinnackersegling
+
+Björn Sandberg, flerfaldig C55 mästare, delar här med sig av detaljerade instruktioner för att maximera farten med spinnacker.
+
+[Spinnaker C55 20260604.pdf](https://github.com/user-attachments/files/28642124/Spinnaker.C55.20260604.pdf)
+
+&nbsp;
+&nbsp;
+
 # Risk med äldre vantinfästning
 
 CREMO har i äldre båtar använt ett för litet beslag under relingslisten för att hålla vanten, vi rekommenderar att alla med äldre båtar kontrollerar detta. Har man ett av de för små beslagen lovar CREMO att skicka de nya kostnadsfritt.
