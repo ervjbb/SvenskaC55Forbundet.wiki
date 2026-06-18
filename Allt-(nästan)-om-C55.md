@@ -35,14 +35,15 @@ Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem
 # Spinnackersegling
 
 Björn Sandberg, flerfaldig C55 mästare, delar här med sig av detaljerade instruktioner för att maximera farten med spinnacker. (Björn nämner inte det så kallade "klädnype-tricket" som oftast används på C55an; montera en kraftig klämma av något slag i bygeln för vantinfästningen för att snabbt sätta dit spinnackerfallet när spinnackern ligger i säcken. Det hindrar fallet från att fastna runt spridar-änden).
+[Spinnaker C55 2026.pdf](https://github.com/user-attachments/files/29082053/Spinnaker.C55.2026.pdf)
 
-[Spinnaker C55 20260604.pdf](https://github.com/user-attachments/files/28642124/Spinnaker.C55.20260604.pdf)
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+[Spinnaker C55 2026.pdf](https://github.com/user-attachments/files/29082053/Spinnaker.C55.2026.pdf)
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
 
 # Risk med äldre vantinfästning
 
