@@ -42,7 +42,6 @@ Björn Sandberg, flerfaldig C55 mästare, delar här med sig av detaljerade inst
 &nbsp;
 &nbsp;
 &nbsp;
-[Spinnaker C55 2026.pdf](https://github.com/user-attachments/files/29082053/Spinnaker.C55.2026.pdf)
 
 
 # Risk med äldre vantinfästning
