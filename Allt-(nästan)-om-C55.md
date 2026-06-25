@@ -36,7 +36,7 @@ Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem
 
 Björn Sandberg, flerfaldig C55 mästare, delar här med sig av detaljerade instruktioner för att maximera farten med spinnacker. (Björn nämner inte det så kallade "klädnype-tricket" som oftast används på C55an; montera en kraftig klämma av något slag i bygeln för vantinfästningen för att snabbt sätta dit spinnackerfallet när spinnackern ligger i säcken. Det hindrar fallet från att fastna runt spridar-änden).
 
-[Spinnaker C55 2026.pdf](https://github.com/user-attachments/files/29082053/Spinnaker.C55.2026.pdf)
+[Spinnaker C55 2026 ver 2.pdf](https://github.com/user-attachments/files/29357809/Spinnaker.C55.2026.ver.2.pdf)
 
 &nbsp;
 &nbsp;
@@ -52,7 +52,9 @@ CREMO har i äldre båtar använt ett för litet beslag under relingslisten för
 Någon gång EFTER serienummer 323 (producerad i juli 2007) bytte Cremo till ett betydligt längre underbeslag.
 
 Så här ska ett bra beslag se ut som orkar bära riggen i en brant undanvind:
-![long rigg holder](https://user-images.githubusercontent.com/45194960/208244754-5d30a4fb-54af-45bb-8eda-824f4c64d2d8.jpg)
+![long
+[Spinnaker C55 2026 ver 2.pdf](https://github.com/user-attachments/files/29357778/Spinnaker.C55.2026.ver.2.pdf)
+ rigg holder](https://user-images.githubusercontent.com/45194960/208244754-5d30a4fb-54af-45bb-8eda-824f4c64d2d8.jpg)
 
 Så här ser de äldre ut som är för korta och kan orsaka haveri:
 ![short rigg holder](https://user-images.githubusercontent.com/45194960/208244766-33b8c9c6-b512-44c7-aff8-ac65a3d2c21f.jpg)
@@ -79,5 +81,3 @@ Tvätta andra sidan genom att vända båten och gör om det en gång till.
 Du kan antngen hitta en uppgrundning och stå på botten eller använda en båt för att komma åt.
 
 ![c55lutad](https://github.com/ervjbb/SvenskaC55Forbundet/assets/45194960/5197e586-08cb-4625-a15a-f3f18a27fb05)
-
-
