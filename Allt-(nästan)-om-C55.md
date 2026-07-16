@@ -28,7 +28,7 @@ Spinnaker: 21 m2
 
 # Segel och segelmakare
 
-Flera segelmakare tillverkar segel för kappsegling för C55an, och flera av dem har haft egna segelmakare i klassen. Nedan finns en sammaställning och några trimtips.
+Flera segelmakare tillverkar segel för kappsegling med C55an, och flera av dem har haft egna segelmakare i klassen. Nedan finns en sammanställning (kanske inte helt komplett) och några trimtips.
 
 [Segeltrim och segelmakare.pdf](https://github.com/user-attachments/files/28595992/Segeltrim.och.segelmakare.pdf)
 
