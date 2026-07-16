@@ -19,6 +19,8 @@ Spinnaker: 21 m2
 
 # Manual för seglarskolor
 
+Värmdö Jolleseglare har tagit fram en manual för att kappsegla i största allmänhet med specifika råd för att kappsegla med C55.
+
 [Manual c55 seglarskola nr2.pdf](https://github.com/user-attachments/files/27585826/Manual.c55.seglarskola.nr2.pdf)
 
 # Riggningsinstruktion
