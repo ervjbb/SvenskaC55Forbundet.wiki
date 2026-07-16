@@ -32,13 +32,13 @@ Värmdö Jolleseglare har tagit fram en manual för att kappsegla i största all
 
 Flera segelmakare tillverkar segel för kappsegling med C55an, och flera av dem har haft egna segelmakare i klassen. Nedan finns en sammanställning (kanske inte helt komplett) och några trimtips.
 
-[Segeltrim och segelmakare.pdf](https://github.com/user-attachments/files/28595992/Segeltrim.och.segelmakare.pdf)
+[Segeltrim och segelmakare-revB.pdf](https://github.com/user-attachments/files/30097223/Segeltrim.och.segelmakare-revB.pdf)
 
 # Spinnackersegling
 
 Björn Sandberg, flerfaldig C55 mästare, delar här med sig av detaljerade instruktioner för att maximera farten med spinnacker. (Björn nämner inte det så kallade "klädnype-tricket" som oftast används på C55an; montera en kraftig klämma av något slag i bygeln för vantinfästningen för att snabbt sätta dit spinnackerfallet när spinnackern ligger i säcken. Det hindrar fallet från att fastna runt spridar-änden).
 
-[Spinnaker C55 2026 ver 2.pdf](https://github.com/user-attachments/files/29357809/Spinnaker.C55.2026.ver.2.pdf)
+[Spinnaker C55 2026 ver 2](https://github.com/user-attachments/files/29357809/Spinnaker.C55.2026.ver.2.pdf)
 
 &nbsp;
 &nbsp;
@@ -54,9 +54,7 @@ CREMO har i äldre båtar använt ett för litet beslag under relingslisten för
 Någon gång EFTER serienummer 323 (producerad i juli 2007) bytte Cremo till ett betydligt längre underbeslag.
 
 Så här ska ett bra beslag se ut som orkar bära riggen i en brant undanvind:
-![long
-[Spinnaker C55 2026 ver 2.pdf](https://github.com/user-attachments/files/29357778/Spinnaker.C55.2026.ver.2.pdf)
- rigg holder](https://user-images.githubusercontent.com/45194960/208244754-5d30a4fb-54af-45bb-8eda-824f4c64d2d8.jpg)
+![long rigg holder](https://user-images.githubusercontent.com/45194960/208244754-5d30a4fb-54af-45bb-8eda-824f4c64d2d8.jpg)
 
 Så här ser de äldre ut som är för korta och kan orsaka haveri:
 ![short rigg holder](https://user-images.githubusercontent.com/45194960/208244766-33b8c9c6-b512-44c7-aff8-ac65a3d2c21f.jpg)
