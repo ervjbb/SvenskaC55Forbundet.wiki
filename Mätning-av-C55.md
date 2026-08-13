@@ -26,8 +26,6 @@ löpande rigg."*
 
 Båten vägd på detta sätt skall väga minst 530 Kg.
 
-Mätmannen skall markera OK på mätprotokollet avsnitt VIKT C.4.3 om det finns ett viktcertifikat alternativt väger båten själv (eller NOK och istället fylla i nödvändiga korrektionsvikter i avsnitt KORREKTIONSVIKTER C.4.4).
-
 ### Inmätning av Segel
 
 De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman. Måtten finns angivna i Klassregeln.
@@ -35,7 +33,7 @@ De segel som används vid kappseglingar skall vara signerade av auktoriserad mä
 ### Mätformulär
 
 Här finns ett tomt mätformulär för båten:
-[MätformulärC55revE.pdf](https://github.com/user-attachments/files/26964307/MatformularC55revE.pdf)
+[Mätformulär C55 original.pdf](https://github.com/user-attachments/files/31018167/Matformular.C55.original.pdf)
 
 Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pdf). 
 
