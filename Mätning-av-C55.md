@@ -5,7 +5,7 @@ Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på fråg
 
 ### SSF auktoriserade mätmän som gärna mäter in en C55
 
-Totte Bergman 070 7804566 (Västerås) (Mätte och vägde en mängd båtar vid SM i Västerås 2026, stor erfarenhet)
+Totte Bergman 070 7804566 (Västerås) (Mätte / vägde flera båtar vid SM i Västerås, stor erfarenhet)
 
 Magnus Gustasson 072 5771473 (Nyköping)
 
