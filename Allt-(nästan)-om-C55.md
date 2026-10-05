@@ -32,7 +32,7 @@ Värmdö Jolleseglare har tagit fram en manual för att kappsegla i största all
 
 Flera segelmakare tillverkar segel för kappsegling med C55an, och flera av dem har haft egna segelmakare i klassen. Nedan finns en sammanställning (kanske inte helt komplett) och några trimtips.
 
-[Segeltrim och segelmakare-revB.pdf](https://github.com/user-attachments/files/30097223/Segeltrim.och.segelmakare-revB.pdf)
+[Segeltrim och segelmakare-revC.pdf](https://github.com/user-attachments/files/33047441/Segeltrim.och.segelmakare-revC.pdf)
 
 # Spinnackersegling
 
