@@ -1,12 +1,15 @@
 
-Tävling lördag till söndag, tune-up / träningssegling fredag. SM seglingarna ska planeras för 8 kappseglingar. Om prognosen lovar bra vind även på söndagen planera för 4 seglingar var dag (5 seglingar på lördagen endast om nödvändigt).
+Tävling lördag till söndag, träningssegling och tune-up fredagen. SM seglingarna ska planeras för 8 kappseglingar. Om prognosen lovar vind även på söndagen planera för 4 seglingar var dag (5 seglingar på lördagen endast om absolut nödvändigt).
 
 Inbjudan publiceras på Sailarena. 
 
-Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösningar. Förbundet har bra erfarenhet av att vänta med full betalning till registreringen, det har visat sig skapa många anmälningar och kanske fler deltagare.
+Arrangerande klubb kan välja Sailarenas betalningslösning eller andra lösningar. Förbundet har bra erfarenhet av att vänta med full betalning till registreringen, det har visat sig skapa många anmälningar och kanske fler deltagare, men det är i så fall viktigt att det finns uppdaterad information om anmälda besättningar.
 
 
 ## Fredag
+
+Förbundet ser gärna att det arrangeras en träningsdag kombinerat med teoretisk coaching och regelgenomgång på fredagen, och förbundet sponsrar upp till två externa tränare.
+
 ### Tune up race / träningsrace
 
 Start ca kl. 16:00, tillåter långväga att deltaga med minimalt antal semesterdagar.
@@ -14,21 +17,21 @@ Start ca kl. 16:00, tillåter långväga att deltaga med minimalt antal semester
 ## Lördag
 Start kl. 11:00
 
-4-5 seglingar
+4 kappseglingar
 
 ### After Sail / Regattamiddag
 C55 Förbundet får möjlighet att ge allmän info och meddela nästa års SM.
 ## Söndag
 Start kl. 10:00
 
-3-4 seglingar
+4 kappseglingar
 
 Ingen startprocedur bör påbörjas efter 14:25.
 
 ## Krav för att få deltaga
 Förutom de krav som ställs av SSF:
 
-(i) Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Förbundet kräver dock inte omregistrering vid ägarbyte.
+(i) Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Om båtar anmäls med segelnummer som skiljer sig från skrovnumret blir det hart när omöjligt att kontrollera mätbrevet. Ange i Inbjudan att båten i så fall skall ange både segelnummer och skrovnummer vid anmälan, tex i formatet "12345 (309)" där 12345 är segelnumret och 309 är skrovnumret.
 
 
 ## Bana
@@ -37,7 +40,7 @@ En segling bör tar ca 35 minuter och innehålla minst 2 kryssar.
 ## Straff
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
 vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
-på eget initiativ men om domare dömer straffet bör tvåsvängsstraff tillämpas. 
+på eget initiativ men även om domare dömer straffet. 
 
 Förbundet ser gärna direktdömning på banan.
 ## Vindstyrka
