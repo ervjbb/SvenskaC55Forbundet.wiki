@@ -37,12 +37,11 @@ Förutom de krav som ställs av SSF:
 ## Bana
 En segling bör tar ca 35 minuter och innehålla minst 2 kryssar.
 
-## Straff
-C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag), enligt definitionen i KSR, används 
-vid brott mot en eller flera regler i del 2 KSR om den felande båten tar straffet 
-på eget initiativ men även om domare dömer straffet. 
+## Straff och Medling
+C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag) används vid brott mot en eller flera regler i del 2 KSR (detta ändrar regel 44.1). Likaså förordar förbundet att även regel P2.1 ändras till ensvängsstraff om Appendix P gäller (direktdömning av regel 42 Framdrivning vilket förbundet gärna ser, särskilt i lättvind).
 
-Förbundet ser gärna direktdömning på banan.
+Förbundet förordar att Medling tillåts och att åtminstone T1 gäller. Det står även klubben fritt att använda T2, T3 och T4.
+
 ## Vindstyrka
 En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 
