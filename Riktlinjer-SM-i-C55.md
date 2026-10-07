@@ -51,9 +51,7 @@ Klassförbundet önskar att stickprovskontroller utförs av arrangören under
 regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet (vattenflaskor godkänns ej).
 
 ## Upptagning av båtarna efter avslutad regatta
-Efter söndagens seglingar bör de mest långväga deltagarna beredas företräde vid
-upptagning av båtarna. Information om detta kan med fördel finnas i inbjudan 
-samt även tas upp vid skepparmöte.
+Efter söndagens seglingar bör de mest långväga deltagarna beredas företräde vid upptagning av båtarna. För att det ska fungera i praktiken behövs någon form av grindvakt vid rampen, där de mest långväga kan visa en biljett eller på något sätt bli igenkända och få förtur att köra ned trailern på rampen. Det är inte hur båtarna ligger i vattnet som avgör ordningen, det är istället i vilken ordning trailers körs fram.
 ## Resultatlistor
 Svenska C55 Förbundet eftersträvar att separata resultatlistor tas fram om det 
 finns underlag till detta, för juniorer, seniorer och för båtar 
