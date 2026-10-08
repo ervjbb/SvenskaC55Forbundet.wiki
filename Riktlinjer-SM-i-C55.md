@@ -40,7 +40,7 @@ En segling bör tar ca 35 minuter och innehålla minst 2 kryssar.
 ## Straff och Medling
 C55 Förbundet förordar att ensvängsstraff (en gipp och ett slag) används vid brott mot en eller flera regler i del 2 KSR (detta ändrar regel 44.1). Likaså förordar förbundet att även regel P2.1 ändras till ensvängsstraff om Appendix P gäller (direktdömning av regel 42 Framdrivning vilket förbundet gärna ser, särskilt i lättvind).
 
-Förbundet förordar att Medling tillåts och att åtminstone T1 gäller (båt kan ta ett 30% pängstraff efter kappsegling men före protestförhandling vid brott mor regel i KSR del 2 eller regel 31). Det står även klubben fritt att använda T2, T3 och T4.
+Förbundet förordar att Medling tillåts och att åtminstone T1 gäller (båt kan ta ett 30% pängstraff efter kappsegling men före protestförhandling vid brott mot regel i KSR del 2 eller regel 31). Det står även klubben fritt att använda T2, T3 och T4.
 
 ## Vindstyrka
 En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
