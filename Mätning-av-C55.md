@@ -30,7 +30,7 @@ Båten vägd på detta sätt skall väga minst 530 Kg.
 
 ### Inmätning av Segel
 
-De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman. Måtten finns angivna i Klassregeln.
+De segel som används vid kappseglingar skall vara signerade av auktoriserad mätman. Måtten finns angivna i Klassregeln. De flesta segelmakare har certifierade mätmän på loften och levererar seglen signerade.
 
 ### Mätformulär
 
@@ -39,13 +39,10 @@ Här finns ett tomt mätformulär för båten:
 
 Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pd
 
-Tabellen för seglen ska inte undertecknas av mätman och skickas in med båtens mätformulär till SSF, det är endast en hjälp för mätmannen. Seglen ska istället signeras tydligt av mätmannen, se Klassregeln:
-
-"Storsegel och försegel ska certifieras med signerat och daterat certifieringsmärke vid halshornet och spinnaker vid fallhornet."
+Tabellen för seglen ska inte undertecknas av mätman och skickas med båtens mätformulär till SSF, det är endast en hjälp för mätmannen.
 
 De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Redskapsreglerna: https://www.svensksegling.se/om-oss/dokumentbanken/937-redskapsregler-2025-2028-v421.pdf/
 
-De flesta segelmakare har certifierade mätmän på loften och levererar seglen signerade.
 
 ### SSF Mätbrevsportal entypsbåtar
 
