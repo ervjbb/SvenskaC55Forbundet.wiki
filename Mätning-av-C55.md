@@ -37,9 +37,15 @@ De segel som används vid kappseglingar skall vara signerade av auktoriserad mä
 Här finns ett tomt mätformulär för båten:
 [Mätformulär C55 original.pdf](https://github.com/user-attachments/files/31018167/Matformular.C55.original.pdf)
 
-Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pdf). 
+Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pd
+
+Tabellen för seglen ska inte undertecknas av mätman och skickas in med båtens mätformulär till SSF, det är endast en hjälp för mätmannen. Seglen ska istället signeras tydligt av mätmannen, se Klassregeln:
+
+"Storsegel och försegel ska certifieras med signerat och daterat certifieringsmärke vid halshornet och spinnaker vid fallhornet."
 
 De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Redskapsreglerna: https://www.svensksegling.se/om-oss/dokumentbanken/937-redskapsregler-2025-2028-v421.pdf/
+
+De flesta segelmakare har certifierade mätmän på loften och levererar seglen signerade.
 
 ### SSF Mätbrevsportal entypsbåtar
 
