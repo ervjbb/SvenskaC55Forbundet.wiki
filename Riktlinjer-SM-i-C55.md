@@ -48,7 +48,11 @@ En kappsegling bör inte startas när medel vindstyrkan överstiger 12 m/s.
 ## Kontroll av båtarna
 
 Klassförbundet önskar att stickprovskontroller utförs av arrangören under 
-regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet (vattenflaskor godkänns ej).
+regattan. Särskilt viktigt är det att båtarna har de extra vikter i stuvfacken som finns angivet i mätbrevet och att seglen är signerade av mätman.
+
+## Chat-grupp öppen för alla seglare
+
+Klassförbundet ser gärna att arrangören startar en chat-grupp i tex WhatsApp någon vecka före arrangemanget där det kan spridas detaljerad information som kanske inte framgår av Inbjudan samt tillåter seglarna att chatta sinsemellan.
 
 ## Upptagning av båtarna efter avslutad regatta
 Efter söndagens seglingar bör de mest långväga deltagarna beredas företräde vid upptagning av båtarna. För att det ska fungera i praktiken behövs någon form av grindvakt vid rampen, där de mest långväga kan visa en biljett eller på något sätt bli igenkända och få förtur att köra ned trailern på rampen. Det är inte hur båtarna ligger i vattnet som avgör ordningen, det är istället i vilken ordning trailers körs fram.
