@@ -31,7 +31,7 @@ Ingen startprocedur bör påbörjas efter 14:25.
 ## Krav för att få deltaga
 Förutom de krav som ställs av SSF:
 
-(i) Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Om båtar anmäls med segelnummer som skiljer sig från skrovnumret blir det hart när omöjligt att kontrollera mätbrevet. Ange i Inbjudan att båten i så fall skall ange både segelnummer och skrovnummer vid anmälan, tex i formatet "12345 (309)" där 12345 är segelnumret och 309 är skrovnumret.
+Båten ska inneha giltigt mätbrev registrerat på SSFs mätbrevsportal. Om båtar anmäls med segelnummer som skiljer sig från skrovnumret blir det hart när omöjligt att kontrollera mätbrevet. Ange i Inbjudan att båten i så fall skall ange både segelnummer och skrovnummer vid anmälan, tex i formatet "12345 (309)" där 12345 är segelnumret och 309 är skrovnumret.
 
 
 ## Bana
