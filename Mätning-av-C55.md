@@ -1,21 +1,23 @@
 
 En C55 skall inneha ett mätbrev för att kunna deltaga i tävlingar. Mätbrevet skall vara registrerat på mätbrevsportalen för entypsbåtar hos Svenska Seglarförbundet (SSF), se en länk till denna nedan. Detta underlättar för arrangörer att enkelt kontrollera deltagarnas mätbrev. Det duger inte att registrera sig med en bunt papper.
 
-Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på frågor om inmätning. 072 2273592 (Norrtälje)
+Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på frågor om inmätning. 22273592 (Norrtälje). (Lägg själv till 07 framför numret).
 
 ### SSF auktoriserade mätmän som gärna mäter in en C55
 
-Totte Bergman 070 7804566 (Västerås) (Mätte / vägde flera båtar vid SM i Västerås -26, stor erfarenhet)
+Man kan kontakta dessa mätmän direkt i Sailarena, sök under Information / Funktionärer / Mät - och besiktningsperson Röd. Vi anger även telefonnummer nedan men för att försvåra för webcrawlers visar vi inte de första två siffrorna som är 07 för samtliga.
 
-Magnus Gustasson 072 5771473 (Nyköping)
+Tord Bergman 07804566 (Västerås) (Mätte / vägde flera båtar vid SM i Västerås -26, stor erfarenhet)
 
-Leif Andersson 070 7231991 (Motala)
+Magnus Gustafsson 25771473 (Nyköping)
 
-Bengt Larsson 073 4365631 (Lerberget, Skåne)
+Leif Andersson 07231991 (Motala)
 
-Andreas Rundqvist 076 8904420 (Råå, Skåne)
+Bengt Larsson 34365631 (Lerberget, Skåne)
 
-Björn Börje Gustavsson ‭070 5155929‬ (Stockholm)
+Andreas Rundqvist 68904420 (Råå, Skåne)
+
+Björn Börje Gustavsson ‭05155929‬ (Stockholm)
 
 ### Inmätning av Båten
 
