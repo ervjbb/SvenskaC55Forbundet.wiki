@@ -41,7 +41,7 @@ Här finns ett tomt mätformulär för båten:
 
 Här finns tabeller med segelmåtten från Klassregeln: [Segel-revC.pdf](https://github.com/user-attachments/files/27469664/Segel-revC.pd)
 
-Tabellen för seglen ska inte undertecknas av mätman och skickas med båtens mätformulär till SSF, det är endast en hjälp för mätmannen.
+Tabellen för seglen ska inte undertecknas av mätman och skickas med båtens mätformulär till SSF, det är endast en hjälp för mätmannen. Seglen skall signeras av mätman.
 
 De termer som används (underliksmedian, kvartsbredd mm) finns definierade i Redskapsreglerna: https://www.svensksegling.se/om-oss/dokumentbanken/937-redskapsregler-2025-2028-v421.pdf/
 
