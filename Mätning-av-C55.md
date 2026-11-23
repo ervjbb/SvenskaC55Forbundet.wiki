@@ -7,7 +7,7 @@ Lars Gradén var tidigare C55 förbundets "egen" mätman och kan svara på fråg
 
 Man kan kontakta dessa mätmän direkt i Sailarena, sök under Information / Funktionärer / Mät - och besiktningsperson Röd. Vi anger även telefonnummer nedan men för att försvåra för webcrawlers visar vi inte de första två siffrorna som är "nolla sjua" för samtliga.
 
-Tord Bergman 07804566 (Västerås) (Mätte / vägde flera båtar vid SM i Västerås -26, stor erfarenhet)
+Tord Bergman 07804566 (Västerås) (Mätte / vägde flera båtar vid SM i Västerås -26)
 
 Magnus Gustafsson 25771473 (Nyköping)
 
